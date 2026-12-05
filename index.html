@@ -7,10 +7,18 @@
 <title>Jazz Album Review · 爵士专辑评论专题</title>
 <meta name="description" content="以专辑为单位的爵士乐评论集：英文乐评原文照录、中文对照、专辑档案、逐曲名单、译注与资料来源。">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
-<body>
-<div class="topbar">
+<body class="home">
+<div class="topbar" id="top">
   <a class="tb-mark" href="index.html">Jazz Album Review</a>
+  <nav class="tb-nav">
+    <a href="#features">专题</a>
+    <a href="#artists">艺人</a>
+    <a href="#how">体例</a>
+    <a href="#notes">说明</a>
+    <a href="#disclaimer">免责</a>
+  </nav>
   <span class="spacer"></span>
   <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
 </div>
@@ -26,22 +34,26 @@
       再补上专辑档案、逐曲名单、译者注解与资料来源——把「读完一篇乐评」变成「读完一张唱片的来龙去脉」。
       <span class="en">A running dossier of jazz albums: the English review set beside a Chinese rendering, then the session log, the track list, the annotations and the sources behind each record.</span>
     </p>
+    <ul class="stats">
+      <li><span class="num">4</span><span class="lab">位主线艺人</span></li>
+      <li><span class="num">52</span><span class="lab">篇专辑评论</span></li>
+      <li><span class="num">3</span><span class="lab">篇特别专题</span></li>
+      <li><span class="num">7</span><span class="lab">张其他领奏专辑</span></li>
+    </ul>
     <ul class="chips">
-      <li class="k">4 位艺人</li>
-      <li class="k">52 篇专辑评论</li>
-      <li class="k">3 篇特别专题</li>
       <li>另有 1 页「其他领奏」专辑</li>
       <li>中英对照</li>
       <li>亮色 / 暗色双主题</li>
-      <li class="k">英文乐评原文来自 Qobuz / AllMusic</li>
+      <li>英文乐评原文来自 Qobuz / AllMusic</li>
       <li>专辑档案 + 译注 + 资料来源</li>
     </ul>
     <hr class="rule">
   </header>
 
-  <section class="sec">
+  <section class="sec" id="features">
     <h2 class="sec-h"><span class="no">01</span>特别专题 / Special Features</h2>
     <p class="sec-note">纪念、周年与跨代合作等不便塞进年表的内容，单独立块。</p>
+    <div class="features">
     <a class="feature" href="coltrane-centennial-bilingual.html">
       <div class="ft-mark">Coltrane Centennial · 百年纪念</div>
       <h3>100 Years of John Coltrane Annotated</h3>
@@ -84,14 +96,15 @@
       <p class="meta">Marc Zisman · 2022-09-17 ｜ 编年表 30 个节点 · 译注 × 18 ｜ 英文译文 Damien Izabelle</p>
       <span class="cta">进入专题</span>
     </a>
+    </div>
   </section>
 
-  <section class="sec">
+  <section class="sec" id="artists">
     <h2 class="sec-h"><span class="no">02</span>艺人 / Artists</h2>
     <p class="sec-note">专题以歌手为纲。当前主线为约翰·柯川，其余艺人为已刊出的独立评论（迈尔斯·戴维斯、塞隆尼斯·蒙克、比尔·伊文思）；领奏者不在这四位的专辑统一收在「其他」页，条目按「发行年份 领奏 专辑名」列出。新篇目按同一结构续接。</p>
     <div class="artists">
 
-      <div class="artist">
+      <div class="artist span2">
         <div class="a-role">领奏作品 · Leader</div>
         <h3>John Coltrane</h3>
         <p class="a-cn">约翰·柯川</p>
@@ -214,7 +227,7 @@
     </div>
   </section>
 
-  <section class="sec">
+  <section class="sec" id="how">
     <h2 class="sec-h"><span class="no">03</span>体例 / How a Review Is Built</h2>
     <p class="sec-note">每一篇专辑评论都是同一副骨架，方便横向比较，也方便日后新增。</p>
     <ol class="steps">
@@ -227,7 +240,7 @@
     </ol>
   </section>
 
-  <section class="sec">
+  <section class="sec" id="notes">
     <h2 class="sec-h"><span class="no">04</span>说明 / Notes</h2>
     <div class="note-box">
       <p style="margin:0 0 10px"><strong>关于译文。</strong>英文原文照录，未作改动；中文为对照阅读之用，专辑名与曲名保留英文以便检索，专有名词首次出现附中文译名。原文中的事实性表述如有出入，另见该篇「译注」。译稿仅供个人阅读参考。</p>
@@ -257,10 +270,12 @@
     <a href="monk.html">塞隆尼斯·蒙克</a> ·
     <a href="evans.html">比尔·伊文思</a> ·
     <a href="others.html">其他领奏</a> ·
-    <a href="#disclaimer">免责声明</a>
+    <a href="#disclaimer">免责声明</a> ·
+    <a class="to-top" href="#top">↑ 回到顶部</a>
   </footer>
 </div>
 
 <script src="assets/site.js"></script>
+<script src="assets/home.js" defer></script>
 </body>
 </html>
