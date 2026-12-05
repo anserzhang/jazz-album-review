@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>I Put a Spell on You — 《I Put a Spell on You》· 1965 年 6 月，纽约：Nina Simone 最接近流行的一张，却也是她最被低估的一张</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint)};text-decoration:none;white-space:nowrap
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;white-space:nowrap;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a>
+  <a class="tb-crumb" href="others.html">Others</a>
+  <span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>I Put a Spell on You</h1>
+    <p class="title-cn">《I Put a Spell on You》· 1965 年 6 月，纽约：Nina Simone 最接近流行的一张，却也是她最被低估的一张</p>
+    <p class="byline">– Richie Unterberger</p>
+    <p class="source">原文：AllMusic 专辑页《I Put a Spell on You》乐评（Richie Unterberger；© Richie Unterberger /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Richie Unterberger</li><li>Philips PHS 600-172 · 1965-06</li><li>十二曲 · 34:21</li><li>1964–1965 · 纽约</li><li>译注 × 13</li><li>2020 Acoustic Sounds 发烧黑胶</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">One of her most pop-oriented albums, but also one of her best and most consistent.</span><span class="toc-cn">最流行的一张，也是最好的一张之一</span></li><li><span class="toc-en">Most of the songs feature dramatic, swinging large-band orchestration, with the accent on the brass and strings.</span><span class="toc-cn">大乐队戏剧化编曲</span></li><li><span class="toc-en">Simone didn't write any of the material, turning to popular European songsmiths Charles Aznavour, Jacques Brel, and Anthony Newley,</span><span class="toc-cn">她一首也没自己写</span></li><li><span class="toc-en">as well as her husband, Andy Stroud, and her guitarist, Rudy Stevenson, for bluesier fare.</span><span class="toc-cn">Aznavour、Brel、Newley、Stroud、Stevenson</span></li><li><span class="toc-en">There are really fine tunes and interpretations, on which Simone gives an edge to the potentially fey pop songs,</span><span class="toc-cn">给偏甜的流行歌镶上锋利的边</span></li><li><span class="toc-en">taking a sudden (but not uncharacteristic) break for a straight jazz instrumental with "Blues on Purpose."</span><span class="toc-cn">突然拐进一首纯爵士器乐</span></li><li><span class="toc-en">The title track, a jazzy string ballad version of the Screamin' Jay Hawkins classic,</span><span class="toc-cn">标题曲的爵士弦乐改编</span></li><li><span class="toc-en">gave the Beatles the inspiration for the phrasing on the bridge of "Michelle."</span><span class="toc-cn">《Michelle》桥段的灵感</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>I Put a Spell on You</strong>（Nina Simone）✓✓ · <strong>Philips</strong>（欧洲立体声 <strong>PHS 600-172</strong> ✓✓、单声道 <strong>PHM 200-172</strong> ✓✓；美国版 <strong>PHM/PHS 2-172</strong> ✓✓；英国首版 <strong>Philips BL 7671</strong> 单声道 ✓✓）· <strong>1965 年 6 月发行</strong> ✓✓ · 十二曲 · 维基记总长 <strong>34:21</strong> ✓✓ · 制作 <strong>Hal Mooney</strong> ✓✓ · 录于纽约 ✓✓ —— <strong>1–8、10–12 曲录于 1965 年 1 月</strong> ✓✓、<strong>第 9 曲《Blues on Purpose》录于 1964 年</strong> ✓✓</dd><dt>阵容 / Personnel</dt><dd><strong>Nina Simone</strong> 钢琴与人声 ✓✓ · <strong>Rudy Stevenson</strong> 吉他 ✓✓ · 改编与指挥 <strong>Hal Mooney</strong>（1、3–5、7、8、10 曲 ✓✓）与 <strong>Horace Ott</strong>（2、6、11、12 曲 ✓✓）· Verve/Apple 的专辑 credits 另列 <strong>Lisle Atkinson</strong>（贝斯）与 <strong>Bobby Hamilton</strong>（鼓）✓✓ —— 但同一张 2CD 的 Discogs 署名把这两人系在《In Concert》那半张上 ⚠️（详见译注 9）</dd><dt>曲目 / Tracks</dt><dd>A1「I Put a Spell on You」2:34 · A2「Tomorrow Is My Turn」2:48 · A3「Ne Me Quitte Pas」3:34 · A4「Marriage Is For Old Folks」3:29 · A5「July Tree」2:41 · A6「Gimme Some」2:57 · B1「Feeling Good」2:53 · B2「One September Day」2:48 · B3「Blues on Purpose」3:16 · B4「Beautiful Land」1:54 · B5「You've Got to Learn」2:41 · B6「Take Care of Business」2:03 ✓✓（时长按维基逐曲标注 ✓✓；另见译注 7 的三套时长 ✓✓）</dd><dt>曲作者</dt><dd><strong>十二首全部出自他人之手，Simone 一首未写</strong> ✓✓ —— <strong>Aznavour 两首</strong>（「Tomorrow Is My Turn」与「You've Got to Learn」，均与 Marcel Stellman 合写 ✓✓）· <strong>Brel 一首</strong>（「Ne Me Quitte Pas」✓✓）· <strong>Newley 与 Bricusse 两首</strong>（「Feeling Good」「Beautiful Land」✓✓）· <strong>Andy Stroud 两首</strong>（「Gimme Some」「Take Care of Business」✓✓）· <strong>Rudy Stevenson 两首</strong>（「One September Day」「Blues on Purpose」✓✓）· <strong>Hawkins 一首</strong>（标题曲 ✓✓）；此外还有两首乐评没点名的美国老歌：「Marriage Is For Old Folks」（Carr/Shuman ✓✓）与「July Tree」（Jurist/Merriam ✓✓）</dd><dt>封面与内页</dt><dd>再版署名里可查到的：Verve 版封面摄影 <strong>Bernard Gotfryd</strong> ✓✓、内页文字 <strong>Roger Short</strong> ✓✓；《In Concert / I Put A Spell On You》两张合辑的内页设计 Jean-Paul Théodule ✓✓。原版封面的具体设计署名未在公开资料中确认 ⚠️</dd><dt>榜单 / Charts</dt><dd>美国 <strong>Billboard 200 #99</strong>（在榜 8 周 ✓✓）· 英国专辑榜 <strong>#18</strong> ✓✓（旧版维基作 #9 ⚠️）· 标题曲：美国 Hot R&amp;B <strong>#23</strong> ✓✓、英国单曲 <strong>#49</strong>（1965 年首发 ✓✓）、<strong>#28</strong>（1969 年再版 ✓✓）· 2021–2022 年重回美国爵士专辑榜 <strong>#10</strong> ✓✓（另有版本记 #13 ⚠️）· 「Feeling Good」1994 年作为单曲再版发行 ✓✓</dd><dt>评价谱系</dt><dd><strong>AllMusic 3 / 5</strong>（Richie Unterberger，即本文 ✓✓）· <strong>Pitchfork 9.1 / 10</strong>（Carvell Wallace，2016-07-30 ✓✓）· <strong>NPR 2017「150 张女性制作的专辑」列第 3 名</strong> ✓✓（Audie Cornish：「这是你离流行最近的一次」✓✓）· <strong>Apple Music 2024「史上百大专辑」第 88 名</strong> ✓✓，也是唯一入选的 Simone 专辑 ✓✓ · 当年《Record Mirror》1965-07-31 第 229 期刊有评 ✓✓</dd><dt>再版 / Reissues</dt><dd>2006 年 <strong>Verve Originals</strong> CD（0602498886922，Philips PHS 600-172 系列 ✓✓）· 2013 年 Verve CD（℗ 2013 The Verve Music Group ✓✓）· <strong>2020-11-06 Verve/UMe「Acoustic Sounds」发烧黑胶系列</strong>：从原始模拟母带刻盘 ✓✓、<strong>180g</strong> ✓✓、Quality Record Pressings 压片 ✓✓、Stoughton 印刷厂 gatefold 封套 ✓✓、<strong>Chad Kassem 监制</strong> ✓✓（原定 9 月 25 日、后改至 11 月 6 日 ✓✓；同期还出了《Pastel Blues》✓✓）· ⚠️ 1988 年 <strong>World Music</strong> 欧洲版 WM/WR 31100 把这张与《Pastel Blues》的曲混编成一张拼装碟 ✓✓</dd><dt>标题曲的来路</dt><dd><strong>Screamin' Jay Hawkins 1956 年 Okeh 的录音</strong> ✓✓（与 <strong>Herb Slotkin</strong> 合写 ✓✓，录于 1956-09-12 ✓✓）· 原版入选<strong>摇滚名人堂「塑造摇滚的 500 首歌」</strong> ✓✓、《滚石》史上最伟大 500 首歌<strong>第 313 位</strong> ✓✓ · Nina 的版本 <strong>1965 年进美国 Hot R&amp;B #23</strong> ✓✓；<strong>1966 年 Alan Price 翻唱登英国单曲榜 #9</strong> ✓✓，而 Price 后来公开说 Hawkins 的原版「糟」、Simone 的版本好得多 ✓✓ —— 这条反向影响链同样有据可查 ✓✓</dd><dt>披头士那一节</dt><dd><strong>John Lennon 在 1980 年的访谈里亲口说过</strong> ✓✓（收入《All We Are Saying: The Last Major Interview With John Lennon and Yoko Ono》✓✓）：「我一直在听 Nina Simone ——我想是《I Put a Spell on You》……里面有一句是『I love you, I love you, I love you』，这就是让我想到《Michelle》中段（middle eight）的东西」✓✓ · 「Michelle」收在 1965 年《Rubber Soul》✓✓，当年<strong>未在美发行单曲</strong> ✓✓ · 数字上的对照：这张碟 Billboard 200 只到 #99、在榜 8 周 ✓✓，而《Rubber Soul》霸榜 6 周、在榜 70 周 ✓✓</dd><dt>相邻的两张</dt><dd>上一张 <strong>《Broadway-Blues-Ballads》</strong>（1964，Philips ✓✓）· 下一张 <strong>《Pastel Blues》</strong>（<strong>1965 年 10 月</strong> ✓✓，含《Strange Fruit》与《Sinnerman》✓✓）· <strong>1964 年 Nina 离开 Colpix 转投 Philips</strong> ✓✓，1966 年又转到 RCA Victor ✓✓ · 她 <strong>1991 年的自传</strong>书名就叫 <strong>《I Put a Spell on You》</strong> ✓✓</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Richie Unterberger</strong>（© Richie Unterberger / TiVo ✓✓）｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（十二曲 · 按原版 LP 面序，时长按维基逐曲标注）</h2>
+    <table class="tracks">
+      <thead><tr><th>曲序</th><th>曲名</th><th>作曲</th><th>编制说明</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>I Put a Spell on You</td><td><span class="cn"><strong>Screamin' Jay Hawkins</strong>（与 Herb Slotkin 合写）</span></td><td class='ses'>大乐队编曲：<strong>Hal Mooney</strong> ✓✓ · 标题曲 ✓✓</td><td class='dur'>2:34</td></tr><tr><td class='pos'>A2</td><td class='tt'>Tomorrow Is My Turn</td><td><span class="cn"><strong>Charles Aznavour / Marcel Stellman / Yves Stéphane</strong></span></td><td class='ses'>编曲与指挥：<strong>Horace Ott</strong> ✓✓</td><td class='dur'>2:48</td></tr><tr><td class='pos'>A3</td><td class='tt'>Ne Me Quitte Pas</td><td><span class="cn"><strong>Jacques Brel</strong></span></td><td class='ses'>用法语演唱 ✓✓ · 编曲与指挥 Hal Mooney ✓✓</td><td class='dur'>3:34</td></tr><tr><td class='pos'>A4</td><td class='tt'>Marriage Is For Old Folks</td><td><span class="cn"><strong>Leon Carr / Earl Shuman</strong></span></td><td class='ses'>编曲与指挥 Hal Mooney ✓✓</td><td class='dur'>3:29</td></tr><tr><td class='pos'>A5</td><td class='tt'>July Tree</td><td><span class="cn"><strong>Irma Jurist / Eve Merriam</strong></span></td><td class='ses'>编曲与指挥 Hal Mooney ✓✓</td><td class='dur'>2:41</td></tr><tr><td class='pos'>A6</td><td class='tt'>Gimme Some</td><td><span class="cn"><strong>Andy Stroud</strong></span></td><td class='ses'>编曲与指挥 Horace Ott ✓✓ · 更偏 R&amp;B 的一首 ✓✓</td><td class='dur'>2:57</td></tr><tr><td class='pos'>B1</td><td class='tt'>Feeling Good</td><td><span class="cn"><strong>Anthony Newley / Leslie Bricusse</strong></span></td><td class='ses'>编曲与指挥 Hal Mooney ✓✓</td><td class='dur'>2:53</td></tr><tr><td class='pos'>B2</td><td class='tt'>One September Day</td><td><span class="cn"><strong>Rudy Stevenson</strong></span></td><td class='ses'>Stevenson 自作曲 ✓✓ · 编曲与指挥 Hal Mooney ✓✓</td><td class='dur'>2:48</td></tr><tr><td class='pos'>B3</td><td class='tt'>Blues on Purpose</td><td><span class="cn"><strong>Rudy Stevenson</strong></span></td><td class='ses'>纯爵士器乐 ✓✓ · <strong>录于 1964 年</strong>，非 1965 年那批 ✓✓</td><td class='dur'>3:16</td></tr><tr><td class='pos'>B4</td><td class='tt'>Beautiful Land</td><td><span class="cn"><strong>Anthony Newley / Leslie Bricusse</strong></span></td><td class='ses'>编曲与指挥 Hal Mooney ✓✓</td><td class='dur'>1:54</td></tr><tr><td class='pos'>B5</td><td class='tt'>You've Got to Learn</td><td><span class="cn"><strong>Charles Aznavour / Marcel Stellman</strong></span></td><td class='ses'>编曲与指挥 Horace Ott ✓✓</td><td class='dur'>2:41</td></tr><tr><td class='pos'>B6</td><td class='tt'>Take Care of Business</td><td><span class="cn"><strong>Andy Stroud</strong></span></td><td class='ses'>编曲与指挥 Horace Ott ✓✓ · 更偏 R&amp;B 的一首 ✓✓</td><td class='dur'>2:03</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>One of her most pop-oriented albums, but also one of her best and most consistent.</p></div><div class="zh-col"><p>她最偏流行的一张唱片，同时也是她最好、最稳的一张之一。</p></div></div><div class="pair"><div class="en-col"><p>Most of the songs feature dramatic, swinging large-band orchestration, with the accent on the brass and strings.</p></div><div class="zh-col"><p>大部分歌曲都带着戏剧化、摇摆感十足的大乐队编曲，重点落在铜管和弦乐上。</p></div></div><div class="pair"><div class="en-col"><p>Simone didn't write any of the material, turning to popular European songsmiths Charles Aznavour, Jacques Brel, and Anthony Newley,</p></div><div class="zh-col"><p>Simone 一首也没自己写，转而去找那些正当红的欧洲词曲作者——Charles Aznavour、Jacques Brel 和 Anthony Newley——</p></div></div><div class="pair"><div class="en-col"><p>as well as her husband, Andy Stroud, and her guitarist, Rudy Stevenson, for bluesier fare.</p></div><div class="zh-col"><p>以及她的丈夫 Andy Stroud 和她的吉他手 Rudy Stevenson，要一些更偏布鲁斯的材料。</p></div></div><div class="pair"><div class="en-col"><p>There are really fine tunes and interpretations, on which Simone gives an edge to the potentially fey pop songs,</p></div><div class="zh-col"><p>这里有真正出色的曲子和诠释，Simone 在其中给那些可能偏甜腻的流行歌镶上了一圈锋利的边，</p></div></div><div class="pair"><div class="en-col"><p>taking a sudden (but not uncharacteristic) break for a straight jazz instrumental with "Blues on Purpose."</p></div><div class="zh-col"><p>然后突然（但这也算她一贯会做的事）拐进一首纯粹的爵士器乐——《Blues on Purpose》。</p></div></div><div class="pair"><div class="en-col"><p>The title track, a jazzy string ballad version of the Screamin' Jay Hawkins classic,</p></div><div class="zh-col"><p>标题曲是 Screamin' Jay Hawkins 那首经典的一版爵士弦乐抒情改编，</p></div></div><div class="pair"><div class="en-col"><p>gave the Beatles the inspiration for the phrasing on the bridge of "Michelle."</p></div><div class="zh-col"><p>它给了披头士灵感，让他们《Michelle》桥段里的乐句处理就出自这里。</p></div></div><div class="pair"><div class="en-col"><p>© Richie Unterberger /TiVo</p></div><div class="zh-col"><p>© Richie Unterberger /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：本文即 AllMusic 那篇乐评</p><p class="nb">全文出自 <strong>AllMusic 专辑页《I Put a Spell on You》</strong> 的乐评，署名 <strong>Richie Unterberger</strong>（© Richie Unterberger / TiVo ✓✓），评分 <strong>3 / 5</strong> ✓✓，正文开头一句正是「One of her most pop-oriented albums, but also one of her best and most consistent」✓✓。<strong>AllMusic 该专辑页的 mw 编号没能从公开检索中确认，因此这里不写编号</strong> —— 宁可留白，也不编一个看起来像真的数字 ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⭐⭐⭐ 「Simone didn't write any of the material」——属实</p><p class="nb">逐曲核对原版 LP 的作曲栏：<strong>十二首全部出自他人之手，Nina Simone 一首未写</strong> ✓✓。这在乐评里算相当硬的一条断言，因为它把「翻唱专辑」这件事挑明了 —— 这张碟是<strong>别人写歌、她来定生死</strong>的典型样本 ✓✓。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ 乐评点名的五位词作者全对，但名单不完整</p><p class="nb"><strong>Aznavour（2 首）、Brel（1 首）、Newley（2 首）、Andy Stroud（2 首）、Rudy Stevenson（2 首）</strong> ✓✓ —— 五位全部在专辑上、署名都对 ✓✓。但专辑里还有<strong>两首乐评没提的美国老歌</strong>：「Marriage Is For Old Folks」（Leon Carr / Earl Shuman ✓✓）与「July Tree」（Irma Jurist / Eve Merriam ✓✓）。乐评用「popular European songsmiths」形容的确实是那三首欧陆作者 ✓✓，只是没说这是全部 ✓✓。</p></div></li><li><span class="n">4</span><div><p class="nt">⭐⭐ 「her husband, Andy Stroud」在 1965 年成立</p><p class="nb">值得写一句，因为容易想当然：<strong>Simone 与 Andy Stroud 是 1961 年 12 月结婚、1971 年离婚</strong> ✓✓ —— <strong>录这张碟的 1965 年，他确实还是她丈夫</strong> ✓✓，所以乐评的「her husband」在当时并没错 ✓✓。（顺带一提：Stroud 后来做了她的经理，Wikipedia 记载两人在 1970 年前后曾因她出走与税务问题闹得很僵 ✓✓。）</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐⭐ Beatles 那条不但没错，还有原始出处</p><p class="nb">乐评说标题曲给了披头士《Michelle》桥段乐句处理的灵感 ✓✓ —— <strong>John Lennon 在 1980 年的访谈里亲口讲过</strong> ✓✓（收入《All We Are Saying: The Last Major Interview With John Lennon and Yoko Ono》✓✓）：「我一直在听 Nina Simone ——我想是《I Put a Spell on You》。里面有一句是『I love you, I love you, I love you』，<strong>这就是让我想到《Michelle》中段（middle eight）的东西</strong>」✓✓。两个补充：<strong>「Michelle」当年没有在美发行单曲</strong> ✓✓；<strong>这段灵感是 Lennon 提供的，不是 McCartney</strong> ✓✓ —— 乐评没点出是谁给谁的，但不影响它成立 ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐ 「Blues on Purpose」是纯器乐，而且是唯一一首旧录音</p><p class="nb">乐评说它是一段「straight jazz instrumental」的突然转向 ✓✓ —— <strong>它确实是全碟唯一没有演唱的一首</strong> ✓✓，作曲 <strong>Rudy Stevenson</strong> ✓✓。更精确的一点：<strong>这一曲录于 1964 年</strong>，而其余十一首录于 <strong>1965 年 1 月</strong> ✓✓ —— 所以它不只风格上「跳出来」，时间上也跳出来 ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⚠️⭐⭐ 时长：三套都在流通</p><p class="nb"><strong>维基列出的逐曲时长相加是 33:38，但它标注的总长写的是 34:21</strong> ✓✓ —— 同一页自相矛盾 ✓✓；<strong>英国单声道首版（BL 7671）标签上的时长相加约 33:19</strong> ✓✓；<strong>Apple Music 一套约 33:5x</strong> ✓✓。<strong>三条实操结论</strong> ✓✓：①专辑页上的 34:21 不等于逐曲之和 ✓✓；②原版实体标签与流媒体数字相差在每曲 1–3 秒量级 ✓✓；③对照版本时按曲目逐一对，不要按总长对 ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⚠️⭐ 榜单数字要分清版本与年份</p><p class="nb"><strong>英国专辑榜：现行维基作 #18，旧版维基作 #9</strong> ✓✓（两说并存，以现行版本为准 ✓✓）。<strong>标题曲的英国单曲有两个数</strong> ✓✓：<strong>1965 年首发时到 #49</strong> ✓✓，<strong>1969 年再版时才到 #28</strong> ✓✓ —— 维基专辑条目引的「UK Singles #28」指的是后者 ✓✓。<strong>美国爵士专辑榜的回归名次也有两说</strong>：2021–2022 年作 #10 ✓✓，另有版本记 #13 ✓✓。另外：<strong>标题曲没进过 Billboard Hot 100</strong> ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 署名层级：内页只有四个人</p><p class="nb"><strong>内页署名（维基标注 adapted from liner notes）只有</strong> Nina Simone（钢琴、人声）、Rudy Stevenson（吉他）、Hal Mooney（改编、指挥）、Horace Ott（改编、指挥）✓✓。<strong>Verve/Apple 的专辑 credits 另列了 Lisle Atkinson（贝斯）与 Bobby Hamilton（鼓）</strong> ✓✓ —— 但同一张《In Concert / I Put A Spell On You》两张合辑的 Discogs 署名，<strong>把这两人系在《In Concert》那半张</strong> ✓✓。<strong>结论：拿这张碟当「Nina + 乐队」资料时要当心，别把另半张的乐手算进来</strong> ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ 2020 年 Acoustic Sounds 重发：日期挪过一次</p><p class="nb">Verve/UMe 的「Acoustic Sounds」系列由 <strong>Chad Kassem 监制</strong> ✓✓，<strong>从原始模拟母带刻盘、180g、Quality Record Pressings 压片、Stoughton 印刷厂 gatefold 封套</strong> ✓✓。<strong>新闻稿原定 9 月 25 日发行，实际 11 月 6 日上市</strong> ✓✓（Pitchfork 与 The Vinyl Factory 都是按 11 月 6 日报道的 ✓✓）。<strong>同一系列还出了《Pastel Blues》</strong> ✓✓ —— 这两张是 1965 年相隔不到半年的两张 Philips 专辑，同批重发 ✓✓，一起买正好能听出 Nina 两种面貌的差别 ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐⭐ 标题曲的来路，以及一条反向影响链</p><p class="nb"><strong>Screamin' Jay Hawkins 1956 年在 Okeh 录下此曲</strong> ✓✓（与 <strong>Herb Slotkin</strong> 合写 ✓✓；他最早的版本本是按抒情蓝调唱的，后来才成了那首嘶吼版 ✓✓）。原版入选<strong>摇滚名人堂「塑造摇滚的 500 首歌」</strong> ✓✓、<strong>《滚石》史上最伟大 500 首歌第 313 位</strong> ✓✓。<strong>反向影响链也成立</strong> ✓✓：<strong>Alan Price 1966 年的翻唱很可能就是听 Nina 的版本入门的</strong> ✓✓（Price 自己说是因为 The Animals 都是 Simone 的粉丝 ✓✓），该曲进英国单曲榜 <strong>#9</strong> ✓✓；Price 后来公开评价 Hawkins 的原版「糟」、Simone 的版本好得多 ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐ 一张要小心的拼装碟</p><p class="nb"><strong>1988 年 World Music 出的欧洲版 WM/WR 31100</strong> ✓✓ —— 封套印着《I Put a Spell on You》，<strong>里面却把《Pastel Blues》的曲目混了进来</strong>（《Mississippi Goddam》《Strange Fruit》《I Love You Porgy》等 ✓✓）。这类「改标题不换内容」的碟很常见，<strong>买二手碟先看曲目表</strong> ✓✓。另外别忘了：<strong>Nina 1991 年的自传书名就叫《I Put a Spell on You》</strong> ✓✓ —— 这张碟在她生涯里的位置，就写在她自己的回忆录标题上 ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐ 评价的落差：3 分与 9.1 分</p><p class="nb">本文给出 <strong>3 / 5</strong> ✓✓；<strong>Pitchfork 2016 年的重评给 9.1 / 10</strong> ✓✓（Carvell Wallace ✓✓）；<strong>NPR 2017「150 张女性制作的专辑」列第 3</strong> ✓✓（Audie Cornish：「这是你离流行最近的一次」✓✓）；<strong>Apple Music 2024「史上百大专辑」第 88 名，且是唯一入选的 Simone 专辑</strong> ✓✓。<strong>同一张碟在 1965 年只到 Billboard 200 #99、在榜 8 周</strong> ✓✓ —— 这就是「靠评价留下来的唱片」的典型样本 ✓✓，也是为什么今天值得专门找一版好听的来听 ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://en.wikipedia.org/wiki/I_Put_a_Spell_on_You_(album)">AllMusic 专辑页《I Put a Spell on You》乐评｜Richie Unterberger｜© Richie Unterberger /TiVo｜评分 3 / 5｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/I_Put_a_Spell_on_You_(album)">《I Put a Spell on You (album)》条目（1965 年 6 月发行、1964–1965 年录于纽约、Label Philips、制作 Hal Mooney、总长 34:21、逐曲时长与作曲、内页署名四项、Billboard 200 #99 与英国 #18、标题曲 Hot R&amp;B #23 与英国单曲 #28、2020 年 11 月 Acoustic Sounds 重发、NPR 第 3 与 Apple Music 第 88、Pitchfork 9.1、AllMusic 3 星，以及引用 AllMusic、Record Mirror 1965-07-31 第 229 期、The Vinyl Factory、NPR 榜单的原始出处）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/1832894-Nina-Simone-I-Put-A-Spell-On-You">Nina Simone – I Put A Spell On You（release 1832894：英国 1965 年首版 Philips BL 7671 单声道，六 + 六面曲序与逐曲时长、作曲署名、刻纹 652068 1L / 2L）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/11951536-Nina-Simone-I-Put-A-Spell-On-You">Nina Simone – I Put a Spell On You（release 11951536：Verve Originals CD，0602498886922 / Philips PHS 600-172 系列；说明写明原版 LP 为 Philips PHM 200-172 单声道与 PHS 600-172 立体声，1–8、10–12 曲录于 1965 年 1 月、第 9 曲录于 1964 年；Hal Mooney 与 Horace Ott 的逐曲改编分工；Verve 版内页文字 Roger Short、封面摄影 Bernard Gotfryd）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/12130102-Nina-Simone-In-Concert-I-Put-A-Spell-On-You">Nina Simone – In Concert / I Put A Spell On You（release 12130102：Mercury / PolyGram 两张合辑 846 543-2；两张唱片的录音日期与 Philips 美国版目录号 PHM(S) 2(6)00-135 与 2(6)00-172；逐曲词作者署名表；Lisle Atkinson 与 Bobby Hamilton 的署名被系在《In Concert》那半张）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/2089504-Nina-Simone-I-Put-A-Spell-On-You">Nina Simone – I Put A Spell On You（release 2089504：1988 年 World Music 欧洲拼装版 WM / WR 31100，把本碟曲目与《Pastel Blues》曲目混编）</a></span></li><li><span class="k">单曲背景</span><span><a href="https://en.wikipedia.org/wiki/I_Put_a_Spell_on_You">Wikipedia《I Put a Spell on You》单曲条目（Hawkins 1956 年 Okeh 录音、与 Herb Slotkin 合写、摇滚名人堂 500 首歌与《滚石》500 大第 313 位、Nina 版本 1965 年 Hot R&amp;B #23 与英国 #49、1969 年再版 #28、Alan Price 1966 年翻唱与榜位 #9、Alan Price 对两位演唱者的评价差异）</a></span></li><li><span class="k">披头士</span><span><a href="https://www.cheatsheet.com/news/the-beatles-michelle-inspired-1-lyric-nina-simone-song.html">Showbiz Cheat Sheet 转述 John Lennon 1980 年访谈（《All We Are Saying: The Last Major Interview With John Lennon and Yoko Ono》原话：我一直在听 Nina Simone，我想是《I Put a Spell on You》……那句『I love you, I love you, I love you』让我想到《Michelle》的中段；《Michelle》当年未在美发行单曲；两碟的榜单对照）</a></span></li><li><span class="k">重评</span><span><a href="https://pitchfork.com/reviews/albums/nina-simone-i-put-a-spell-on-you/">Pitchfork《Nina Simone: I Put a Spell on You》（Carvell Wallace，2016-07-30，9.1 / 10）</a></span></li><li><span class="k">再版</span><span><a href="https://thevinylfactory.com/news/nina-simone-i-put-a-spell-on-you-pastel-blues-vinyl-audiophile">The Vinyl Factory（Gabriela Helfet，2020-09-27）：Acoustic Sounds 系列重发《I Put a Spell on You》与《Pastel Blues》，附曲目表与 11 月 6 日上市信息</a></span></li><li><span class="k">再版</span><span><a href="https://www.prnewswire.com/news-releases/verve-label-groupume-announces-audiophile-vinyl-reissue-series-acoustic-sounds-to-offer-definitive-audiophile-grade-versions-of-classic-jazz-records-301074929">Verve Label Group / UMe 新闻稿（2020-06-12，PR Newswire）：Acoustic Sounds 系列由 Chad Kassem 监制、原始模拟母带刻盘、180g、Quality Record Pressings 压片、Stoughton 封套；逐月发行表列出 9 月 25 日的 Nina Simone 两张 Philips 专辑</a></span></li><li><span class="k">再版</span><span><a href="https://www.analogplanet.com/content/verve-label-groupume-announces-chad-kassem-supervised-all-analog-classic-jazz-reissue-series">Analog Planet 转载同一新闻稿并列出完整逐月发行表（7 月 31 日 Verve 两张、8 月 28 日 Impulse 两张、9 月 25 日 Philips 两张 Nina Simone、10 月 30 日 EmArcy 两张、11 月 27 日 Decca 两张）</a></span></li><li><span class="k">同期对照</span><span><a href="https://en.wikipedia.org/wiki/Nina_Simone">Wikipedia《Nina Simone》词条：1964 年离开 Colpix 转投 Philips、与 Andy Stroud 1961 年 12 月结婚 1971 年离婚、Stroud 后任经理、1991 年自传《I Put a Spell on You》、唱片公司序列（Philips / RCA Victor / CTI / Verve）与专辑序列</a></span></li><li><span class="k">资料页</span><span><a href="https://www.theaudiodb.com/album/2122280-Nina-Simone-I-Put-a-Spell-on-You">TheAudioDB 专辑页（逐曲时长与 1965 年 Philips 归属，并记下「她后来把歌名用作 1991 年自传的书名」与「披头士从这首歌得到《Michelle》的灵感」两条背景）</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

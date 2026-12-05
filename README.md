@@ -32,9 +32,13 @@ index.html                              专题首页：特别专题 + 艺人索�
 │   └── coltrane-coltrane-1957-full.html     1957
 ├── miles-davis.html                    艺人页 · Miles Davis
 │   ├── miles-centennial-full.html          特别专题：百年纪念注解集（排在年表之前）
+│   ├── miles-tutu-full.html               1986（离开 Columbia 后的第一张 Warner）
+│   ├── miles-live-evil-full.html          1971
 │   ├── miles-isw-full.html                1969
+│   ├── miles-monk-newport-full.html       1964（拼装碟，1963 那半场蒙克领衔）
 │   ├── miles-sos-full.html                1960（录音 1959–60）
 │   ├── miles-kob-full.html                1959
+│   ├── miles-mjg-full.html                1959（录音 1954-12-24，AllMusic 标 1959）
 │   ├── miles-milestones-full.html          1958
 │   ├── miles-ram-full.html                 1957
 │   └── miles-botc-full.html                1957（录音 1949–50）
@@ -47,12 +51,17 @@ index.html                              专题首页：特别专题 + 艺人索�
 │   ├── monk-bc-full.html                   1957
 │   ├── monk-themselves-full.html           1957（末曲柯川与 Wilbur Ware 客串）
 │   ├── mulligan-meets-monk-full.html       1957（与 Gerry Mulligan 合录）
-│   └── monk-duke-ellington-full.html       1955（12 月发行）
+│   ├── monk-duke-ellington-full.html       1955（12 月发行）
+│   └── monk-7053-full.html                 1954（Prestige 7053，两场录音拼成一张）
 ├── evans.html                          艺人页 · Bill Evans
+│   ├── evans-alone-full.html              1970（录音 1968-09/10）
 │   ├── evans-empathy-full.html            1962（录音 1962-08-14）
 │   ├── evans-vanguard-full.html           1961（录音 1961-06-25）
 │   └── evans-portrait-in-jazz-full.html    1960（录音 1959）
 └── others.html                         其他页 · 其他领奏者（不在四位主线）
+    ├── simone-i-put-a-spell-on-you-full.html  1965（Nina Simone）
+    ├── getz-gilberto-full.html            1964（Stan Getz & João Gilberto）
+    ├── mingus-black-saint-full.html       1963（Charles Mingus）
     ├── burrell-bjc-full.html              1963（Kenny Burrell）
     ├── adderley-kwim-full.html            1962（Cannonball Adderley）
     ├── brubeck-timeout-full.html          1959（Dave Brubeck）
@@ -61,7 +70,7 @@ assets/site.css                         站点共用样式（与专辑页同一�
 assets/site.js                          主题切换脚本
 ```
 
-共 4 位艺人（另有 1 页「其他领奏」专辑）、43 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
+共 4 位艺人（另有 1 页「其他领奏」专辑）、52 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
 
 ## 发布
 
@@ -80,7 +89,7 @@ git add -A && git commit -m "..." && git push origin main
 
 - **排序**：专辑页按**发行**年份从新到旧，同一年内按发行日先后排（早的在前）。录音日期另列，方便对照。合辑与档案类按其发行年份计，所以会排在录音更早的正编之前。
 - **特别专题**：周年、纪念、跨代合作等不进年表，单开一块，排在专辑年表之前。
-- **归类**：按**领奏者**算。领奏是蒙克、柯川客席，则归蒙克页，不进柯川年表；《马利根遇上蒙克》是蒙克与 Mulligan 并列署名的合录，归蒙克页。《轨道之上》(In Orbit) 领奏是翼号手 Clark Terry、蒙克只是客串，因本站暂无 Terry 的艺人页，仍列在蒙克页并注明是例外。
+- **归类**：按**领奏者**算。领奏是蒙克、柯川客席，则归蒙克页，不进柯川年表；《马利根遇上蒙克》是蒙克与 Mulligan 并列署名的合录，归蒙克页；《Miles & Monk at Newport》是两位主线艺人并列署名的拼装碟，按封面署名在前者（戴维斯）归页，不重复进蒙克页。《轨道之上》(In Orbit) 领奏是翼号手 Clark Terry、蒙克只是客串，因本站暂无 Terry 的艺人页，仍列在蒙克页并注明是例外。
 - **其他页**：领奏者不在四位主线上的专辑不单独开艺人页，统一收在 `others.html`，条目按「**发行年份 领奏 专辑名**」列出，排序与其他年表一致（发行年份从新到旧）。首页对应一张「Others」卡片。
 - **专辑页骨架**固定六段：目录 → 专辑档案 → 曲目 → 对照正文 → 译注 → 资料来源。特别专题另有自己的骨架（人物档案 / 编年表）。
 - **主题**：全站统一用 `mavis-theme` 键（百年纪念页兼容旧的 `coltrane-theme`），偏好存浏览器本地。

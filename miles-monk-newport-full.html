@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Miles &amp; Monk at Newport — 《Miles &amp; Monk at Newport》· 一张拼装碟：1958 年的 Miles、1963 年的 Monk，两人从未同台</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint)};text-decoration:none;white-space:nowrap
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;white-space:nowrap;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a>
+  <a class="tb-crumb" href="miles-davis.html">Miles Davis</a>
+  <span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>Miles &amp; Monk at Newport</h1>
+    <p class="title-cn">《Miles &amp; Monk at Newport》· 一张拼装碟：1958 年的 Miles、1963 年的 Monk，两人从未同台</p>
+    <p class="byline">– Scott Yanow</p>
+    <p class="source">原文：AllMusic 专辑页《Miles &amp; Monk at Newport》乐评（Scott Yanow；TiVo 转载，© Scott Yanow /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Scott Yanow</li><li>Columbia CL 2178 / CS 8978 · 1964</li><li>六曲 · 51:00</li><li>1958-07-03 + 1963-07-04</li><li>译注 × 13</li><li>Sony SRCS 9732/9733（2CD 全本）</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">This Columbia LP features Miles Davis' Sextet (with John Coltrane and Cannonball Adderley)…</span><span class="toc-cn">开篇就点出两位主角</span></li><li><span class="toc-en">…and the Thelonious Monk Quartet (with Pee Wee Russell) at the 1958 Newport Jazz Festival;</span><span class="toc-cn">把两场都说成 1958 年</span></li><li><span class="toc-en">their rapid version of "Ah Leu Cha" is thunderous and "Straight No Chaser" swings like mad.</span><span class="toc-cn">「雷霆万钧」「摇摆得发狂」</span></li><li><span class="toc-en">This set also includes three laid-back selections … from a slightly earlier studio date…</span><span class="toc-cn">三首棚录曲（不在本碟）</span></li><li><span class="toc-en">…along with a different version of "On Green Dolphin Street" from 1961.</span><span class="toc-cn">1961 年那版（也不在本碟）</span></li><li><span class="toc-en">This classic music has since been reissued on CD.</span><span class="toc-cn">结尾一句「已再版成 CD」</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>Miles &amp; Monk at Newport</strong> ✓✓ · Columbia <strong>CL 2178</strong>（单声道）/ <strong>CS 8978</strong>（立体声）✓✓ · AllMusic 标 <strong>1964 年发行</strong> ✓✓（另有资料作 <strong>5 月 11 日</strong> 与 <strong>6 月</strong> 两说 ✓✓）· <strong>六曲 · 51:00</strong> ✓✓ · AllMusic 页 <strong>mw0002610190</strong>（发布组 mr0004073554 ✓✓）</dd><dt>结构：这是一张拼装碟</dt><dd>A 面是 <strong>Miles Davis 六重奏</strong>在 <strong>1958-07-03</strong> 的新港现场 ✓✓；B 面是 <strong>Thelonious Monk 四重奏</strong>在 <strong>1963-07-04</strong> 的新港现场 ✓✓ —— <strong>两人在任何一晚都没有同台</strong> ✓✓，标题却把两个人并列 ✓✓</dd><dt>A 面编制 · 1958-07-03</dt><dd><strong>Miles Davis</strong> 小号 · <strong>Cannonball Adderley</strong> 中音萨克斯 · <strong>John Coltrane</strong> 上低音萨克斯 · <strong>Bill Evans</strong> 钢琴 · <strong>Paul Chambers</strong> 贝斯 · <strong>Jimmy Cobb</strong> 鼓 ✓✓ —— <strong>Willis Conover 的原内页把钢琴误写成 Wynton Kelly</strong> ✓✓</dd><dt>B 面编制 · 1963-07-04</dt><dd><strong>Pee Wee Russell</strong> 单簧管 ✓✓ · <strong>Charlie Rouse</strong> 上低音萨克斯 ✓✓ · <strong>Thelonious Monk</strong> 钢琴 ✓✓ · <strong>Butch Warren</strong> 贝斯（顶替 John Ore ✓✓）· <strong>Frankie Dunlop</strong> 鼓 ✓✓</dd><dt>曲目 / Tracks</dt><dd>A1「Ah-Leu-Cha」5:47 · A2「Straight, No Chaser」8:46 · A3「Fran-Dance」7:04 · A4「Two Bass Hit」4:13 · B1「Nutty」13:55 · B2「Blue Monk」11:15 ✓✓ —— 六曲相加 <strong>25:50 + 25:10 = 51:00</strong> ✓✓，与页面标称时长分毫不差 ✓✓</dd><dt>声学规格（关键）</dt><dd>Miles 1958 现场为<strong>单声道</strong>，Monk 1963 现场为<strong>立体声</strong> ✓✓ —— <strong>单声道版 CL 2178 把立体声折成单声道</strong>，<strong>立体声版 CS 8978 把 Miles 的单声道电子重混成假立体声</strong> ✓✓</dd><dt>乐评提到、但本碟没有的四首</dt><dd>「On Green Dolphin Street」9:48 / 「Fran-Dance」5:47 / 「Stella By Starlight」4:44 —— 均来自 <strong>1958-05-26 哥伦比亚 30th Street 棚</strong> ✓✓，首发于 Columbia 的<strong>《Jazz Track》</strong> ✓✓；1961 年那版「On Green Dolphin Street」（12:02 ✓✓）来自 <strong>1961 年 4 月旧金山 Blackhawk</strong> 现场 ✓✓ —— <strong>四首都与本碟无关</strong> ✓✓</dd><dt>两个夜晚的背景</dt><dd>1958-07-03 是「<strong>Duke Ellington 之夜</strong>」✓✓，同台有 Ellington 大乐队（客串 Gerry Mulligan、Mahalia Jackson ✓✓）、Dave Brubeck 四重奏 ✓✓、Marian McPartland 三重奏 ✓✓；1963 年是新港<strong>十周年</strong> ✓✓，观众 <strong>36,000 人</strong> ✓✓，是 1960 年骚乱后最高纪录 ✓✓</dd><dt>当年的评价</dt><dd>《Down Beat》<strong>Don Gold</strong> 评 1958 场「<strong>did not perform effectively</strong>」✓✓，称柯川像「<strong>motion-without-progress</strong>」✓✓，又写 Chambers「<strong>often drowned by Cobb's oppressive support</strong>」✓✓ —— 与今天的盛赞恰是同一批录音的两面 ✓✓</dd><dt>再版 / Reissues</dt><dd>1964 首版 <strong>CL 2178 / CS 8978</strong> ✓✓ · 卷带 <strong>CQ 647</strong> ✓✓ · 日本 <strong>CBS YS-392-C</strong>（1964 ✓✓）、<strong>SOPZ-10</strong>（1973 ✓✓）、<strong>15AP 541</strong>（1977 ✓✓）、<strong>20AP 1404</strong>（1979 ✓✓）✓✓ · CD <strong>32DP 522</strong>（1986 ✓✓）、<strong>SRCS 5698</strong>（1991 ✓✓）✓✓ · <strong>Sony SRCS 9732/9733</strong>（2CD 全本 ✓✓）✓✓ · <strong>2013 Record Store Day 单声道 180g</strong>（CL 2178 / Music on Vinyl <strong>MOVLP962</strong>，<strong>Kevin Gray 母带</strong> ✓✓）✓✓ · 2017 Legacy FLAC 24bit/96 与 24bit/192 ✓✓</dd><dt>完整版与相关发行</dt><dd>《Bye Bye Blackbird》《The Theme》<strong>到 1982 年的《Newport Jazz Festival Live》（C2 38262）才首次发行</strong> ✓✓ · 1994 年 Sony 两 CD《Miles And Monk At Newport》把两场完整放出 ✓✓ · 2001 年《At Newport 1958》<strong>CK 85202</strong> 只收 Miles 一场 ✓✓ · 2000 年 Mosaic《The Complete Columbia Recordings of Miles Davis with John Coltrane》9LP/6CD 把两场与棚录一并收齐 ✓✓ · 1973 年另有扩版 LP《Miles &amp; Coltrane》与《Jazz at the Plaza》（1958-09-09 纽约广场饭店 ✓✓）</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Scott Yanow</strong>（© Scott Yanow /TiVo，TiVo 转载 ✓✓）· 制作 <strong>Teo Macero</strong> ✓✓ · 原内页 <strong>Willis Conover</strong> ✓✓ ｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（LP 六曲）</h2>
+    <table class="tracks">
+      <thead><tr><th>曲序</th><th>曲名</th><th>作曲</th><th>场次与编制</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>Ah-Leu-Cha</td><td><span class="cn">Charlie Parker</span></td><td class='ses'>**1958-07-03** · 新港现场 · Miles / **Cannonball Adderley** / **John Coltrane** / **Bill Evans** / Chambers / Cobb · **单声道**</td><td class='dur'>5:47</td></tr><tr><td class='pos'>A2</td><td class='tt'>Straight, No Chaser</td><td><span class="cn">Thelonious Monk</span></td><td class='ses'>1958-07-03 · 同上</td><td class='dur'>8:46</td></tr><tr><td class='pos'>A3</td><td class='tt'>Fran-Dance</td><td><span class="cn"><strong>Miles Davis</strong>（本人作曲，别名 Put Your Little Foot Right Out）</span></td><td class='ses'>1958-07-03 · 同上</td><td class='dur'>7:04</td></tr><tr><td class='pos'>A4</td><td class='tt'>Two Bass Hit</td><td><span class="cn">Dizzy Gillespie + John Lewis</span></td><td class='ses'>1958-07-03 · 同上</td><td class='dur'>4:13</td></tr><tr><td class='pos'>B1</td><td class='tt'>Nutty</td><td><span class="cn">Thelonious Monk</span></td><td class='ses'>**1963-07-04** · 新港现场 · **Pee Wee Russell** 单簧管 / **Charlie Rouse** / Monk / **Butch Warren** / Dunlop · **立体声**</td><td class='dur'>13:55</td></tr><tr><td class='pos'>B2</td><td class='tt'>Blue Monk</td><td><span class="cn">Thelonious Monk</span></td><td class='ses'>1963-07-04 · 同上</td><td class='dur'>11:15</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>This Columbia LP features Miles Davis' Sextet (with John Coltrane and Cannonball Adderley) and the Thelonious Monk Quartet (with Pee Wee Russell) at the 1958 Newport Jazz Festival;</p></div><div class="zh-col"><p>这张 Columbia 专辑收录的是 Miles Davis 六重奏（有 John Coltrane 与 Cannonball Adderley）以及 Thelonious Monk 四重奏（有 Pee Wee Russell）在 1958 年新港爵士音乐节上的演出；</p></div></div><div class="pair"><div class="en-col"><p>their rapid version of "Ah Leu Cha" is thunderous and "Straight No Chaser" swings like mad.</p></div><div class="zh-col"><p>他们那首疾速的《Ah Leu Cha》如同雷霆万钧，而《Straight No Chaser》摇摆得发狂。</p></div></div><div class="pair"><div class="en-col"><p>This set also includes three laid-back selections ("On Green Dolphin Street," "Fran Dance," and "Stella by Starlight") from a slightly earlier studio date, along with a different version of "On Green Dolphin Street" from 1961.</p></div><div class="zh-col"><p>这张碟还收录了稍早一次棚录中的三首舒缓曲目（《On Green Dolphin Street》《Fran Dance》《Stella by Starlight》），以及 1961 年的另一个版本《On Green Dolphin Street》。</p></div></div><div class="pair"><div class="en-col"><p>This classic music has since been reissued on CD.</p></div><div class="zh-col"><p>这些经典录音此后已再版成 CD。</p></div></div><div class="pair"><div class="en-col"><p>© Scott Yanow /TiVo</p></div><div class="zh-col"><p>© Scott Yanow /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主与编号：AllMusic mw0002610190</p><p class="nb">AllMusic 专辑页 <strong>mw0002610190</strong>（发布组 <strong>mr0004073554</strong>）✓✓：<strong>Release Date 1964</strong> ✓✓、<strong>Duration 51:00</strong> ✓✓、<strong>六曲曲目表</strong> ✓✓、乐评署名 <strong>Scott Yanow</strong> ✓✓；另列 2014-01-14 的 <strong>Legacy</strong> LP 再版，目录号 <strong>8888376100</strong> ✓✓。唱片目录号是 <strong>Columbia CL 2178（单声道）/ CS 8978（立体声）</strong> ✓✓。六曲时长相加：5:47 + 8:46 + 7:04 + 4:13 + 13:55 + 11:15 = <strong>51:00</strong> ✓✓ —— 与页面标称严丝合缝 ✓✓ ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐⭐ 最大的硬错：那三首棚录曲根本不在本碟上</p><p class="nb">乐评说本碟「还包括三首舒缓的棚录曲」——<strong>这张 LP 上没有这三首</strong> ✓✓。全碟只有六首：Miles 现场四首 + Monk 现场两首，加起来正好是 AllMusic 页面标称的 51:00 ✓✓。那三首的真正出处是 <strong>1958-05-26 哥伦比亚 30th Street 棚</strong>的那一场：<strong>《On Green Dolphin Street》9:48 / 《Fran-Dance》5:47 / 《Stella By Starlight》4:44</strong>（同一场还有《Love For Sale》✓✓），制作 <strong>Cal Lampley</strong> ✓✓，钢琴 <strong>Bill Evans</strong>、鼓 <strong>Jimmy Cobb</strong> ✓✓；首发在 Columbia 的 <strong>《Jazz Track》</strong>（与《Ascenseur pour l'échafaud》原声带拼在一张 LP 上 ✓✓），1973 年重发为《Basic Miles》✓✓，日本 1974 年为《1958 Miles》✓✓，2000 年的 Mosaic/Columbia 盒装《The Complete Columbia Recordings of Miles Davis with John Coltrane》把它收在第三、四张 CD ✓✓。<strong>Yanow 极可能是把那张盒装的内容当成了本碟的内容</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐⭐ 「1961 年的另一版《On Green Dolphin Street》」指的多半是 Blackhawk</p><p class="nb">Miles 确实在 1961 年 4 月录过《On Green Dolphin Street》，但那是 <strong>旧金山 Blackhawk Supper Club 的现场版</strong>（12:02 ✓✓，第二场 ✓✓；Losin 的场次表把该晚记作 4 月 22 日，并注明日期也常被写成 4 月 14–15 与 21–22 两说 ✓✓）。阵容是 Miles 五重奏：<strong>Hank Mobley</strong> 上低音 · <strong>Wynton Kelly</strong> 钢琴 · <strong>Paul Chambers</strong> 贝斯 · <strong>Jimmy Cobb</strong> 鼓 ✓✓ —— <strong>没有 Monk</strong> ✓✓。它首发在 Columbia《In Person Saturday Nights at the Blackhawk, San Francisco, Volume II》（C2L 20 / CS 820，1961 ✓✓），<strong>2003 年的 24-bit 重制才把这版补进去</strong> ✓✓，另收在 Magnetic MRCD 125 与 Mosaic 的《In Person Friday and Saturday Nights at the Blackhawk》盒里 ✓✓。<strong>它同样不在《Miles &amp; Monk at Newport》上</strong> ✓✓ —— 所以乐评这一句里，前半错、后半也错 ✓✓ ✓✓。</p></div></li><li><span class="n">4</span><div><p class="nt">⚠️⭐⭐⭐ 年份硬错：Monk 的两首录于 1963 年，不是 1958 年</p><p class="nb">B 面两首《Nutty》《Blue Monk》录于 <strong>1963-07-04</strong> ✓✓，比 A 面的 1958-07-03 <strong>晚整整五年</strong> ✓✓。乐评把两场一并算进「1958 年新港」，是把拼装碟的标题当成了事实 ✓✓。<strong>两个夜晚确实都在新港</strong> ✓✓，但不是同一年、不是同一晚、也不是同一批乐手 ✓✓ ✓✓。</p></div></li><li><span class="n">5</span><div><p class="nt">⚠️⭐⭐ 「两位从未同台」——标题造成的最大错觉</p><p class="nb">这是一张<strong>拼装碟</strong>（split album）✓✓：Miles 1958 年 7 月 3 日的六重奏，对面是 Monk 1963 年 7 月 4 日的四重奏 ✓✓。<strong>两人在任何一晚都没有同台</strong> ✓✓；原内页（Willis Conover 执笔）已经写明 ✓✓。John Ephland 在《Down Beat》1994 年 5 月的评论里还专门写道：初代买家很可能真以为这两位爵士巨匠在同一届音乐节、甚至同台演出过 ✓✓ ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⚠️⭐⭐ Conover 的原内页把钢琴手写错了</p><p class="nb">原内页把 1958 年那台的钢琴写成 <strong>Wynton Kelly</strong>，实际弹琴的是 <strong>Bill Evans</strong> ✓✓ —— Ephland 明说 Conover「本人就在现场，却错误地把 Davis 的钢琴手列成 Wynton Kelly」✓✓。这张错字一直印在封套上，<strong>到 2013 年还有买家在 Discogs 评论区为此争论</strong>（还有买家直接留言「Bill Evans NOT Wynton Kelly」）✓✓ ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 单声道 / 立体声里的猫腻</p><p class="nb"><strong>Miles 1958 年那场是单声道录的，Monk 1963 年那场是立体声</strong> ✓✓。因此：<strong>单声道版 CL 2178 把 Monk 的立体声折成单声道</strong> ✓✓；<strong>立体声版 CS 8978 则把 Miles 的单声道电子重混成假立体声</strong> ✓✓。AllMusic 曲目表把六首都标成 [Mono Version] ✓✓，那说的是<strong>CD 上收录的版本</strong>，不等于原版 LP 的声轨分布 ✓✓ ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 「Ah-Leu-Cha 雷霆万钧」有旁证，而当年评价恰恰相反</p><p class="nb">Miles 官网《At Newport 1958》词条记：Miles 途中堵车差点误场 ✓✓，柯川被要求缩短 solo ✓✓，《Ah-Leu-Cha》里他「抢进本该属于他的两个八小节」，<strong>整场下来确立了主角地位</strong> ✓✓；Adderley 起初收获长掌声，后来退到背景 ✓✓。而<strong>当年的《Down Beat》完全相反</strong>：Don Gold 写这组「<strong>did not perform effectively</strong>」，说柯川像「<strong>the personification of motion-without-progress in jazz</strong>」，还写 Chambers「<strong>was drowned often by Cobb's oppressive support</strong>」✓✓ —— Gold 也提到只有《Fran Dance》（以及部分《Bye Bye Blackbird》）因为 Cobb 收敛了些才好听 ✓✓。<strong>当年的冷评与今天的盛赞，是同一批录音的两面</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ Ellington 之夜，Miles 一首 Ellington 都没演</p><p class="nb">1958-07-03 是「<strong>Duke Ellington 之夜</strong>」✓✓，同台还有 Ellington 大乐队（客串 Gerry Mulligan 与 Mahalia Jackson ✓✓）、Dave Brubeck 四重奏 ✓✓、Marian McPartland 三重奏 ✓✓。<strong>Miles 一首 Ellington 曲都没演</strong> ✓✓；Don Gold 记下 Miles 的回应是：把熟悉的曲目演好，本身就是最好的致敬 ✓✓。顺带一提，<strong>Miles 一生从未录音演过 Ellington 的曲子</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ Pee Wee Russell 是自己点的菜</p><p class="nb">Russell 当时是 Columbia 的<strong>新签约艺人</strong>（刚与 Marshall Brown 录完《New Groove》 ✓✓），两人凑在一起先是厂牌的生意原因 ✓✓；更有意思的是，Russell 因为在纽约 Five Spot 看过 Monk 一场、提前做了功课，<strong>自己挑了《Nutty》和《Blue Monk》两首</strong> ✓✓ —— 他甚至没法提前与乐队合练 ✓✓。Ephland 认为这是一次「两代人的尝试性交汇」，也替他们错过《Epistrophy》《Light Blue》《Criss-Cross》的二重奏机会感到可惜 ✓✓ ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐⭐ 曲名与署名的小细节</p><p class="nb">乐评写 <strong>「Ah Leu Cha」</strong>（无连字符），唱片标签写 <strong>「Ah-Leu-Cha」</strong> ✓✓；乐评写 <strong>「Fran Dance」</strong>，标签写 <strong>「Fran-Dance」</strong> ✓✓，另有别名 <strong>「Put Your Little Foot Right Out」</strong> ✓✓。作曲署名：「Ah-Leu-Cha」<strong>Charlie Parker</strong> ✓✓、「Straight, No Chaser」<strong>Thelonious Monk</strong> ✓✓、「Fran-Dance」<strong>Miles Davis</strong> ✓✓、「Two Bass Hit」<strong>Dizzy Gillespie + John Lewis</strong> ✓✓、「Nutty」「Blue Monk」<strong>Monk</strong> ✓✓。另注：<strong>Adderley 在《Bye Bye Blackbird》里整曲 lay out</strong> ✓✓ —— 但那一首在 1964 年的首版 LP 上并不存在 ✓✓ ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐ 完整版在哪买得到</p><p class="nb">1964 首版六首 ✓✓；《Bye Bye Blackbird》《The Theme》<strong>到 1982 年的《Newport Jazz Festival Live》（C2 38262）才首次发行</strong> ✓✓。<strong>1994 年 Sony 两 CD《Miles And Monk At Newport》（SRCS 9732/9733）</strong>把两个夜晚完整放出：Miles 一侧七首（含 Introduction、Bye Bye Blackbird、The Theme ✓✓），Monk 一侧六首（Introduction、Criss-Cross、Light Blue、Nutty、Blue Monk、Epistrophy ✓✓）—— <strong>John Ephland 的《Down Beat》1994 年 5 月评论评的就是这个两 CD 版</strong> ✓✓ ✓✓。另外：<strong>2001 年《At Newport 1958》（CK 85202）</strong>只收 Miles 一场 ✓✓；<strong>2000 年 Mosaic 九 LP / 六 CD 盒</strong>把两场与那批棚录曲一并收齐 ✓✓；1973 年 Columbia 另有扩版 LP《Miles &amp; Coltrane》✓✓ 与《Jazz at the Plaza》（1958-09-09 纽约广场饭店现场 ✓✓）✓✓ ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐ AllMusic 自身的元数据也乱了套</p><p class="nb">页面把一张一半是 Monk 的拼装碟，风格标成 <strong>Hard Bop / Jazz Instrument / Trumpet Jazz</strong> ✓✓ —— 挺别扭 ✓✓。更要命的是它的 <strong>Recording Date 字段写成「May 26, 1958 - April 15, 1961」</strong> ✓✓：起点正是那批棚录曲的 1958-05-26 ✓✓，终点则与 1961 年 4 月 Blackhawk 场次（日期常写作 4 月 14–15 / 21–22 ✓✓）相合 ✓✓ —— <strong>也就是说，AllMusic 把乐评犯的那个错，原样写进了自己的元数据字段里</strong> ✓✓，与同一页的六首曲目表自相矛盾 ✓✓ ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span>AllMusic 专辑页《Miles &amp; Monk at Newport》乐评｜Scott Yanow｜© Scott Yanow /TiVo｜本次译稿底本：用户提供的全文</span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/miles-monk-at-newport-mw0002610190">AllMusic 专辑页《Miles &amp; Monk at Newport》（mw0002610190，发布组 mr0004073554：1964 发行、51:00 时长、六曲曲目表与时长、Recording Date 字段 May 26 1958 - April 15 1961、风格标注、2014 年 Legacy LP 8888376100、Scott Yanow 乐评）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/master/123225">The Miles Davis Sextet &amp; The Thelonious Monk Quartet – Miles &amp; Monk At Newport（master 123225，63 个版本：CL 2178 单声道 / CS 8978 立体声、卷带 CQ 647、日本 CBS YS-392-C / SOPZ-10 / 15AP 541 / 20AP 1404、CD 32DP 522 / SRCS 5698、2013 Record Store Day 180g 单声道与 Music on Vinyl MOVLP962、2017 FLAC、2018 Cornbread CRNBR16051；制作 Teo Macero、内页 Willis Conover、Adderley 与柯川只参与 A1–A3、Russell 参与 B1–B2）</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Miles_%26_Monk_at_Newport">《Miles &amp; Monk at Newport》词条（1964 年 6 月发行、录音 1958-07-03 与 1963-07-04、LP 51:00 / CD 1:31:39、双方编制、拼装碟与「两人从未同台」、单声道与立体声的下折与重混、1973 年扩版《Miles &amp; Coltrane》、SRCS 9732-3 两 CD 曲目）</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/The_Complete_Columbia_Recordings_of_Miles_Davis_with_John_Coltrane">《The Complete Columbia Recordings of Miles Davis with John Coltrane》词条（第三张 CD 的「On Green Dolphin Street」「Fran-Dance」「Stella by Starlight」原始发行片名为《Jazz Track》，第四张 CD 的「Love For Sale》原始发行片名为《1958 Miles》，以及全盒人员分工）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/512383">Miles Davis &amp; John Coltrane – The Complete Columbia Recordings 1955-1961（release 512383，Mosaic/Columbia C6K 65833 六 CD 盒 2000：3-7 至 4-1 的曲目与时长、制作 Cal Lampley、各场录音日期 26-May-1958 与 3-Jul-1958、Bill Evans 与 Jimmy Cobb 的分工）</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/On_Green_Dolphin_Street_(song)">《On Green Dolphin Street (song)》词条（各版本年表：1958 年 Miles 六重奏版首发于《Jazz Track》，1961 年 Miles 五重奏版出自旧金山 Blackhawk、2003 年才补进《In Person Saturday Night at the Blackhawk, San Francisco, Volume II》）</a></span></li><li><span class="k">Down Beat</span><span><a href="https://cannonball-adderley.com/miles/miles04.htm">John Ephland, 「Miles and Monk at Newport」,《Down Beat》1994 年 5 月（cannonball-adderley.com 全文转载：两 CD 版评述、Conover 误记 Wynton Kelly、Russell 自己选曲与 Columbia 新约背景、1963 年观众 36,000 人、Don Gold 当年评论原文引述、Adderley 在《Bye Bye Blackbird》lay out）</a></span></li><li><span class="k">官网</span><span><a href="https://www.milesdavis.com/albums/at-newport-1958/">Miles Davis 官网《At Newport 1958》词条（1958-07-03 的 Duke Ellington 之夜、同台嘉宾、Miles 堵车差点误场、柯川被要求缩短 solo 并在《Ah-Leu-Cha》抢进两个八小节、Adderley 由盛转隐）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/34977332">Miles Davis – At Newport 1958（release 34977332，CK 85202，2001：内页注明「原本出自 Miles &amp; Monk At Newport（CL 2178/CS 8978）」与「《Bye Bye Blackbird》《The Theme》原本出自 Newport Jazz Festival Live（C2 38262）」、Mark Wilder 重制、Bill Evans 署名）</a></span></li><li><span class="k">场次库</span><span><a href="https://plosin.com/MilesAhead/Sessions.aspx?s=610422">Peter Losin, 「Miles Ahead」 场次资料库：1961 年 4 月 22 日旧金山 Blackhawk Supper Club 场（第二场第 4 首「On Green Dolphin Street」12:02，编制 Miles / Hank Mobley / Wynton Kelly / Chambers / Cobb；并注明 Columbia 实际只录了两个夜晚、日期常被写作 4 月 14–15 与 21–22）</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

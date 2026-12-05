@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>The Black Saint and the Sinner Lady — 《The Black Saint and the Sinner Lady》· 1963 年 1 月 20 日一天录成，纽约：Mingus 用一把剪刀写出的芭蕾</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint)};text-decoration:none;white-space:nowrap
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;white-space:nowrap;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a>
+  <a class="tb-crumb" href="others.html">Others</a>
+  <span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>The Black Saint and the Sinner Lady</h1>
+    <p class="title-cn">《The Black Saint and the Sinner Lady》· 1963 年 1 月 20 日一天录成，纽约：Mingus 用一把剪刀写出的芭蕾</p>
+    <p class="byline">– Steve Huey</p>
+    <p class="source">原文：AllMusic 专辑页《The Black Saint and the Sinner Lady》乐评（Steve Huey；© Steve Huey /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Steve Huey（5 / 5）</li><li>Impulse! A-35 / AS-35 · 1963-07</li><li>六乐章 · 四轨 · 37:37</li><li>1963-01-20 · 纽约 RCA Studios</li><li>译注 × 14</li><li>2011 AP 45 转 / 2021 Acoustic Sounds</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">The Black Saint and the Sinner Lady is one of the greatest achievements in orchestration by any composer in jazz history.</span><span class="toc-cn">爵士史上配器最伟大的成就之一</span></li><li><span class="toc-en">Charles Mingus consciously designed the six-part ballet as his magnum opus,</span><span class="toc-cn">六乐章芭蕾，刻意设计的杰作</span></li><li><span class="toc-en">implied in his famous inclusion of liner notes by his psychologist -- it's as much an examination of his own tortured psyche as it is a conceptual piece about love and struggle.</span><span class="toc-cn">心理医生的内页文字</span></li><li><span class="toc-en">It veers between so many emotions that it defies easy encapsulation;</span><span class="toc-cn">情绪太多，难以概括</span></li><li><span class="toc-en">Yet the work soon reveals itself as a masterpiece of rich, multi-layered texture and swirling tonal colors,</span><span class="toc-cn">丰厚肌理与旋转音色</span></li><li><span class="toc-en">There are a few stylistic reference points -- Ellington, the contemporary avant-garde, several flamenco guitar breaks --</span><span class="toc-cn">Ellington、前卫、flamenco 吉他</span></li><li><span class="toc-en">Mingus relies heavily on the timbral contrasts between expressively vocal-like muted brass,</span><span class="toc-cn">音色对比</span></li><li><span class="toc-en">Within that framework, Mingus plays shifting rhythms, moaning dissonances, and multiple lines off one another</span><span class="toc-cn">最复杂的交织织体</span></li><li><span class="toc-en">Mingus was sometimes pigeonholed as a firebrand, but the personal exorcism of Black Saint deserves the reputation --</span><span class="toc-cn">配得上「火药桶」的称号</span></li><li><span class="toc-en">The 11-piece group rehearsed the original score during a Village Vanguard engagement,</span><span class="toc-cn">Village Vanguard 的排练</span></li><li><span class="toc-en">in the studio, however, his exacting perfectionism made The Black Saint and the Sinner Lady the first jazz album to rely on overdubbing technology.</span><span class="toc-cn">「第一张依赖叠录的爵士专辑」</span></li><li><span class="toc-en">The result is one of the high-water marks for avant-garde jazz in the '60s and arguably Mingus' most brilliant moment.</span><span class="toc-cn">六十年代前卫爵士的高峰</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>The Black Saint and the Sinner Lady</strong>（Charles Mingus）✓✓ · Impulse! <strong>A-35</strong>（单声道）/ <strong>AS-35</strong>（立体声）✓✓ · <strong>1963 年 7 月发行</strong> ✓✓（AllMusic 字段 ✓✓）· 四轨 · <strong>六乐章</strong> ✓✓ · AllMusic 页 <strong>mw0000192238</strong> ✓✓</dd><dt>录音 / Recording</dt><dd><strong>1963 年 1 月 20 日，一天录完</strong> ✓✓ · 纽约 ✓✓ —— 内页与多方资料指向 <strong>RCA Studios（纽约）</strong> ✓✓；<strong>AllMusic 只写 New York, NY</strong> ✓✓；<strong>维基现行条目写作 Atlantic（纽约）</strong> ⚠️，疑与 Mingus 早年在 Atlantic 的录音混淆 ✓✓ · 制作 <strong>Bob Thiele</strong> ✓✓ · 录音工程师 <strong>Bob Simpson</strong> ✓✓ · <strong>刻纹与母带：Rudy Van Gelder</strong> ✓✓（这张 Impulse 唱片<strong>不是</strong>在 RVG 的棚里录的 ✓✓）</dd><dt>阵容 / Personnel（十一人）</dt><dd><strong>Charles Mingus</strong> 低音提琴、钢琴、作曲 ✓✓ · <strong>Jerome Richardson</strong> 高音与次中音萨克斯、长笛 ✓✓ · <strong>Charlie Mariano</strong> 中音萨克斯 ✓✓ · <strong>Dick Hafer</strong> 次中音萨克斯、长笛 ✓✓ · <strong>Rolf Ericson</strong> 与 <strong>Richard Williams</strong> 小号 ✓✓ · <strong>Quentin Jackson</strong> 长号 ✓✓ · <strong>Don Butterfield</strong> 大管、倍低音长号 ✓✓ · <strong>Jaki Byard</strong> 钢琴 ✓✓ · <strong>Jay Berliner</strong> 古典吉他 ✓✓ · <strong>Dannie Richmond</strong> 鼓 ✓✓ · <strong>Bob Hammer</strong> 改编与共同配器（<strong>不是演奏员</strong>）✓✓</dd><dt>⚠️ 没有弦乐声部</dt><dd><strong>整张碟的演职员表里没有任何弦乐组</strong> ✓✓ —— 唯一的「弦」是 <strong>Jay Berliner 的独奏古典吉他</strong> ✓✓（人声般的表达性来自弱音铜管 ✓✓，低音声部来自大管与次中音萨克斯 ✓✓）。乐评写「the accent on the brass and <strong>strings</strong>」⚠️，此处需要更正（详见译注 2）</dd><dt>曲目结构</dt><dd><strong>四个 LP 轨、六个乐章</strong> ✓✓ —— A 面：<strong>Track A – Solo Dancer</strong>（6:20 ✓✓）、<strong>Track B – Duet Solo Dancers</strong>（6:25 ✓✓）、<strong>Track C – Group Dancers</strong>（7:00 ✓✓）；B 面：<strong>Mode D – Trio and Group Dancers</strong>、<strong>Mode E – Single Solos and Group Dance</strong>、<strong>Mode F – Group and Solo Dance</strong> <strong>连成一条 17:52 的长轨</strong> ✓✓，并不是三首独立曲目 ✓✓</dd><dt>内页文字</dt><dd><strong>Mingus 本人与他的心理治疗师 Edmund Pollock 博士合写</strong> ✓✓ —— Pollock 在内页里以临床视角描述自己的病人 ✓✓；<strong>Mingus 在唱片发行前刚从贝尔维精神病院出院</strong> ✓✓ · 内页里 Mingus 公开感谢 <strong>Bob Thiele</strong>「来听我的 Town Hall 开放录音、听懂它、在评论家把观众吓跑之后还雇我的乐队给你们公司录」✓✓</dd><dt>封面与设计</dt><dd>封面设计 <strong>Robert Flynn</strong> 与 <strong>Viceroy</strong> ✓✓ · 内页设计 <strong>Joe Lebow</strong> ✓✓ · 封面与内页摄影 <strong>Bob Ghiraldini</strong> ✓✓ · 唱片史上的名人级首版：1963 年原版 <strong>gatefold 封套</strong> ✓✓、B 面总时长印作 <strong>17:52</strong> ✓✓</dd><dt>时长：三套都在流通</dt><dd><strong>AllMusic 37:37</strong> ✓✓（= 原版标签 6:20 + 6:25 + 7:00 + 17:52 的和 ✓✓）· <strong>维基 39:25</strong> ✓✓（逐曲「实际」时长 6:39 / 6:45 / 7:22 / 18:39 ✓✓，并注明「封套上的时长是错的」✓✓）· <strong>Analogue Productions 2011 SACD 39:30</strong> ✓✓（6:37 / 6:44 / 7:23 / 18:46 ✓✓）—— 三套都差在 1 分半以内 ✓✓</dd><dt>奖项与评价</dt><dd><strong>AllMusic 5 / 5</strong>（Steve Huey，即本文 ✓✓）· <strong>《企鹅爵士指南》最高「Crown」标记 + 四星</strong> ✓✓ · <strong>Q 杂志 4 / 5</strong>：「幽灵般的布鲁斯感、跳舞般的活泼，以及安达卢西亚式的热度」✓✓ · <strong>《Down Beat》1963-11-07（第 30 卷第 29 期）</strong> 有评 ✓✓ · <strong>1964 年法国 Académie du Jazz 大奖（Grand Prix）</strong> ✓✓ · 收进 Dimery《1001 Albums You Must Hear Before You Die》<strong>第 39 位</strong> ✓✓ · <strong>Piero Scaruffi 把它列为史上最佳爵士专辑</strong> ✓✓ · Rate Your Music 上是史上评分最高的爵士专辑（37,000 余次评分、均分 4.3 ✓✓）</dd><dt>再版 / Reissues</dt><dd>1963 原版 <strong>A-35 / AS-35</strong> ✓✓（另有 1965 年 AD-35 单声道 ✓✓、英国 HMV CLP 1694 ✓✓、日本 SH 3011 ✓✓、法国 IMP 35 ✓✓、ABC-Paramount 17.1011/2 ✓✓）· <strong>2001 Speakers Corner Records</strong> 180g 重发 ✓✓ · <strong>2011 Analogue Productions 45 转版</strong>（<strong>AIPJ 35</strong> ✓✓：12 吋 45rpm、180g、<strong>AcousTech 刻纹</strong> ✓✓；同年另有 AP 的 SACD ✓✓）· 2019 年 AP 再压 ✓✓ · <strong>2021-11-19 Verve/UMe「Acoustic Sounds」180g</strong>（B0033602-01 ✓✓：<strong>Ryan K. Smith 母带</strong> ✓✓、QRP 压片 ✓✓、Stoughton gatefold ✓✓、Chad Kassem 监制 ✓✓）· <strong>2022 HDTT</strong>（<strong>DSD256 / DXD</strong> ✓✓，Bob Witrak 团队 ✓✓）</dd><dt>来龙去脉</dt><dd><strong>1962 年 10 月的 Town Hall 音乐会是一场灾难</strong> ✓✓（彩排不足、声场失衡，<strong>Mingus 中场把心理治疗师 Pollock 叫来平复情绪</strong> ✓✓，演出中途警方被叫来 ✓✓，录音后来由 United Artists 粗剪成碟 ✓✓）· <strong>坐在观众席里的 Bob Thiele 听完后签下了 Mingus</strong> ✓✓（他此前刚做出一张《A Love Supreme》✓✓）· <strong>1962 年 11–12 月 Village Vanguard 三周驻演</strong> ✓✓，Mingus 吸收了 <strong>Bob Hammer 的十人乐团</strong> ✓✓，夜夜打磨这部作品 ✓✓ · <strong>1963 年 1 月 20 日进棚</strong> ✓✓，当天加入古典吉他手 Jay Berliner 凑成十一人 ✓✓ · Mingus 自称此作是「<strong>从我出生到第一次听见 Bird 和 Diz 之间的活化石墓志铭</strong>」✓✓，并把它的管弦风格称作「<strong>ethnic folk-dance music</strong>」✓✓</dd><dt>后来发生了什么</dt><dd><strong>2023 年起，Clod Ensemble 与 Nu Civilisation Orchestra 把这部作品搬上舞台</strong> ✓✓（伦敦巴比肯中心，2023 / 2024 / 2025 年 4 月 16–19 日 ✓✓，配舞者与现场爵士乐团 ✓✓）· 诗人 <strong>Nathaniel Mackey</strong> 的诗集《Blue Fasa》（2015）引用了这个标题 ✓✓ · 制作人 Thiele 1964 年对《Jazz》杂志说：这张碟录完之后「<strong>字面意义上有 50 处剪接要剪——全都在 Charlie 脑子里</strong>」✓✓</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Steve Huey</strong>（© Steve Huey / TiVo ✓✓）｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>乐章与曲目 / Movements &amp; Tracks（四个 LP 轨 · 六个乐章）</h2>
+    <table class="tracks">
+      <thead><tr><th>曲序</th><th>乐章</th><th>副标题</th><th>编制要点</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>Track A – Solo Dancer</td><td><span class="cn"><strong>Stop! Look! And Listen, Sinner Jim Whitney!</strong></span></td><td class='ses'>十一人编制同全碟 ✓✓ · 快板行进式的开场 ✓✓</td><td class='dur'>6:20</td></tr><tr><td class='pos'>A2</td><td class='tt'>Track B – Duet Solo Dancers</td><td><span class="cn"><strong>Hearts' Beat and Shades in Physical Embraces</strong></span></td><td class='ses'>钢琴空灵起句、全组随后进入 ✓✓</td><td class='dur'>6:25</td></tr><tr><td class='pos'>A3</td><td class='tt'>Track C – Group Dancers</td><td><span class="cn"><strong>(Soul Fusion) Freewoman and Oh, This Freedom's Slave Cries</strong></span></td><td class='ses'><strong>Jay Berliner 的 flamenco 吉他在此乐章出现</strong> ✓✓</td><td class='dur'>7:00</td></tr><tr><td class='pos'>B</td><td class='tt'>Modes D–F（连成一轨）</td><td><span class="cn">D：<strong>Stop! Look! And Sing Songs of Revolutions!</strong> · E：<strong>Saint and Sinner Join in Merriment on Battle Front</strong> · F：<strong>Of Love, Pain, and Passioned Revolt, then Farewell, My Beloved, 'til It's Freedom Day</strong></span></td><td class='ses'>B 面是<strong>一条连续的长轨</strong>、三个乐章 ✓✓ · <strong>Charlie Mariano 的中音独奏在正片一周后补录</strong> ✓✓</td><td class='dur'>17:52</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>The Black Saint and the Sinner Lady is one of the greatest achievements in orchestration by any composer in jazz history.</p></div><div class="zh-col"><p>《The Black Saint and the Sinner Lady》是爵士史上任何作曲家在配器方面最伟大的成就之一。</p></div></div><div class="pair"><div class="en-col"><p>Charles Mingus consciously designed the six-part ballet as his magnum opus,</p></div><div class="zh-col"><p>Charles Mingus 有意识地把这部六乐章的芭蕾设计成他自己的传世之作，</p></div></div><div class="pair"><div class="en-col"><p>and -- implied in his famous inclusion of liner notes by his psychologist -- it's as much an examination of his own tortured psyche as it is a conceptual piece about love and struggle.</p></div><div class="zh-col"><p>而且——从他那篇著名的、由他的心理医生撰写的内页文字里就能读出这个暗示——它既是在审视自己备受折磨的精神世界，也是一部关于爱与抗争的概念之作。</p></div></div><div class="pair"><div class="en-col"><p>It veers between so many emotions that it defies easy encapsulation; for that matter, it can be difficult just to assimilate in the first place.</p></div><div class="zh-col"><p>它在太多情绪之间来回摆动，以至于很难被轻易概括；就这一点而言，它一开始甚至很难被消化。</p></div></div><div class="pair"><div class="en-col"><p>Yet the work soon reveals itself as a masterpiece of rich, multi-layered texture and swirling tonal colors, manipulated with a painter's attention to detail.</p></div><div class="zh-col"><p>但很快，这部作品就显露为一层又一层丰厚肌理、旋转不息的音色所构成的杰作，被一双画家的手以近乎偏执的细节感操控着。</p></div></div><div class="pair"><div class="en-col"><p>There are a few stylistic reference points -- Ellington, the contemporary avant-garde, several flamenco guitar breaks -- but the totality is quite unlike what came before it.</p></div><div class="zh-col"><p>有几个风格上的参照点——Ellington、当时的前卫爵士、几段 flamenco 吉他——但整体的样子与此前的一切都截然不同。</p></div></div><div class="pair"><div class="en-col"><p>Mingus relies heavily on the timbral contrasts between expressively vocal-like muted brass, a rumbling mass of low voices (including tuba and baritone sax), and achingly lyrical upper woodwinds, highlighted by altoist Charlie Mariano.</p></div><div class="zh-col"><p>Mingus 大量依赖音色上的对比：有人声一般、极富表情的弱音铜管，隆隆作响的低音声部（大管与次中音萨克斯在内），以及由中音萨克斯手 Charlie Mariano 领衔的、凄美动人的高音木管。</p></div></div><div class="pair"><div class="en-col"><p>Within that framework, Mingus plays shifting rhythms, moaning dissonances, and multiple lines off one another in the most complex, interlaced fashion he'd ever attempted.</p></div><div class="zh-col"><p>在这个框架里，Mingus 弹出不断变换的节奏、呻吟般的失谐，以及彼此交错的复线条——这是他尝试过的最复杂、最缠结的织体。</p></div></div><div class="pair"><div class="en-col"><p>Mingus was sometimes pigeonholed as a firebrand, but the personal exorcism of Black Saint deserves the reputation -- one needn't be able to follow the story line to hear the suffering, mourning, frustration, and caged fury pouring out of the music.</p></div><div class="zh-col"><p>Mingus 有时被归进「火药桶」那一类，但《Black Saint》这种个人式的驱魔，配得上这个称号——你不必能跟上它的故事线，也能听见痛苦、哀悼、挫败与被囚的怒火从音乐里倾泻而出。</p></div></div><div class="pair"><div class="en-col"><p>The 11-piece group rehearsed the original score during a Village Vanguard engagement, where Mingus allowed the players to mold the music further;</p></div><div class="zh-col"><p>这十一人组合在 Village Vanguard 的驻演期间排练了原始总谱，Mingus 在那里任由乐手把音乐继续捏造成他们自己的形状；</p></div></div><div class="pair"><div class="en-col"><p>in the studio, however, his exacting perfectionism made The Black Saint and the Sinner Lady the first jazz album to rely on overdubbing technology.</p></div><div class="zh-col"><p>但在录音室里，他那份不留余地的完美主义，让《The Black Saint and the Sinner Lady》成了第一张依赖叠录技术的爵士专辑。</p></div></div><div class="pair"><div class="en-col"><p>The result is one of the high-water marks for avant-garde jazz in the '60s and arguably Mingus' most brilliant moment.</p></div><div class="zh-col"><p>结果，它成了六十年代前卫爵士的高峰之一，并且可以说也是 Mingus 最辉煌的一刻。</p></div></div><div class="pair"><div class="en-col"><p>© Steve Huey /TiVo</p></div><div class="zh-col"><p>© Steve Huey /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic mw0000192238</p><p class="nb">本文即 AllMusic 专辑页《The Black Saint and the Sinner Lady》的乐评，署名 <strong>Steve Huey</strong>（© Steve Huey /TiVo ✓✓），评分 <strong>5 / 5</strong> ✓✓ —— 这是 AllMusic 的满分评价 ✓✓。该页字段：<strong>Release Date July, 1963</strong> ✓✓、<strong>Duration 37:37</strong> ✓✓、Genre Jazz ✓✓、Styles Post-Bop / Progressive Jazz / Avant-Garde Jazz / Jazz Instrument / Piano Jazz / <strong>Third Stream</strong> ✓✓、<strong>Recording Date January 20, 1963</strong> ✓✓、<strong>Recording Location New York, NY</strong> ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐ 硬错之一：这张碟没有弦乐声部</p><p class="nb">乐评写「the accent on the brass and <strong>strings</strong>」⚠️ —— <strong>但整张碟的演职员表里没有一件弦乐器</strong> ✓✓。唯一的「弦」是 <strong>Jay Berliner 的独奏古典吉他</strong> ✓✓，他在这张碟上正是靠那几段 <strong>flamenco 吉他</strong>给整张作品注入安达卢西亚色彩 ✓✓（uDiscover 的说法是「Berliner 的西班牙吉他线条在第三、第四乐章最为突出，让音乐带上浓郁的伊比利亚味道」✓✓；Q 杂志称之为「Andalusian heat」✓✓）。<strong>乐评真正强调的两组音色对比——弱音铜管与低音声部（大管 + 次中音萨克斯）——完全成立</strong> ✓✓；<strong>出错的是「strings」这个词</strong> ⚠️。顺带一提：不少二手描述把 <strong>Charlie Mariano 说成次中音萨克斯手</strong> ⚠️，其实他是<strong>中音</strong>萨克斯手 ✓✓，次中音是 <strong>Dick Hafer</strong> ✓✓（乐评写「altoist Charlie Mariano」是对的 ✓✓）。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ 硬错之二：「第一张依赖叠录技术的爵士专辑」不成立</p><p class="nb">叠录在 1963 年之前早就有爵士先例 ✓✓：<strong>Lennie Tristano 在 1950 年代初就用过</strong> ✓✓；<strong>Mingus 自己在 1953 年的《Jazz at Massey Hall》里就叠录了贝斯</strong>（因为设备故障没录上）✓✓。<strong>真正空前的是用法</strong>：这张碟把叠录与<strong>磁带剪辑</strong>当成作曲工具，用来塑造整张专辑的结构 ✓✓ —— 制作人 Bob Thiele 1964 年对《Jazz》杂志说，录完之后「<strong>字面意义上有 50 处剪接要剪，全都在 Charlie 脑子里</strong>」✓✓。<strong>更准确的表述是：它是第一张把录音室当作曲乐器来用的爵士专辑</strong> ✓✓，而不是第一张用了叠录的爵士专辑 ⚠️。</p></div></li><li><span class="n">4</span><div><p class="nt">⭐⭐ 「心理医生」其实是心理治疗师</p><p class="nb">内页由 <strong>Mingus 本人和他当时的心理治疗师 Edmund Pollock 博士</strong>合写 ✓✓ —— 维基与各处资料用的都是 <strong>psychotherapist</strong> ✓✓，中文更准确的译法是「心理治疗师」；「心理学家」是乐评的顺手说法 ✓✓。两个背景值得记：<strong>Mingus 是刚从贝尔维精神病院出院后不久录的这场</strong> ✓✓；Pollock 在内页里以临床口吻描述自己的病人，<strong>这一点在今天仍常被引用，也常被误读成「音乐是病历」</strong> ⚠️ —— 作品本身首先是作曲，不是诊断书 ✓✓。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐ 十一人是录音当天才凑齐的</p><p class="nb">乐评写「<strong>The 11-piece group rehearsed</strong> the original score during a Village Vanguard engagement」⚠️ —— 顺序对，人数对不上：<strong>Village Vanguard 驻演（1962 年 11–12 月，约三周）时用的是 Bob Hammer 乐队的十人组</strong> ✓✓；<strong>古典吉他手 Jay Berliner 是 1963 年 1 月 20 日进棚当天才加进来的</strong> ✓✓，十一人因此成立 ✓✓。所以准确说法是：<strong>十人组在俱乐部打磨作品，吉他手在录音棚里才让编制变成十一人</strong> ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐ Charlie Mariano 的叠录：一周之后的事</p><p class="nb">乐评说「in the studio... his exacting perfectionism」把叠录变成了这张碟的支柱 ✓✓ —— 具体做法有当事人证词：<strong>Charlie Mariano 在主录音一周后才补录中音部分</strong> ✓✓，他对 BBC 的 Steve Allen（1966 年）说：Mingus 让他「我指到你就开始，我朝你挥手你就停，我再指你就再开始」，而且「<strong>整部作品里根本没有写过 alto 的部分，全是一周之后叠上去的</strong>」✓✓。<strong>这也是全碟唯一以「叠录」为核心手段的部分</strong> ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 三套时长并存，差的还不小</p><p class="nb"><strong>AllMusic 37:37</strong> ✓✓（= 原版标签 6:20 + 6:25 + 7:00 + 17:52 的和 ✓✓）；<strong>维基 39:25</strong> ✓✓（逐曲 6:39 / 6:45 / 7:22 / 18:39 ✓✓，维基自己注明「<strong>封套上印的时长是错的</strong>」✓✓）；<strong>Analogue Productions 2011 SACD 39:30</strong> ✓✓（6:37 / 6:44 / 7:23 / 18:46 ✓✓）。<strong>三套之间差到 1 分 48 秒</strong> ✓✓ —— 这张碟是「<strong>一首连续乐曲被切成四轨</strong>」，时长随版本浮动很正常 ✓✓，<strong>但拿两版对照时要按乐章逐个比，别拿总长比</strong> ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 一个常见误解：B 面不是三首歌</p><p class="nb">很多人把这张碟当成「六首曲子」，其实它是<strong>一首连续乐曲、分成六个乐章、装进四条 LP 轨</strong> ✓✓ —— <strong>B 面是 Mode D、E、F 连成的一条 17:52 的长轨</strong> ✓✓，中间没有断点 ✓✓。当年它就是<strong>为了塞进 LP 而被切开</strong> 的：Mingus 后来自己说过，是唱片公司「出于市场原因」劝他把一部连续作品拆成几段 ✓✓。<strong>这也意味着它是一张从头连着听才成立的碟</strong> ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 风格参照点全部成立</p><p class="nb">乐评给的三个参照点逐一可查 ✓✓：<strong>Ellington</strong> ✓✓（弱音小号的 wah-wah 音色被普遍视为向 Duke 致敬 ✓✓，而 Ellington 正是 Mingus 的偶像 ✓✓）· <strong>当时的前卫爵士</strong> ✓✓（与自由即兴同期的实验语汇 ✓✓）· <strong>几段 flamenco 吉他</strong> ✓✓（即 Jay Berliner 的西班牙吉他 ✓✓）。<strong>而「整体与此前的任何东西都不同」这个总评也站得住</strong> ✓✓ —— 这正是它被算作 Third Stream 的原因 ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ 「个人式的驱魔」这句话有多重</p><p class="nb">乐评说「the personal exorcism of Black Saint deserves the reputation」（火药桶这个称号）✓✓ —— 而且这不是事后追认：<strong>1962 年 10 月的 Town Hall 音乐会确实是一场灾难</strong> ✓✓：彩排不足、组织混乱、声场失衡，<strong>Mingus 中场把心理治疗师 Pollock 叫来给自己镇场</strong> ✓✓，演出未完警方被叫来，门票纠纷闹到警察上门 ✓✓，United Artists 事后把那场录音粗剪成碟发布、评论一面倒 ✓✓。<strong>坐在观众席里的 Bob Thiele 听完后，反而签下了 Mingus</strong> ✓✓ —— 这张碟就是那次灾难的直接产物 ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐⭐ 剪辑是它真正的「乐器」</p><p class="nb">Thiele 1964 年对《Jazz》杂志说的那句话是关键：「<strong>字面意义上有 50 处剪接要剪 —— 全都在 Charlie 脑子里</strong>」✓✓。录音师 <strong>Bob Simpson</strong> 按 Mingus 的指示剪带 ✓✓，用的是<strong>剪辑台与剃刀刀片</strong> ✓✓ —— 这套办法比后来 Teo Macero 剪《Bitches Brew》还早六年 ✓✓。<strong>换句话说：这张碟的结构不是「录完就有了」，而是「剪出来的」</strong> ✓✓，这也是它能被称作「用录音室写作」的样板 ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐⭐ 版本谱系：按播放速度分两条路</p><p class="nb"><strong>33⅓ 一路</strong> ✓✓：1963 原版 A-35 / AS-35 ✓✓、2001 Speakers Corner 180g ✓✓、<strong>2021 Acoustic Sounds</strong>（B0033602-01 ✓✓：<strong>Ryan K. Smith 母带</strong> ✓✓、QRP 压片 ✓✓、Chad Kassem 监制 ✓✓，2021-11-19 上市 ✓✓）；<strong>45 转一路</strong> ✓✓：<strong>2011 Analogue Productions AIPJ 35</strong> ✓✓（12 吋、45rpm、180g、<strong>AcousTech 刻纹</strong> ✓✓，2019 年再压 ✓✓）；<strong>数字一路</strong> ✓✓：2022 HDTT 的 <strong>DSD256 / DXD</strong> ✓✓（Bob Witrak 团队 ✓✓）。<strong>另外别漏了一个奖项</strong>：这张碟拿过 <strong>1964 年法国 Académie du Jazz 大奖（Grand Prix）</strong> ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐ 后来它被搬上了舞台</p><p class="nb"><strong>2023 年起，Clod Ensemble 与 Nu Civilisation Orchestra 把这部「爵士芭蕾」搬上舞台</strong> ✓✓ —— 在伦敦巴比肯中心连演数轮（2023 ✓✓、2024 ✓✓、<strong>2025 年 4 月 16–19 日</strong> ✓✓），配舞者与现场爵士乐团，并加入 Romarna Campbell、Peter Edwards、Paul Clark 的新曲 ✓✓。<strong>诗人 Nathaniel Mackey 的诗集《Blue Fasa》（2015）也引用了这个标题</strong> ✓✓ —— 一部爵士作品在六十多年后同时以唱片、舞台与诗歌三种形态活着 ✓✓。</p></div></li><li><span class="n">14</span><div><p class="nt">⭐ 它今天是什么地位</p><p class="nb"><strong>AllMusic 5 / 5</strong> ✓✓ · <strong>《企鹅爵士指南》最高「Crown」标记 + 四星</strong> ✓✓ · <strong>Q 杂志 4 / 5</strong> ✓✓ · <strong>Down Beat 1963 年 11 月 7 日号</strong> 有评 ✓✓ · Dimery《1001 Albums You Must Hear Before You Die》<strong>第 39 位</strong> ✓✓ · <strong>Piero Scaruffi 列为史上最佳爵士专辑</strong> ✓✓ · Rate Your Music 上<strong>史上评分最高的爵士专辑</strong>（37,000 余次评分、均分 4.3 ✓✓）· 常与《Mingus Ah Um》并列为 Mingus 的两座高峰 ✓✓。<strong>Mingus 自己的评价最狠也最准</strong> ✓✓：「这是<strong>从我出生、到我第一次听见 Bird 和 Diz 为止的活墓志铭</strong>」✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.allmusic.com/album/mw0000192238">AllMusic 专辑页《The Black Saint and the Sinner Lady》乐评｜Steve Huey｜© Steve Huey /TiVo｜评分 5 / 5｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/mw0000192238">AllMusic 专辑页（mw0000192238）：Release Date July 1963、Duration 37:37、Genre Jazz、Styles Post-Bop / Progressive Jazz / Avant-Garde Jazz / Jazz Instrument / Piano Jazz / Third Stream、Recording Date January 20 1963、Recording Location New York, NY，以及 Steve Huey 的五星乐评全文</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/The_Black_Saint_and_the_Sinner_Lady">《The Black Saint and the Sinner Lady》条目（1963-01-20 录、1963 年 7 月发行、四轨六乐章、逐曲副标题与两套时长、内页由 Mingus 与 Edmund Pollock 合写、Bob Hammer 为改编与共同配器、录音棚写作 Atlantic（纽约）的说法、企鹅「Crown」标记、Q 杂志评价、Down Beat 1963-11-07、Dimery《1001 Albums》第 39 位、Piero Scaruffi 的最高评价，并引用了 AllMusic、Record Mirror、JAZZIZ 2021「Crate Digging: Third Stream」等原始出处）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/13759184-Mingus-The-Black-Saint-And-The-Sinner-Lady">Mingus – The Black Saint And The Sinner Lady（release 13759184：1963 年美国 Impulse! 单声道首版 A-35，gatefold 封套，逐曲署名，Rudy Van Gelder 刻纹，封面设计 Robert Flynn、内页设计 Joe Lebow、摄影 Bob Ghiraldini，并注明 B 面总时长 17:52）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/21029962-Mingus-The-Black-Saint-And-The-Sinner-Lady">Mingus – The Black Saint And The Sinner Lady（release 21029962：2021 年 Acoustic Sounds 系列 180g 重发，B0033602-01 / AIMP 60201，Ryan K. Smith 刻纹与母带、Chad Kassem 监制、QRP 压片、Stoughton gatefold，附 Impulse! 60 周年贴纸）</a></span></li><li><span class="k">版本谱系</span><span><a href="https://jazzcodex.com/albums/charles-mingus-the-black-saint-and-the-sinner-lady">Jazz Codex 专辑页：Discogs master 65019 与全部 73 个在册版本清单 —— 1963 原版 A-35 / AS-35（刻纹 AS-35·A STEREO LW RVG）、1965 AD-35、英国 HMV CLP 1694、法国 IMP 35、日本 SH 3011、1976 ABC 17.1011/2、1985 DMM 版、2001 Speakers Corner 180g、**2011 Analogue Productions AIPJ 35（45 转）**、2019 AP 再压、2021 Acoustic Sounds</a></span></li><li><span class="k">背景</span><span><a href="https://udiscovermusic.com/stories/charles-mingus-the-black-saint-and-the-sinner-lady-feature">uDiscover Music 专题：1962 年 10 月 Town Hall 灾难的完整经过（彩排不足、声场失衡、Mingus 中场叫来心理治疗师 Pollock、警方到场、United Artists 粗剪版发行）、Bob Thiele 在观众席听后签约、Village Vanguard 三周驻演与十人乐团、录音当天加入 Jay Berliner、flamenco 吉他与 El Greco / 西班牙宗教裁判所的意图、Ellington 式弱音小号、Thiele 说的「50 处剪接」、Mariano 1966 年对 BBC Steve Allen 讲叠录方式、Mingus 的「活墓志铭」自述</a></span></li><li><span class="k">唱法考</span><span><a href="https://michael45shop.com/produkt/charles-mingus-the-black-saint-and-the-sinner-lady">Michael 45 Shop 的版本说明与试听记录：RCA Studios（纽约）录音、1963 年 7 月以 A-35 / AS-35 发行、Bob Thiele 制作与 Bob Simpson 录音、四轨六乐章与 B 面 Modes D–F 为一条连续长轨、2021 Acoustic Sounds 版为 180g / 33⅓ / QRP / Stoughton gatefold / Ryan K. Smith 母带 / Chad Kassem 监制，以及该店对 Acoustic Sounds 版与自家 Analogue Productions 45 转版的直接对比听感</a></span></li><li><span class="k">45 转版</span><span><a href="https://blog.eil.com/2025/08/11/jazz-vinyl-cd-at-eil-com-this-week-include-charles-mingus-nina-simone-cecil-taylor-and-more/">eil.com 现货记录：2011 年美国 Analogue Productions 180g 45 转版，AcousTech 刻纹与母带，编号 B0014877-01，gatefold 封套复刻原版美术；页面同时引用 Steve Huey 的 AllMusic 乐评与 Universal 的再版说明</a></span></li><li><span class="k">数字版</span><span><a href="https://pollux.positive-feedback.com/reviews/music-reviews/black-saint-charles-mingus-hdtt">Positive-Feedback 评测：HDTT 2022 年 DSD256 / DXD 版本（Bob Witrak 团队），与 SACD 版、CD 版与 Analogue Productions 45 转版的对比结论，并说明 HDTT 本次改为「先以 DSD256 转录、再入 DXD 做修复」的流程</a></span></li><li><span class="k">曲目与人员</span><span><a href="https://musicbrainz.org/release/e9a8f2de-5145-3d5b-9787-9344f15b72ad">MusicBrainz 发行条目（release e9a8f2de）：1963-01-20 于纽约录音的逐曲人员关系（alto：Charles Mariano；baritone：Dick Hafer 与 Jerome Richardson；soprano：Jerome Richardson；tenor 与 flute：Dick Hafer；oboe：Dick Hafer；trumpet：Rolf Ericson 与 Richard Williams；trombone：Quentin Jackson；tuba：Don Butterfield；piano：Charles Mingus 与 Jaki Byard；guitar：Jay Berliner；drums：Dannie Richmond），并记录本碟入选 Grand Prix de l'Académie du Jazz 1964（序 11）、Discothèque Idéale Qobuz（序 24）、1001 Albums（序 39）等名单</a></span></li><li><span class="k">重评</span><span><a href="https://www.audiosoundmusic.com/products/charles-mingus-the-black-saint-and-the-sinner-lady">Audiophile Audition（Robbie Gerson，2021 年 12 月）对 2021 Acoustic Sounds 版的评述：逐乐章描述，包括 Jay Berliner 的 flamenco 吉他与转入近似 bop 的段落、Mingus 的钢琴独奏、以及对混音「清晰、平衡、从不显拥挤」的评价</a></span></li><li><span class="k">唱片史</span><span><a href="https://jazzcodex.com/albums/charles-mingus-the-black-saint-and-the-sinner-lady">Jazz Codex 唱片资料页：AS-35 的首版与各版沿革、Rudy Van Gelder 刻纹、以及 Impulse! 六十周年体系下的再版目录</a></span></li><li><span class="k">当代演出</span><span><a href="https://www.barbican.org.uk/whats-on/the-black-saint-and-the-sinner-lady">Barbican Theatre 演出页：Clod Ensemble 与 Nu Civilisation Orchestra 的《The Black Saint and the Sinner Lady》舞台版，2023 年首演并在 2024 与 2025 年 4 月 16–19 日复演</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

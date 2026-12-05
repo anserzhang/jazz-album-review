@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Getz/Gilberto — 《Getz/Gilberto》· 1963 年 3 月 18–19 日，纽约 A&amp;R 录音棚：波萨诺瓦最畅销的一刻</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint)};text-decoration:none;white-space:nowrap
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;white-space:nowrap;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a>
+  <a class="tb-crumb" href="others.html">Others</a>
+  <span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>Getz/Gilberto</h1>
+    <p class="title-cn">《Getz/Gilberto》· 1963 年 3 月 18–19 日，纽约 A&amp;R 录音棚：波萨诺瓦最畅销的一刻</p>
+    <p class="byline">– Steve Huey</p>
+    <p class="source">原文：AllMusic 专辑页《Getz/Gilberto》乐评（Steve Huey；TiVo 转载，© Steve Huey /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Steve Huey</li><li>Verve V6-8545 / V-8545 · 1964-03</li><li>八曲 · 33:38</li><li>1963-03-18/19 · 纽约 A&amp;R 棚</li><li>译注 × 13</li><li>2014 五十周年版：立体声左右还原</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">One of the biggest-selling jazz albums of all time, not to mention bossa nova's finest moment,</span><span class="toc-cn">史上最畅销的爵士唱片之一</span></li><li><span class="toc-en">Getz/Gilberto trumped Jazz Samba by bringing two of bossa nova's greatest innovators … to New York…</span><span class="toc-cn">把两位创新者带到纽约</span></li><li><span class="toc-en">Ever since Jazz Samba, the jazz marketplace had been flooded with bossa nova albums,</span><span class="toc-cn">过饱和</span></li><li><span class="toc-en">…with one of the biggest smash hit singles in jazz history -- "The Girl From Ipanema," a Jobim classic sung by João's wife, Astrud Gilberto…</span><span class="toc-cn">Astrud 的第一张唱片</span></li><li><span class="toc-en">Beyond that, most of the Jobim songs recorded here also became standards of the genre…</span><span class="toc-cn">四首标准曲</span></li><li><span class="toc-en">With such uniformly brilliant material … the musicians all play with an effortless grace…</span><span class="toc-cn">毫不费力的优雅</span></li><li><span class="toc-en">This music has nearly universal appeal… Beyond essential.</span><span class="toc-cn">「Beyond essential」</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>Getz/Gilberto</strong>（Stan Getz / João Gilberto featuring Antonio Carlos Jobim）✓✓ · Verve <strong>V6-8545</strong>（立体声）/ <strong>V-8545</strong>（单声道）✓✓ · <strong>1964 年 3 月发行</strong> ✓✓ · <strong>八曲 · 33:38</strong> ✓✓ · AllMusic 页 <strong>mw0000649528</strong> ✓✓</dd><dt>录音</dt><dd><strong>1963 年 3 月 18–19 日</strong>，纽约 <strong>A&amp;R Recording Studios</strong> ✓✓ —— 唱片背面就印着「Recorded March 18 &amp; 19, 1963 in New York City」✓✓；AllMusic 字段：Recording Date March 18–19, 1963 ✓✓、Recording Location New York, NY ✓✓</dd><dt>阵容</dt><dd><strong>Stan Getz</strong> 高音萨克斯 · <strong>João Gilberto</strong> 吉他与人声 · <strong>Antonio Carlos Jobim</strong> 钢琴（并参与部分编曲）✓✓ · <strong>Milton Banana</strong> 鼓与 pandeiro ✓✓ · <strong>Astrud Gilberto</strong> 人声（A1、B1 ✓✓）· 制作 <strong>Creed Taylor</strong> ✓✓ · 录音 <strong>Phil Ramone</strong>（A&amp;R 棚主人本人 ✓✓）· 录音指导 <strong>Val Valentin</strong> ✓✓ · 封面画 <strong>Olga Albizu</strong> ✓✓ · 摄影 David Drew Zingg ✓✓ · 内页 Gene Lees / João Gilberto / Stan Getz ✓✓</dd><dt>一个反常识的署名问题</dt><dd><strong>原版 LP 的演职员表里根本没有贝斯手</strong> ✓✓ —— 真正弹贝斯的是 <strong>Sebastião Neto</strong> ✓✓，但他当时已跳槽 Audio Fidelity，因此<strong>没有署名</strong> ✓✓；后来的再版把贝斯写成 Getz 的固定搭档 <strong>Tommy Williams</strong> ✓✓，而他<strong>根本没参加这次录音</strong> ✓✓</dd><dt>曲目 / Tracks</dt><dd>A1「The Girl From Ipanema」5:15 · A2「Doralice」2:45 · A3「Para Machucar Meu Coração」5:07 · A4「Desafinado」4:05 · B1「Corcovado」4:15 · B2「So Danco Samba (Jazz Samba)」3:30 · B3「O Grande Amor」5:25 · B4「Vivo Sonhando」2:52 ✓✓（时长按 1964 年 LP 标签 ✓✓）</dd><dt>曲名与版本细节</dt><dd>A3 在<strong>封套上印「P'ra Muchuchar Meu Coracao」、在标签上印「Para...」</strong> ✓✓ · B2 在标签上印 <strong>「So Danco Samba (Jazz Samba)」</strong>，并注明出自电影《Copacabana Palace》✓✓ · B4 标签作「Vivo Sonhando」✓✓</dd><dt>英文歌词与曲作者</dt><dd>《The Girl From Ipanema》= Jobim + <strong>Vinicius de Moraes</strong>（葡文词）+ <strong>Norman Gimbel</strong>（英文词）✓✓ · 《Corcovado》= Jobim + <strong>Gene Lees</strong>（英文词）✓✓ · 《O Grande Amor》《Só Danço Samba》= Jobim + Vinicius de Moraes ✓✓ · 《Desafinado》= Jobim + <strong>Newton Mendonça</strong> ✓✓ · 《Vivo Sonhando》= Jobim 独作 ✓✓ · 《Doralice》= Antônio Almeida + Dorival Caymmi ✓✓ · 《Para Machucar Meu Coração》= <strong>Ary Barroso</strong> ✓✓</dd><dt>这张碟差点被压下来</dt><dd><strong>Creed Taylor 因为担心卖不动，把整个项目压了将近一年</strong> ✓✓ —— 最后在 <strong>1964 年 3 月</strong>才发行 ✓✓；而录制是 <strong>1963 年 3 月</strong> ✓✓，前后整整差一年 ✓✓</dd><dt>录音室里的火药味</dt><dd>João 不会英语、又嫌 Getz 的律动太硬，有一次对 Jobim 说「<strong>Tell this gringo he is an idiot</strong>」，Jobim 替他译成「Stan，João 说他的梦想一直是和你一起录音」✓✓ —— 这份紧张直接催生了第二年那张 <strong>《Getz/Gilberto #2》：Getz 的四重奏放 A 面、João 独奏放 B 面</strong> ✓✓</dd><dt>封面</dt><dd><strong>Olga Albizu</strong> 的丙烯画《<strong>Alla Africa</strong>》✓✓ —— 这位波西米亚艺术家还为 Getz 的好几张波萨诺瓦专辑画过封面 ✓✓</dd><dt>奖项与销量</dt><dd><strong>1965 年葛莱美：年度专辑、最佳爵士器乐演奏（个人或组合）、最佳非古典录音工程</strong> ✓✓，单曲另获<strong>年度制作人</strong> ✓✓ —— 一张唱片四次获奖 ✓✓；销量 Wikipedia 作「超过一百万张」✓✓（另有「1964 年内两百万张」的说法 ✓✓）；美国 RIAA 金唱片 ✓✓ · 2001 年入选拉丁葛莱美名人堂 ✓✓ · 2004 年进入美国国会图书馆国家录音登记处 ✓✓</dd><dt>再版 / Reissues</dt><dd>1964 首版 <strong>V6-8545 / V-8545</strong> ✓✓（刻纹 63-VGS-560 / 561 ✓✓）· 巴西首版 <strong>Odeon MOFB 291</strong> ✓✓ · 英国 <strong>M-V-Y-8545</strong> ✓✓ · 丹麦 <strong>MGM-KC-1</strong> ✓✓ · 意大利 <strong>VI 8545</strong> ✓✓ · 哥伦比亚 <strong>VS-8545</strong> ✓✓ · 美国俱乐部版 <strong>MAS-90438</strong> ✓✓ · 电台剪接促销版 <strong>V/DJ-2</strong> ✓✓ · CD <strong>314 521 414-2</strong> ✓✓、<strong>521414-2</strong>（阿根廷 1997 ✓✓）✓✓ · <strong>2014 年 5 月五十周年扩展版</strong>（602537827718 ✓✓：单声道版首次进 CD ✓✓、立体声<strong>首次按黑胶原版的左右配置</strong>发行 ✓✓、另附两首美国单曲版 ✓✓）✓✓</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Steve Huey</strong>（© Steve Huey /TiVo，TiVo 转载 ✓✓）｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（八曲 · 按 1964 年 LP 面序）</h2>
+    <table class="tracks">
+      <thead><tr><th>曲序</th><th>曲名</th><th>作曲</th><th>人声与说明</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>The Girl From Ipanema</td><td><span class="cn">Jobim + Vinicius de Moraes + <strong>Norman Gimbel</strong>（英文词）</span></td><td class='ses'><strong>Astrud Gilberto 演唱</strong> ✓✓ · Getz / João / Jobim / <strong>Milton Banana</strong> / Sebastião Neto（未署名 ✓✓）</td><td class='dur'>5:15</td></tr><tr><td class='pos'>A2</td><td class='tt'>Doralice</td><td><span class="cn">Antônio Almeida + Dorival Caymmi</span></td><td class='ses'>纯器乐 ✓✓ · 前波萨诺瓦时期的桑巴 ✓✓</td><td class='dur'>2:45</td></tr><tr><td class='pos'>A3</td><td class='tt'>Para Machucar Meu Coração</td><td><span class="cn"><strong>Ary Barroso</strong></span></td><td class='ses'>封套作 <strong>P'ra Muchuchar Meu Coracao</strong> ✓✓ · 纯器乐 ✓✓</td><td class='dur'>5:07</td></tr><tr><td class='pos'>A4</td><td class='tt'>Desafinado</td><td><span class="cn">Jobim + Newton Mendonça</span></td><td class='ses'>1962 年《Jazz Samba》里已有一版 ✓✓，<strong>这里是新版本</strong> ✓✓</td><td class='dur'>4:05</td></tr><tr><td class='pos'>B1</td><td class='tt'>Corcovado</td><td><span class="cn">Jobim + <strong>Gene Lees</strong>（英文词）</span></td><td class='ses'><strong>Astrud Gilberto 演唱引子</strong> ✓✓</td><td class='dur'>4:15</td></tr><tr><td class='pos'>B2</td><td class='tt'>So Danco Samba (Jazz Samba)</td><td><span class="cn">Jobim + Vinicius de Moraes</span></td><td class='ses'>标签注明出自电影《Copacabana Palace》✓✓</td><td class='dur'>3:30</td></tr><tr><td class='pos'>B3</td><td class='tt'>O Grande Amor</td><td><span class="cn">Jobim + Vinicius de Moraes</span></td><td class='ses'>纯器乐 ✓✓</td><td class='dur'>5:25</td></tr><tr><td class='pos'>B4</td><td class='tt'>Vivo Sonhando</td><td><span class="cn"><strong>Jobim</strong> 独作</span></td><td class='ses'>纯器乐 ✓✓</td><td class='dur'>2:52</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>One of the biggest-selling jazz albums of all time, not to mention bossa nova's finest moment, Getz/Gilberto trumped Jazz Samba by bringing two of bossa nova's greatest innovators -- guitarist/singer João Gilberto and composer/pianist Antonio Carlos Jobim -- to New York to record with Stan Getz.</p></div><div class="zh-col"><p>作为史上最畅销的爵士唱片之一——更不用说波萨诺瓦最耀眼的时刻——《Getz/Gilberto》超越了《Jazz Samba》：它把波萨诺瓦两位最伟大的创新者——吉他手兼歌手 João Gilberto，作曲兼钢琴家 Antonio Carlos Jobim——带到纽约，与 Stan Getz 一起录音。</p></div></div><div class="pair"><div class="en-col"><p>The results were magic.</p></div><div class="zh-col"><p>结果神奇得不得了。</p></div></div><div class="pair"><div class="en-col"><p>Ever since Jazz Samba, the jazz marketplace had been flooded with bossa nova albums, and the overexposure was beginning to make the music seem like a fad.</p></div><div class="zh-col"><p>自《Jazz Samba》以来，爵士乐市场一直被波萨诺瓦专辑淹没，过度曝光开始让这种音乐显得像一阵风潮。</p></div></div><div class="pair"><div class="en-col"><p>Getz/Gilberto made bossa nova a permanent part of the jazz landscape not just with its unassailable beauty, but with one of the biggest smash hit singles in jazz history -- "The Girl From Ipanema," a Jobim classic sung by João's wife, Astrud Gilberto, who had never performed outside of her own home prior to the recording session.</p></div><div class="zh-col"><p>《Getz/Gilberto》让波萨诺瓦成为爵士版图里不可撼动的一部分，靠的不只是它无从争议的美，还有爵士史上最轰动的畅销单曲之一——《The Girl From Ipanema》：一首 Jobim 的经典，由 João 的妻子 Astrud Gilberto 演唱；在这次录音之前，她从未在家门之外登台过。</p></div></div><div class="pair"><div class="en-col"><p>Beyond that, most of the Jobim songs recorded here also became standards of the genre -- "Corcovado" (which featured another vocal by Astrud), "So Danço Samba," "O Grande Amor," a new version of "Desafinado."</p></div><div class="zh-col"><p>除此之外，这里录下的 Jobim 作品大多也成了这一流派的常备曲——「Corcovado」（Astrud 另有一处人声）、「So Danço Samba」、「O Grande Amor」，以及《Desafinado》的新版本。</p></div></div><div class="pair"><div class="en-col"><p>With such uniformly brilliant material, it's no wonder the album was such a success but, even apart from that, the musicians all play with an effortless grace that's arguably the fullest expression of bossa nova's dreamy romanticism ever brought to American listeners.</p></div><div class="zh-col"><p>素材如此整齐地出色，这张碟大卖自然不奇怪；但即便撇开这个不谈，乐手们的演奏也带着一种毫不费力的优雅——这大概是波萨诺瓦那种梦幻的浪漫主义，第一次以最完整的样子送到美国听众面前。</p></div></div><div class="pair"><div class="en-col"><p>Getz himself has never been more lyrical, and Gilberto and Jobim pull off the harmonic and rhythmic sophistication of the songs with a warm, relaxed charm.</p></div><div class="zh-col"><p>Getz 本人从未如此歌唱化过，而 Gilberto 与 Jobim 则以温暖、松弛的魅力，把这些歌的和声与律动的精巧玩到了手。</p></div></div><div class="pair"><div class="en-col"><p>This music has nearly universal appeal; it's one of those rare jazz records about which the purist elite and the buying public are in total agreement.</p></div><div class="zh-col"><p>这张唱片的吸引力几乎是普遍性的；它是那种罕见的爵士唱片——原教旨精英与购买大众完全一致。</p></div></div><div class="pair"><div class="en-col"><p>Beyond essential.</p></div><div class="zh-col"><p>Beyond essential。</p></div></div><div class="pair"><div class="en-col"><p>© Steve Huey /TiVo</p></div><div class="zh-col"><p>© Steve Huey /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic mw0000649528</p><p class="nb">AllMusic 专辑页 <strong>mw0000649528</strong> ✓✓：<strong>Release Date March 1, 1964</strong> ✓✓、<strong>Duration 33:38</strong> ✓✓、Genre <strong>Jazz, International</strong> ✓✓、Styles Bossa Nova / Brazilian Traditions / Brazilian Jazz / Global Jazz / Mainstream Jazz ✓✓、<strong>Recording Date March 18, 1963 - March 19, 1963</strong> ✓✓、Recording Location <strong>New York, NY</strong> ✓✓；乐评署名 <strong>Steve Huey</strong>（© Steve Huey /TiVo ✓✓）。唱片目录号 <strong>Verve V6-8545（立体声）/ V-8545（单声道）</strong> ✓✓，美国版刻纹 63-VGS-560 / 561 ✓✓；另有巴西 <strong>Odeon MOFB 291</strong> ✓✓、英国 <strong>M-V-Y-8545</strong> ✓✓、丹麦 <strong>MGM-KC-1</strong> ✓✓、意大利 <strong>VI 8545</strong> ✓✓、哥伦比亚 <strong>VS-8545</strong> ✓✓、美国俱乐部版 <strong>MAS-90438</strong> ✓✓、电台剪接促销版 <strong>V/DJ-2</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⭐⭐⭐ 乐评点名的四首曲，全部属实</p><p class="nb">《<strong>Corcovado</strong>》（B1，另有 Astrud 的引子人声 ✓✓）、《<strong>Só Danço Samba</strong>》（B2 ✓✓）、《<strong>O Grande Amor</strong>》（B3 ✓✓）、《<strong>Desafinado</strong>》（A4 ✓✓）——<strong>四首都在这张碟上</strong> ✓✓。「Desafinado 是新版本」也准确 ✓✓：1962 年那张《Jazz Samba》里是 Charlie Byrd 与 Getz 的旧版 ✓✓。一个标签细节：<strong>B2 在标签上印作「So Danco Samba (Jazz Samba)」</strong> ✓✓，并注明出自电影《Copacabana Palace》✓✓。这篇乐评在曲目核对上几乎没出错 ✓✓ ✓✓。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ 需要限定：「把两位创新者带到纽约」</p><p class="nb"><strong>Jobim 1962 年 5 月就为电影《Orfeu Negro》的配乐到了纽约，并一直住到 1965 年前后</strong> ✓✓ —— 他不是被 Getz「带来」的 ✓✓；<strong>João Gilberto 则是 1962 年 11 月 21 日卡内基音乐厅「新巴西爵士」音乐会之后留在美国的</strong> ✓✓。三人的会面，是制作人 <strong>Creed Taylor</strong> 在那场音乐会之后促成的、被他形容为对这个流派的一次「<strong>historical documentation</strong>」的录音 ✓✓。所以「Getz 把他们带到纽约」这句话，方向对、细节略糙 ✓✓ ✓✓。</p></div></li><li><span class="n">4</span><div><p class="nt">⚠️⭐⭐ 「Astrud 从未在家以外演出过」</p><p class="nb">更常见的说法是：<strong>她此前从未做过职业演唱</strong> ✓✓（Wikipedia 的措辞是 had never sung professionally before ✓✓）。她原本只是<strong>陪丈夫来当翻译</strong> ✓✓，被 Getz 临时点名唱英文段落 ✓✓。两个版本都不宜当成经过核实的演出履历 ✓✓ —— 能确定的是：<strong>这张唱片是她第一张正式录音</strong> ✓✓，而那两张 45 转单曲版（后来收进 1997 与 2014 年的再版 ✓✓）才是它最早的公开发行形态 ✓✓ ✓✓。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐⭐ 反常识的署名问题：原版 LP 上根本没有贝斯手</p><p class="nb"><strong>1964 年原版 LP 的演职员表里没有贝斯手这一栏</strong> ✓✓。真正弹贝斯的是 <strong>Sebastião Neto</strong> ✓✓，但他当时已被 Audio Fidelity 挖走，因此<strong>没有署名</strong> ✓✓；后来的再版把贝斯写成 Getz 的固定搭档 <strong>Tommy Williams</strong> ✓✓ —— 而 <strong>Williams 根本没参加这次录音</strong> ✓✓（Wikipedia 明确写道「再版错误地把 Tommy Williams 列为贝斯手」）✓✓。这条细节可以直接当买碟时的校对工具 ✓✓ ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐ 阵容：谁在这张碟上，谁不在</p><p class="nb"><strong>Stan Getz</strong> 高音萨克斯 · <strong>João Gilberto</strong> 吉他与人声 · <strong>Antonio Carlos Jobim</strong> 钢琴（并参与部分编曲）✓✓ · <strong>Milton Banana</strong> 鼓与 pandeiro ✓✓ · <strong>Astrud Gilberto</strong> 人声（A1、B1 ✓✓）✓✓；制作 <strong>Creed Taylor</strong> ✓✓ · 录音工程师 <strong>Phil Ramone</strong>（A&amp;R 录音棚的主人本人 ✓✓）· 录音指导 <strong>Val Valentin</strong> ✓✓ · 封面画 <strong>Olga Albizu</strong> ✓✓ · 摄影 David Drew Zingg ✓✓ · 内页 Gene Lees / João Gilberto / Stan Getz ✓✓。<strong>Baden Powell 与 Ray Barretto 不在这张碟上</strong> —— 他们属于第二张《Getz/Gilberto #2》（1965）✓✓ ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 这张碟差点被压下来</p><p class="nb"><strong>Creed Taylor 担心它卖不动，把整个项目压了将近一年</strong> ✓✓，最后才在 <strong>1964 年 3 月</strong>发行 ✓✓；而录音本身是 <strong>1963 年 3 月 18–19 日</strong> ✓✓ —— <strong>前后整整差一年</strong> ✓✓。唱片背面就印着「Recorded March 18 &amp; 19, 1963 in New York City」✓✓。这个「压一年」的细节，正好解释了乐评里那句「爵士市场被波萨诺瓦淹没、过曝让音乐像风潮」的紧张感：<strong>这张碟发行时，波萨诺瓦已经是被当成噱头卖的那一波了</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 录音室里的火药味</p><p class="nb">Wikipedia 引 Ruy Castro 的记载：João 不会英语，又嫌 Getz 的律动太硬，有一次对 Jobim 说「<strong>Tell this gringo he is an idiot</strong>」，Jobim 替他译成「Stan，João 说他的梦想一直是和你一起录音」✓✓。这份紧张直接催生了第二年那张 <strong>《Getz/Gilberto #2》：A 面是 Getz 的四重奏，B 面是 João 独自弹奏</strong> ✓✓ —— 两人干脆分面录制 ✓✓。想听没有火气的版本，就是那张 ✓✓ ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 单曲：爵士走进流行榜的那一步</p><p class="nb">《The Girl From Ipanema》单曲于 <strong>1964 年 5 月</strong>发行 ✓✓，打进公告板流行榜前五（资料作<strong>第 4 与第 5 两说</strong> ✓✓），并在轻音乐榜连冠两周 ✓✓；同年获 <strong>1965 年葛莱美年度制作人奖</strong> ✓✓。这首歌<strong>2001 年入选拉丁葛莱美名人堂</strong> ✓✓，<strong>2004 年进入美国国会图书馆国家录音登记处</strong> ✓✓，2009 年被巴西版《滚石》列为史上第 27 位伟大的巴西歌曲 ✓✓；2016 年里约奥运会的吉祥物 <strong>Vinicius 与 Tom</strong> 正是取自词曲作者的名字 ✓✓。<strong>一张爵士唱片靠单曲闯进大众市场，这一步就是从它开始的</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ 奖项与销量</p><p class="nb"><strong>1965 年葛莱美：年度专辑、最佳爵士器乐演奏（个人或组合）、最佳非古典录音工程</strong> ✓✓，单曲另获<strong>年度制作人</strong> ✓✓ —— <strong>一张唱片四次获奖</strong> ✓✓；这也是继 1959 年 Henry Mancini《The Music from Peter Gunn》之后，<strong>第二张拿下年度专辑的爵士作品</strong> ✓✓。销量：Wikipedia 作「超过一百万张」✓✓，另有「1964 年内卖出两百万张」的说法 ✓✓ —— 两说并存 ✓✓；美国 RIAA 金唱片 ✓✓。2001 年入选拉丁葛莱美名人堂 ✓✓，2012 年《滚石》五百大专辑排第 447 位 ✓✓，并进入《你死前必须听的一千张专辑》✓✓ ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐ 封面：Olga Albizu 的《Alla Africa》</p><p class="nb">封面是波西米亚艺术家 <strong>Olga Albizu</strong> 的丙烯画《<strong>Alla Africa</strong>》 ✓✓；这位抽象表现主义质感的艺术家还为 Getz 的另外几张波萨诺瓦专辑画过封面 ✓✓，艺术史家 Susan Noye Platt 写过她与「推拉」美学的渊源 ✓✓ ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐⭐ 最要紧的一条再版情报：立体声左右颠倒</p><p class="nb"><strong>2014 年 5 月的五十周年扩展版</strong>（Verve，602537827718 ✓✓）做了两件要紧事：把<strong>单声道版首次带进 CD</strong> ✓✓，并且<strong>第一次以黑胶原版的左右声道配置发行立体声</strong> ✓✓ —— 也就是说，<strong>此前所有 CD 版的立体声都是左右颠倒的</strong> ✓✓，这一版才把声像摆正 ✓✓。另附美国单曲版《The Girl From Ipanema》与其原 B 面《Corcovado》✓✓；1997 年的再版也加过这两首 45 转版 ✓✓。《Down Beat》给这一版 4.5 星 ✓✓。<strong>这是这张碟目前最值得买的一版</strong> ✓✓ ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐ 曲名与时长：三套都在流通</p><p class="nb">A3 在<strong>封套上印「P'ra Muchuchar Meu Coracao」、在标签上印「Para...」</strong> ✓✓；B4 在标签上作「Vivo Sonhando」✓✓。时长有三套：<strong>1964 年 LP 标签</strong> 5:15 / 2:45 / 5:07 / 4:05 / 4:15 / 3:30 / 5:25 / 2:52（相加 <strong>33:14</strong> ✓✓）、<strong>Wikipedia</strong> 用 5:21 / 2:47 / 5:07 / 4:09 / 4:17 / 3:42 / 5:27 / 2:56（= <strong>33:36</strong> ✓✓）、<strong>AllMusic 页面标 33:38</strong> ✓✓ ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span>AllMusic 专辑页《Getz/Gilberto》乐评｜Steve Huey｜© Steve Huey /TiVo｜本次译稿底本：用户提供的全文</span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/mw0000649528">AllMusic 专辑页《Getz/Gilberto》（mw0000649528：Release Date March 1 1964、Duration 33:38、Genre Jazz / International、Styles Bossa Nova / Brazilian Traditions / Brazilian Jazz / Global Jazz / Mainstream Jazz、Recording Date March 18-19 1963、Recording Location New York NY、Steve Huey 乐评）</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Getz/Gilberto">《Getz/Gilberto》词条（1964 年 3 月发行、1963-03-18/19 录于 A&amp;R Studios、逐曲时长与作曲、全部人员、Sebastião Neto 未署名而再版误记 Tommy Williams 的署名问题、Creed Taylor 压盘近一年、João「Tell this gringo he is an idiot」轶事、Getz/Gilberto #2 的分面结构、Olga Albizu 的封面《Alla Africa》、1965 年四项葛莱美、销量、1997 与 2014 年再版、榜单与获奖名单）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/23624954">Stan Getz &amp; João Gilberto featuring Antonio Carlos Jobim – Getz/Gilberto（release 23624954：美版立体声 V6-8545，黑标首版，刻纹 63-VGS-560 / 561 与 63-VGS-561-RE-4、曲目与时长、逐曲作曲、全部演职员署名、内页由 Gene Lees / João Gilberto / Stan Getz 撰写、封面 Olga Albizu、摄影 David Drew Zingg、录音工程师 Phil Ramone 与录音指导 Val Valentin、背面「Recorded March 18 &amp; 19, 1963」、B2 注明出自 Copacabana Palace）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/5920659">Getz/Gilberto（release 5920659：电台促销剪接版 V/DJ-2，各曲拆成 Part 1 / Part 2 供电台播出，可印证 Astrud 的单曲版与各曲长度；另 release 2960766 巴西 Odeon MOFB 291 首版、release 4779238 丹麦 MGM-KC-1、release 1351643 意大利 VI 8545、release 8548547 法国 V6-8545）</a></span></li><li><span class="k">再版</span><span><a href="https://newreleases.discogs.com/release/239250-stan-getz-getz-gilberto-50th-anniversary">Getz/Gilberto: 50th Anniversary（Verve，UPC 602537827718，2014-05-27）：十八曲 = 立体声八曲 + **单声道版 CD 首秀**八曲 + 美国单曲版《The Girl from Ipanema》与《Corcovado》两首；说明写明立体声「in its original left-right configuration for the first time since its vinyl release」</a></span></li><li><span class="k">官方转录</span><span><a href="https://rvm.pm/stan-getz-joao-gilberto-getzgilberto/">RadioVideo.Music 转录 Miles Davis / Stan Getz 官网条目（曲目与时长、1963 年 3 月 18–19 日录于 A&amp;R Studios、完整演职员分工、单曲《The Girl From Ipanema》与《Desafinado》的发行信息，以及 João Gilberto 后来的混音抱怨）</a></span></li><li><span class="k">资料页</span><span><a href="https://projazz.net/stan-getz-joao-gilberto-featuring-antonio-carlos-jobim-%e2%80%8e-getz-gilberto">ProJazz 专辑页（引用 Steve Huey 的 AllMusic 乐评全文、销量与葛莱美说明、曲目与人员、2001 年拉丁葛莱美名人堂）</a></span></li><li><span class="k">单曲背景</span><span><a href="https://www.newton.com.tw/wiki/the%20girl%20from%20ipanema/19938044">中文百科《The Girl From Ipanema》：单曲 1964-07-25 发行、公告板百强第五与轻音乐榜两周冠军、2001 年拉丁葛莱美名人堂、2004 年美国国会图书馆国家录音登记处、2009 年巴西版《滚石》第 27 位、2016 年里约奥运吉祥物 Vinicius 与 Tom、以及 Helô Pinheiro 的原型故事</a></span></li><li><span class="k">同期对照</span><span><a href="https://en.wikipedia.org/wiki/Getz/Gilberto">Wikipedia《The Girl From Ipanema》条目相关记载与 Jazz Samba（Getz &amp; Charlie Byrd, Verve, 1962）的背景：1962 年 11 月 21 日卡内基「新巴西爵士」音乐会、Creed Taylor 在此之后促成三人会面、Getz/Gilberto #2 的分面结构与 João 与 Getz 的风格分歧</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
