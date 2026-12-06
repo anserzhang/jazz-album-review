@@ -1,0 +1,99 @@
+/* ============================================================
+   Jazz Album Review · 专辑评论页专用样式
+   仅供 *-full.html 专辑评论页引用；全部规则作用域限定在 body.review 之下，
+   不影响首页、艺人页与专题页。
+   只使用各页内联 <style> 已定义的 CSS 变量，不新增颜色与字体。
+   ============================================================ */
+
+/* 顶栏是 sticky 的，锚点跳转时给区块留出余量，避免标题被顶栏盖住 */
+.review .sec{scroll-margin-top:76px}
+
+/* 选中文字用强调色的淡底 */
+.review ::selection{background:var(--accent-soft);color:var(--text)}
+
+/* ── 头部氛围光 ───────────────────────── */
+.review header{position:relative;isolation:isolate;padding:64px 0 38px}
+.review header::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  inset:-90px -40px auto -40px;height:420px;
+  background:
+    radial-gradient(680px 360px at 82% 0%, color-mix(in srgb,var(--accent) 16%,transparent), transparent 66%),
+    radial-gradient(520px 320px at 8% -8%, color-mix(in srgb,#7aa2e8 10%,transparent), transparent 64%);
+}
+/* 窄屏 .wrap 左右内边距是 20px，装饰层同步收到 -20px，避免撑出横向滚动条 */
+@media(max-width:820px){
+  .review header{padding:48px 0 30px}
+  .review header::before{inset:-70px -20px auto -20px;height:340px}
+}
+.review .kicker{display:inline-flex;align-items:center;gap:12px;margin-bottom:24px}
+.review .kicker::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--accent)}
+.review .chips li{padding:8px 13px;font-size:12px}
+.review hr.rule{margin:44px 0 0}
+
+/* ── 区块标题 ─────────────────────────── */
+.review .sec{margin-top:68px}
+.review .sec-h{font-size:12.5px;margin:0 0 26px}
+.review .sec-h .no{
+  font-size:13px;letter-spacing:.08em;
+  padding:5px 9px;border-radius:6px;background:var(--accent-soft);
+}
+
+/* ── 目录 ─────────────────────────────── */
+.review .toc li{padding:13px 12px;margin:0 -12px;border-radius:9px;transition:background .15s}
+.review .toc li:hover{background:var(--card2)}
+
+/* ── 专辑档案 ─────────────────────────── */
+.review .archive{
+  border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;
+}
+.review .archive dt{padding:14px 18px 14px 22px}
+.review .archive dd{padding:14px 22px 14px 0}
+.review .archive dt:last-of-type,.review .archive dd:last-of-type{border-bottom:0}
+@media(max-width:640px){
+  .review .archive dt{padding:14px 20px 2px}
+  .review .archive dd{padding:2px 20px 14px}
+}
+
+/* ── 曲目表 ───────────────────────────── */
+.review .tracks{
+  border-collapse:separate;border-spacing:0;
+  border:1px solid var(--line);border-radius:14px;background:var(--card);
+}
+/* 只给首列加左内边距、末列加右内边距；中间各列沿用内联样式的 14px */
+.review .tracks th:first-child,.review .tracks td:first-child{padding-left:22px}
+.review .tracks th:last-child,.review .tracks td:last-child{padding-right:22px}
+.review .tracks thead th{background:var(--card2);padding-top:13px;padding-bottom:13px}
+.review .tracks thead th:first-child{border-top-left-radius:13px}
+.review .tracks thead th:last-child{border-top-right-radius:13px}
+.review .tracks tbody tr{transition:background .15s}
+.review .tracks tbody tr:hover{background:var(--card2)}
+.review .tracks tbody tr:last-child td{border-bottom:0}
+.review .tracks tbody tr:last-child td:first-child{border-bottom-left-radius:13px}
+.review .tracks tbody tr:last-child td:last-child{border-bottom-right-radius:13px}
+
+/* ── 对照正文 ─────────────────────────── */
+.review .pair{padding:36px 0}
+.review .en-col{font-size:17px;line-height:1.8}
+.review .zh-col{padding:20px 24px;border-radius:0 10px 10px 0}
+.review .en-col p + p,.review .zh-col p + p{margin-top:14px}
+@media(max-width:900px){.review .pair{padding:28px 0}}
+
+/* ── 译注 ─────────────────────────────── */
+.review .notes li{padding:22px 14px;margin:0 -14px;border-radius:10px;transition:background .15s}
+.review .notes li:hover{background:var(--card2)}
+
+/* ── 资料来源 ─────────────────────────── */
+.review .src li{padding:11px 12px;margin:0 -12px;border-radius:8px;transition:background .15s}
+.review .src li:hover{background:var(--card2)}
+
+/* ── 页脚 ─────────────────────────────── */
+.review footer{position:relative;margin-top:72px;padding-top:30px;border-top:0}
+.review footer::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--line2) 18%,var(--line2) 82%,transparent);
+}
+
+/* ── 键盘焦点 ─────────────────────────── */
+.review a:focus-visible,.review button:focus-visible{
+  outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;
+}

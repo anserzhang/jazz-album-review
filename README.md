@@ -67,6 +67,8 @@ index.html                              专题首页：特别专题 + 艺人索�
     ├── brubeck-timeout-full.html          1959（Dave Brubeck）
     └── adderley-se-full.html              1958（Cannonball Adderley）
 assets/site.css                         站点共用样式（与专辑页同一套设计令牌）
+assets/home.css + assets/home.js        首页专用美化层（规则锁在 body.home 之下）
+assets/review.css                       专辑评论页美化层（规则锁在 body.review 之下）
 assets/site.js                          主题切换脚本
 ```
 
@@ -94,12 +96,13 @@ git add -A && git commit -m "..." && git push origin main
 - **专辑页骨架**固定六段：目录 → 专辑档案 → 曲目 → 对照正文 → 译注 → 资料来源。特别专题另有自己的骨架（人物档案 / 编年表）。
 - **主题**：全站统一用 `mavis-theme` 键（百年纪念页兼容旧的 `coltrane-theme`），偏好存浏览器本地。
 - **图标**：`favicon.svg` 全站各页都引（标签页/书签栏真正显示的图标）；标题里不放 emoji，顶栏站名前也不加——favicon 即站点标识。
-- **样式分层**：`assets/site.css` 是全站共用底座（各艺人页与首页都引）；`assets/home.css` + `assets/home.js` 是首页专用的美化层，规则一律锁在 `body.home` 之下，**不改动 `site.css` 就不影响其他页面**。首页已按这套做过一轮视觉升级（数字条、专题栅格、艺人卡跨栏、滚动淡入），其余页面尚未套用。
+- **样式分层**：`assets/site.css` 是全站共用底座（各艺人页与首页都引）；`assets/home.css` + `assets/home.js` 是首页专用的美化层，规则一律锁在 `body.home` 之下；`assets/review.css` 是专辑评论页专用的美化层，规则一律锁在 `body.review` 之下。**不改动 `site.css` 就不影响其他页面**。首页已按这套做过一轮视觉升级（数字条、专题栅格、艺人卡跨栏、滚动淡入）；52 篇专辑评论页也已全量接入 `review.css`（页头氛围光、区块序号底色、专辑档案与曲目卡片化、目录/译注/来源悬停态），艺人页与专题页尚未套用。
 
 ## 新增一篇专辑评论
 
 1. 照 `coltrane-*-full.html` 做一份 `xxx-full.html`，保持六段骨架。
-2. 补好页头与顶栏：`<link rel="icon" href="favicon.svg" type="image/svg+xml">`、顶栏 `<a class="tb-mark" href="index.html">…</a>` 加 `<a class="tb-crumb" href="coltrane.html">John Coltrane</a>`，以及对应的 `.tb-mark` / `.tb-crumb` 样式。
-3. 在对应艺人页的 `<ol class="albums">` 里按年份插到正确位置；领奏者不在四位主线上的，进 `others.html` 的 `<ul class="others-list">`，条目写成「发行年份 领奏 专辑名」。
-4. 在 `index.html` 该艺人的 `<ul class="a-list">` 里加一行，并更新首页计数与免责声明里的作者名单。
-5. 换新艺人：复制 `miles-davis.html` 改名，再去 `index.html` 加一张艺人卡片。
+2. 接入美化层：`<body>` 改成 `<body class="review">`，并在页内联 `</style>` 之后加一行 `<link rel="stylesheet" href="assets/review.css">`（必须放在内联 style 之后，否则会被内联样式压住）。
+3. 补好页头与顶栏：`<link rel="icon" href="favicon.svg" type="image/svg+xml">`、顶栏 `<a class="tb-mark" href="index.html">…</a>` 加 `<a class="tb-crumb" href="coltrane.html">John Coltrane</a>`，以及对应的 `.tb-mark` / `.tb-crumb` 样式。
+4. 在对应艺人页的 `<ol class="albums">` 里按年份插到正确位置；领奏者不在四位主线上的，进 `others.html` 的 `<ul class="others-list">`，条目写成「发行年份 领奏 专辑名」。
+5. 在 `index.html` 该艺人的 `<ul class="a-list">` 里加一行，并更新首页计数与免责声明里的作者名单。
+6. 换新艺人：复制 `miles-davis.html` 改名，再去 `index.html` 加一张艺人卡片。
