@@ -60,6 +60,7 @@ index.html                              专题首页：特别专题 + 艺人索�
 │   └── evans-portrait-in-jazz-full.html    1960（录音 1959）
 └── others.html                         其他页 · 其他领奏者（不在四位主线）
     ├── simone-i-put-a-spell-on-you-full.html  1965（Nina Simone）
+    ├── guaraldi-charlie-brown-christmas-full.html  1965（Vince Guaraldi）
     ├── getz-gilberto-full.html            1964（Stan Getz & João Gilberto）
     ├── mingus-black-saint-full.html       1963（Charles Mingus）
     ├── burrell-bjc-full.html              1963（Kenny Burrell）
@@ -72,7 +73,7 @@ assets/review.css                       专辑评论页美化层（规则锁在 
 assets/site.js                          主题切换脚本
 ```
 
-共 4 位艺人（另有 1 页「其他领奏」专辑）、52 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
+共 4 位艺人（另有 1 页「其他领奏」专辑）、53 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
 
 ## 发布
 
@@ -96,7 +97,7 @@ git add -A && git commit -m "..." && git push origin main
 - **专辑页骨架**固定六段：目录 → 专辑档案 → 曲目 → 对照正文 → 译注 → 资料来源。特别专题另有自己的骨架（人物档案 / 编年表）。
 - **主题**：全站统一用 `mavis-theme` 键（百年纪念页兼容旧的 `coltrane-theme`），偏好存浏览器本地。
 - **图标**：`favicon.svg` 全站各页都引（标签页/书签栏真正显示的图标）；标题里不放 emoji，顶栏站名前也不加——favicon 即站点标识。
-- **样式分层**：`assets/site.css` 是全站共用底座（各艺人页与首页都引）；`assets/home.css` + `assets/home.js` 是首页专用的美化层，规则一律锁在 `body.home` 之下；`assets/review.css` 是专辑评论页专用的美化层，规则一律锁在 `body.review` 之下。**不改动 `site.css` 就不影响其他页面**。首页已按这套做过一轮视觉升级（数字条、专题栅格、艺人卡跨栏、滚动淡入）；52 篇专辑评论页也已全量接入 `review.css`（页头氛围光、区块序号底色、专辑档案与曲目卡片化、目录/译注/来源悬停态），艺人页与专题页尚未套用。
+- **样式分层**：`assets/site.css` 是全站共用底座（各艺人页与首页都引）；`assets/home.css` + `assets/home.js` 是首页专用的美化层，规则一律锁在 `body.home` 之下；`assets/review.css` 是专辑评论页专用的美化层，规则一律锁在 `body.review` 之下。**不改动 `site.css` 就不影响其他页面**。首页已按这套做过一轮视觉升级（数字条、专题栅格、艺人卡跨栏、滚动淡入）；53 篇专辑评论页也已全量接入 `review.css`（页头氛围光、区块序号底色、专辑档案与曲目卡片化、目录/译注/来源悬停态），艺人页与专题页尚未套用。
 
 ## 新增一篇专辑评论
 

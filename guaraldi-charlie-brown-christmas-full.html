@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>A Charlie Brown Christmas — 《A Charlie Brown Christmas》· 1965 年 12 月，一张把爵士纪录甩在身后的圣诞唱片</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint);text-decoration:none;white-space:nowrap}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;white-space:nowrap;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+.tracks.wide-ses .ses{width:30%}
+.tracks.wide-ses .tt{width:20%}
+.tracks.wide-ses .cn{width:18%}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+</style>
+<link rel="stylesheet" href="assets/review.css">
+</head>
+<body class="review">
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a>
+  <a class="tb-crumb" href="others.html">Others</a>
+  <span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>A Charlie Brown Christmas</h1>
+    <p class="title-cn">《A Charlie Brown Christmas》· 1965 年 12 月，一张把爵士纪录甩在身后的圣诞唱片</p>
+    <p class="byline">– Shawn M. Haney</p>
+    <p class="source">原文：AllMusic 专辑页《A Charlie Brown Christmas [Original TV Soundtrack]》乐评（Shawn M. Haney；© Shawn Haney /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Shawn M. Haney</li><li>Fantasy 9453 / F-9453 · 1965-12</li><li>原版 LP 11 轨 · 1965-09-17 → 10-28</li><li>2026-08 RIAA 六白金</li><li>译注 × 14</li><li>史上最畅销的爵士专辑</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">Peanuts creator Charles M. Schulz called on pianist extraordinaire Vince Guaraldi and his trio</span><span class="toc-cn">Schulz 找上了 Guaraldi 三重奏</span></li><li><span class="toc-en">It was a perfect match: Guaraldi strings together elegant, enticing arrangements</span><span class="toc-cn">天作之合的优雅编排</span></li><li><span class="toc-en">"What Child Is This" touches on cool jazz's richly textured percussive nuances</span><span class="toc-cn">冷爵士式的打击乐织体</span></li><li><span class="toc-en">The renowned "Linus and Lucy" gives the Peanuts characters a fresh, energetic feel</span><span class="toc-cn">《Linus and Lucy》</span></li><li><span class="toc-en">"Christmastime Is Here," perhaps the album's most endearing and eloquent moment</span><span class="toc-cn">全碟最惹人怜爱的一刻</span></li><li><span class="toc-en">This collection of soul-soothing melodies would not be complete without the romantic gem "Skating"</span><span class="toc-cn">浪漫小宝石《Skating》</span></li><li><span class="toc-en">Finally, the uplifting, emotionally stirring swing tune "Christmas Is Coming"</span><span class="toc-cn">《Christmas Is Coming》</span></li><li><span class="toc-en">Fred Marshall's alluring walking basslines and drummer Jerry Granelli's hauntingly beautiful brush work</span><span class="toc-cn">两组节奏组：Marshall/Granelli 与 Budwig/Bailey</span></li><li><span class="toc-en">As for Guaraldi, his penetrating improvisational phrases paint pictures of the first winter snowfall</span><span class="toc-cn">Guaraldi 的即兴画笔</span></li><li><span class="toc-en">With its blend of contemporary jazz and lyrical mannerisms</span><span class="toc-cn">当代爵士与抒情趣味</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>A Charlie Brown Christmas</strong>（Vince Guaraldi Trio）✓✓ · Fantasy <strong>9453</strong>（单声道）/ <strong>F-9453</strong>（立体声）✓✓ · <strong>1965 年 12 月发行</strong> ✓✓（AllMusic 字段 Release Date December, 1965 ✓✓）· 原版 LP <strong>11 轨</strong> ✓✓ · AllMusic 页 <strong>mw0000341387</strong> ✓✓</dd><dt>电视特别节目 / TV Special</dt><dd><strong>1965 年 12 月 9 日 CBS 首播</strong> ✓✓（加拿大提前 4 天 ✓✓）· 时长 <strong>25 分钟</strong> ✓✓ · 原作 <strong>Charles M. Schulz</strong> ✓✓、执行制片 <strong>Lee Mendelson</strong> ✓✓、制片兼导演 <strong>Bill Melendez</strong> ✓✓、剪辑 <strong>Robert T. Gillis</strong> ✓✓ · <strong>片头曲《Christmas Time Is Here》、片尾曲《Hark! The Herald Angels Sing》</strong> ✓✓ · 由 <strong>The Coca-Cola Company</strong> 委托并赞助 ✓✓ · 制作成本 <strong>7.6 万–9.6 万美元</strong> ✓✓ · 播出前制作方与电视台都判断它会砸锅 ✓✓，结果拿了 <strong>Emmy</strong> 与 <strong>Peabody</strong> ✓✓</dd><dt>录音 / Recording</dt><dd><strong>六次录音、跨六周：1965 年 9 月 17 日 → 10 月 28 日</strong> ✓✓ · 最早的器乐素材录于 <strong>1965 年 3 月 6 日，加州格伦代尔 Whitney Studio</strong> ✓✓ · <strong>童声合唱另在旧金山 Fantasy Studios 于深秋录制</strong> ✓✓ · 工程师 <strong>S. S. Weiss</strong> ✓✓ · 录音常拖到深夜，录完请孩子们吃冰淇淋 ✓✓</dd><dt>阵容 / Personnel</dt><dd><strong>Vince Guaraldi</strong> 钢琴、作曲、改编、指挥 ✓✓ · <strong>Fred Marshall</strong> 贝斯（第 1–11 轨）✓✓ · <strong>Jerry Granelli</strong> 鼓（第 1–11 轨）✓✓ · <strong>Monty Budwig</strong> 贝斯（《Greensleeves》）✓✓ · <strong>Colin Bailey</strong> 鼓（《Greensleeves》）✓✓ · 合唱指导 <strong>Barret（Barry）Mineah</strong> ✓✓ · 内页文字 <strong>Ralph J. Gleason</strong> ✓✓ · 封面设计 <strong>Balzer / Shopes</strong> ✓✓ · 插图 <strong>Schulz 原画</strong> ✓✓ · 排版 <strong>Jim Melvin</strong> ✓✓</dd><dt>合唱团 / Choir</dt><dd><strong>加州圣拉斐尔圣保罗圣公会教堂的 68 人合唱团</strong> ✓✓ —— 指挥 <strong>Barry（唱片署 Barret）Mineah</strong> ✓✓ · Guaraldi 此前刚与他们合作录过《At Grace Cathedral》✓✓ · <strong>每个孩子五美元</strong> ✓✓ · 因有家长不许孩子再来录，<strong>不同场次用的是不同孩子</strong> ✓✓ · 合唱团也录了片尾那句「<strong>Merry Christmas, Charlie Brown!</strong>」✓✓，<strong>这句不在专辑上</strong> ✓✓</dd><dt>曲作者 / Composers</dt><dd><strong>Guaraldi</strong> 包办多数（<strong>My Little Drum、Skating、Christmas Is Coming</strong> 等）✓✓ ·《O Tannenbaum》= <strong>Ernst Anschütz</strong> ✓✓ ·《What Child Is This》= <strong>William Chatterton Dix</strong>（1865 年配词）✓✓ ·《Hark! The Herald Angels Sing》词 <strong>Charles Wesley</strong> ✓✓、曲改编自 <strong>Felix Mendelssohn</strong> ✓✓（唱片署「Traditional」⚠️）·《Für Elise》= <strong>Beethoven</strong> ✓✓ ·《The Christmas Song》= <strong>Mel Tormé / Robert Wells</strong> ✓✓ ·《Christmas Time Is Here》= <strong>Mendelson + Guaraldi</strong> ✓✓</dd><dt>专辑与电视的差别</dt><dd><strong>《What Child Is This》《My Little Drum》《The Christmas Song》只为 LP 录制，从未出现在电视里</strong> ✓✓（第一条为《What Child Is This / Greensleeves》）✓✓ · 电视里另用了《<strong>Charlie Brown Theme</strong>》《<strong>Happiness Theme</strong>》与《<strong>Air Music (Surfin' Snoopy)</strong>》✓✓，<strong>都不在原版专辑上</strong> ✓✓ · <strong>电视播出的《Christmas Time Is Here (Vocal)》长 2:23，与专辑上的 2:44 版不是同一版</strong> ✓✓，电视版出现在 1965 年拷贝开头的可口可乐赞助段 ✓✓</dd><dt>《Christmas Is Coming》的来历</dt><dd>原曲名叫《<strong>Track Meet</strong>》，录于 <strong>1965 年 7 月 29 日</strong> ✓✓，后来收在《Charlie Brown's Holiday Hits》✓✓ · <strong>圣诞版重录了好几次才定下最终 take</strong> ✓✓ · 乐评把它称作 swing tune ⚠️，但它的律动其实是 <strong>bossa nova</strong> ✓✓，维基也这么说 ✓✓，并称它是全片最活泼的段落之一 ✓✓</dd><dt>奖项与评价</dt><dd><strong>AllMusic 乐评 · Shawn M. Haney</strong>（即本文 ✓✓）· <strong>Pitchfork 8.3 / 10</strong> ✓✓ · <strong>《Rolling Stone》2019 年列为史上第四伟大的圣诞专辑</strong> ✓✓ · <strong>《洛杉矶时报》《GQ》《卫报》</strong> 均为正面评价 ✓✓（维基评分表另列《企鹅爵士指南》与 Sputnikmusic ✓✓）· <strong>2007 年入选 Grammy Hall of Fame</strong> ✓✓ · <strong>2012 年列入美国国会图书馆国家录音登记处</strong> ✓✓</dd><dt>销量与纪录</dt><dd><strong>2022 年 5 月 RIAA 五白金（500 万张）</strong> ✓✓ —— 当时是<strong>继《Kind of Blue》之后第二张拿到五白金认证的爵士专辑</strong> ✓✓ · <strong>2026 年 8 月 RIAA 六白金（600 万张）</strong> ✓✓ —— <strong>正式超越《Kind of Blue》，成为史上销量最高的爵士专辑</strong> ✓✓ · <strong>2014 年 11 月，它是 SoundScan 时代美国圣诞类专辑销量第 10 名</strong> ✓✓</dd><dt>再版 / Reissues</dt><dd>1965 原版 <strong>Fantasy 9453 / F-9453</strong> ✓✓ · <strong>1988 年 CD FCD-8431-2</strong>（<strong>George Horn 在 Fantasy Studios 母带</strong> ✓✓；<strong>1994 年之后压制的版本加入第 12 轨《Greensleeves》</strong> ✓✓，并按曲目标注 Marshall/Granelli 与 Budwig/Bailey ✓✓）· <strong>2009 / 2020 Target 绿胶</strong>（源自 1988 年 George Horn 母带 ✓✓）· <strong>2017 Craft CR00061 180g</strong>（<strong>George Horn 在 Fantasy Studios 刻纹</strong> ✓✓、QRP 压片 ✓✓、Stoughton tip-on 封套 ✓✓；Discogs 曲表为 <strong>11 轨、不含《Greensleeves》</strong> ✓✓，MusicBrainz 同一发行记为 12 轨 ⚠️）· <strong>2021 Craft CR03616 闪粉透明胶限量 750 张</strong>（带 B7《Greensleeves》✓✓）· <strong>2022 Craft CR00444 2LP 双碟豪华版</strong>（<strong>11 首新混音 + 13 段录音室选段</strong> ✓✓、<strong>Paul Blakemore 混音与母带</strong> ✓✓、<strong>Kevin Gray 在 Cohearent Audio 刻纹</strong> ✓✓）· <strong>2022 4CD + Blu-ray 超级豪华版</strong>（约 <strong>50 首未发行 take</strong> ✓✓、硬壳书册由 <strong>Derrick Bang</strong> 撰稿 ✓✓）· <strong>2022 金色彩色单张</strong>（原混音 ✓✓）· <strong>2025 Zoetrope 动态唱片版</strong> ✓✓</dd><dt>2026 冬季限量系列</dt><dd><strong>RIAA 六白金纪念发行</strong>：Walmart 银翠绿（Silver Emerald）✓✓、Barnes &amp; Noble 复刻封面彩盘 ✓✓、Target 雪色镭射 ✓✓、Urban Outfitters 蓝宝石 ✓✓、Craft 直营<strong>液态「雪花球」限量 300 张</strong> ✓✓；另有新一轮 <strong>OJC 系列 180g</strong>（<strong>Matthew Lutthans 从原始母带刻纹</strong>、QRP 压片、Stoughton tip-on 封套 ✓✓）</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Shawn M. Haney</strong>（© Shawn Haney /TiVo ✓✓）｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（1965 年原版 LP 十一轨 + CD 追加轨）</h2>
+    <table class="tracks wide-ses">
+      <thead><tr><th>曲序</th><th>曲目（原文）</th><th>中译</th><th>作者 · 要点</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>O Tannenbaum</td><td><span class="cn">《哦，圣诞树》</span></td><td class='ses'><strong>Ernst Anschütz</strong> 原作 · Guaraldi 改编 ✓✓ · 对应「Charlie Brown 与 Linus 买圣诞树」那场戏 ✓✓</td><td class='dur'>5:03</td></tr><tr><td class='pos'>A2</td><td class='tt'>What Child Is This</td><td><span class="cn">《这是什么孩子》</span></td><td class='ses'><strong>William Chatterton Dix</strong> 于 1865 年为旧民谣配词 ✓✓ · 与《Greensleeves》<strong>同一段旋律</strong> ✓✓ · 冷爵士式打击乐织体 ✓✓</td><td class='dur'>2:20</td></tr><tr><td class='pos'>A3</td><td class='tt'>My Little Drum</td><td><span class="cn">《我的小鼓》</span></td><td class='ses'><strong>Guaraldi</strong> 作曲 ✓✓ · <strong>只录了 LP，从未出现在电视特别节目里</strong> ✓✓</td><td class='dur'>3:15</td></tr><tr><td class='pos'>A4</td><td class='tt'>Linus and Lucy</td><td><span class="cn">《林纳斯与露西》</span></td><td class='ses'><strong>Guaraldi</strong> 作曲 ✓✓ · <strong>1964-10-26 首录于 Budwig/Bailey</strong> ✓✓ · 电视版为 <strong>1965-09-17 的 Marshall/Granelli 版</strong> ✓✓ · 全 franchise 的主题曲 ✓✓</td><td class='dur'>3:03</td></tr><tr><td class='pos'>A5</td><td class='tt'>Christmas Time Is Here (Instrumental)</td><td><span class="cn">《圣诞时光到了》（器乐）</span></td><td class='ses'><strong>Mendelson + Guaraldi</strong> ✓✓ · 原名《<strong>Snow Waltz</strong>》✓✓ · 全碟最长一轨 ✓✓</td><td class='dur'>6:06</td></tr><tr><td class='pos'>B1</td><td class='tt'>Christmas Time Is Here (Vocal)</td><td><span class="cn">《圣诞时光到了》（人声）</span></td><td class='ses'>同曲 · <strong>圣保罗教堂童声合唱团</strong> ✓✓ · <strong>电视播出版是另一个 2:23 的版本</strong> ✓✓</td><td class='dur'>2:44</td></tr><tr><td class='pos'>B2</td><td class='tt'>Skating</td><td><span class="cn">《滑冰》</span></td><td class='ses'><strong>Guaraldi</strong> 作曲 ✓✓ · 键盘「瀑布式」织体是难点 ✓✓，录了多 take 才定稿 ✓✓</td><td class='dur'>2:24</td></tr><tr><td class='pos'>B3</td><td class='tt'>Hark! The Herald Angels Sing</td><td><span class="cn">《听啊，报喜天使在歌唱》</span></td><td class='ses'>词 <strong>Charles Wesley</strong>（1713 年）⚠️、曲改编自 <strong>Felix Mendelssohn</strong> ⚠️ · 唱片本身署「<strong>Traditional</strong>」⚠️ · 电视结尾那版<strong>略有走音</strong> ✓✓</td><td class='dur'>1:55</td></tr><tr><td class='pos'>B4</td><td class='tt'>Christmas Is Coming</td><td><span class="cn">《圣诞要来了》</span></td><td class='ses'><strong>Guaraldi</strong> 作曲 ✓✓ · 原名《<strong>Track Meet</strong>》、录于 <strong>1965-07-29</strong> ✓✓ · 律动其实是 <strong>bossa nova</strong> ✓✓</td><td class='dur'>3:22</td></tr><tr><td class='pos'>B5</td><td class='tt'>Für Elise</td><td><span class="cn">《致爱丽丝》</span></td><td class='ses'><strong>Beethoven</strong> ✓✓ · 唯一的古典曲，与圣诞无关 ✓✓</td><td class='dur'>1:02</td></tr><tr><td class='pos'>B6</td><td class='tt'>The Christmas Song</td><td><span class="cn">《圣诞歌》</span></td><td class='ses'><strong>Mel Tormé / Robert Wells</strong> ✓✓ · <strong>只录了 LP，从未出现在电视里</strong> ✓✓</td><td class='dur'>3:15</td></tr><tr><td class='pos'>B7*</td><td class='tt'>Greensleeves</td><td><span class="cn">《绿袖子》</span></td><td class='ses'><strong>仅再版追加的曲目</strong> ✓✓ · 传统曲 · <strong>原版 LP 上没有这一轨</strong> ⚠️ · <strong>1988 年之后的 CD 才把它加为第 12 轨</strong> ✓✓ · <strong>Budwig / Bailey</strong> 演奏 ✓✓</td><td class='dur'>5:25</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>Peanuts creator Charles M. Schulz called on pianist extraordinaire Vince Guaraldi and his trio to compose and perform music that would reflect the humor, charm, and innocence of Charlie Brown, Snoopy, and the entire Peanuts gang for their 1965 Christmas TV special.</p></div><div class="zh-col"><p>《花生漫画》的作者 Charles M. Schulz 请出钢琴大师 Vince Guaraldi 与他的三重奏，为 1965 年的圣诞电视特别节目创作并演奏配乐——那音乐要映出 Charlie Brown、Snoopy 以及整个 Peanuts 家族的幽默、魅力与天真。</p></div></div><div class="pair"><div class="en-col"><p>It was a perfect match: Guaraldi strings together elegant, enticing arrangements that reflect the spirit and mood of Schulz's work and introduce contemporary jazz to youngsters with grace, charm, and creativity.</p></div><div class="zh-col"><p>这是天作之合：Guaraldi 把优雅而勾人的编排一路串起，既贴合 Schulz 作品的精神与情绪，又以从容、魅力与创意，把当代爵士介绍给孩子们。</p></div></div><div class="pair"><div class="en-col"><p>"What Child Is This" touches on cool jazz's richly textured percussive nuances, while "The Christmas Song" reflects Christmas' relaxing, mellow moments.</p></div><div class="zh-col"><p>《What Child Is This》（这是什么孩子）触及冷爵士那层次丰沛的打击乐细节，而《The Christmas Song》（圣诞歌）则映照出圣诞节里那些放松、柔和的时刻。</p></div></div><div class="pair"><div class="en-col"><p>The renowned "Linus and Lucy" gives the Peanuts characters a fresh, energetic feel with its tantalizing meter changes, brilliant percussion, and dashing, humorous piano lines.</p></div><div class="zh-col"><p>那首脍炙人口的《Linus and Lucy》（林纳斯与露西）凭着令人心痒的节拍转换、出色的打击乐，以及潇洒又幽默的钢琴线条，让 Peanuts 角色们显得清爽而富有活力。</p></div></div><div class="pair"><div class="en-col"><p>"Christmastime Is Here," perhaps the album's most endearing and eloquent moment, is six minutes of soft, lullaby-like melodic and percussive flavors.</p></div><div class="zh-col"><p>《Christmas Time Is Here》（圣诞时光到了），或许是整张唱片最惹人怜爱、也最耐人寻味的时刻——六分钟柔和的、摇篮曲一般的旋律与打击乐质地。</p></div></div><div class="pair"><div class="en-col"><p>This collection of soul-soothing melodies would not be complete without the romantic gem "Skating," which blends musical references to falling snowflakes with the dashing feel of swing.</p></div><div class="zh-col"><p>若少了这颗浪漫的小宝石《Skating》（滑冰），这一串抚慰心灵的旋律就谈不上完整——它把飘落的雪花写进音乐意象，又带着摇摆乐那种轻快洒脱的律动。</p></div></div><div class="pair"><div class="en-col"><p>Finally, the uplifting, emotionally stirring swing tune "Christmas Is Coming" really brings the listener into the joyous light of the Christmas spirit.</p></div><div class="zh-col"><p>最后，那首令人振奋、情绪澎湃的摇摆曲《Christmas Is Coming》（圣诞要来了），真的把听者带进圣诞精神那片明亮欢欣的光里。</p></div></div><div class="pair"><div class="en-col"><p>Fred Marshall's alluring walking basslines and drummer Jerry Granelli's hauntingly beautiful brush work give most of the album a warm foundation, while Monty Budwig and Colin Bailey shine through with eminent dexterity on bass and drums on "Greensleeves."</p></div><div class="zh-col"><p>Fred Marshall 那勾人的行进式贝斯线，加上鼓手 Jerry Granelli 幽美动人的刷子演奏，为整张唱片的大半部分垫上一层温暖的地基；而在《Greensleeves》（绿袖子）里，Monty Budwig 与 Colin Bailey 各自在贝斯与鼓上展现出卓越的技巧与光彩。</p></div></div><div class="pair"><div class="en-col"><p>As for Guaraldi, his penetrating improvisational phrases paint pictures of the first winter snowfall, myriad glistening trees, and powdery white landscapes.</p></div><div class="zh-col"><p>说到 Guaraldi 本人，他那些锐利入骨、层层深入的即兴乐句，画出了初冬第一场雪、无数闪烁的树梢，以及一片粉雪般的白色原野。</p></div></div><div class="pair"><div class="en-col"><p>With its blend of contemporary jazz and lyrical mannerisms, A Charlie Brown Christmas is a joyous and festive meditation for the holiday season.</p></div><div class="zh-col"><p>当代爵士与抒情趣味的混合，让《A Charlie Brown Christmas》成为节日季里一段欢欣而庄重的默想。</p></div></div><div class="pair"><div class="en-col"><p>© Shawn Haney /TiVo</p></div><div class="zh-col"><p>© Shawn Haney /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic mw0000341387</p><p class="nb">本文即 AllMusic 专辑页《A Charlie Brown Christmas [Original TV Soundtrack]》的乐评，署名 <strong>Shawn M. Haney</strong>（© Shawn Haney /TiVo ✓✓）。该页字段：<strong>Release Date December, 1965</strong> ✓✓、<strong>Duration 01:07:00</strong> ✓✓、Genre <strong>Holiday, Stage &amp; Screen, Jazz</strong> ✓✓、Styles Christmas / West Coast Jazz / Holidays / Cool / Mainstream Jazz / Soundtracks / TV Soundtracks ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐ 这个 AllMusic 页挂的是 2022 年双 LP 的曲表 —— 01:07:00 不是原版时长</p><p class="nb">该页 Duration 字段写 <strong>01:07:00</strong> ✓✓，但<strong>原版 LP 只有约 40 分半</strong>（11 轨逐曲相加 34:50 ✓✓）。<strong>01:07:00 恰好等于该页自身 24 轨曲表的全长</strong> ✓✓：<strong>11 首专辑曲 34:50 + 13 段录音室选段 32:10 = 67:00</strong> ✓✓。也就是说，<strong>这个页面挂的曲表来自 2022 年的 Craft 双 LP 豪华版（CR00444）</strong> ✓✓（其曲表与 2022 双 LP 逐轨吻合 ✓✓）。<strong>因此「时长 1:07:00」是 2022 版的时长，套回 1965 年原版就会对不上</strong> ⚠️。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ 「Schulz 找上 Guaraldi」是简化说法</p><p class="nb">乐评写「Peanuts creator Charles M. Schulz <strong>called on</strong> pianist extraordinaire Vince Guaraldi」⚠️ —— 实际上<strong>找上 Guaraldi 的是电视制片人 Lee Mendelson</strong> ✓✓：<strong>Mendelson 是爵士乐迷，听到 Guaraldi 的《Cast Your Fate to the Wind》后主动联系他</strong> ✓✓，请他为一部关于 Schulz 与《花生漫画》的纪录片《A Boy Named Charlie Brown》作曲 ✓✓；那部纪录片最终<strong>从未播出</strong> ✓✓，部分音乐以 1964 年专辑《Jazz Impressions of A Boy Named Charlie Brown》发行 ✓✓。<strong>一年后可口可乐委托圣诞特别节目时，是 Mendelson 再次把 Guaraldi 请回来</strong> ✓✓ —— Schulz 当然是创意源头，但<strong>真正发起、搭上线、掏钱的是 Mendelson 与可口可乐</strong> ⚠️。</p></div></li><li><span class="n">4</span><div><p class="nt">⭐⭐⭐ 两组节奏组：乐评署名完全正确，但别忘了第 12 轨是后来才有的</p><p class="nb">乐评写「Fred Marshall ... and Jerry Granelli ... give <strong>most of the album</strong> a warm foundation, while Monty Budwig and Colin Bailey ... on 'Greensleeves'」✓✓ —— <strong>这与唱片署名完全吻合</strong> ✓✓：<strong>1988 年 CD 与 2021 年闪胶 LP 都按曲目标注 Fred Marshall / Jerry Granelli 负责第 1–11 轨，Monty Budwig / Colin Bailey 只负责《Greensleeves》</strong> ✓✓。<strong>但要注意</strong>：《Greensleeves》<strong>根本不在 1965 年原版 LP 上</strong> ✓✓ —— 它是<strong>1994 年之后压制的 1988 版 CD（FCD-8431-2）才加进去的第 12 轨</strong> ✓✓，<strong>2017 年 Craft 的 180g 单张（CR00061）按 Discogs 曲表也只有 11 轨、没有它</strong> ✓✓（MusicBrainz 把同一发行记为 12 轨 ⚠️，来源不一致）。再深一层：<strong>《Linus and Lucy》的专辑版到底是谁的贝斯与鼓，来源本身就打架</strong> ⚠️ —— 专辑与 1988 CD 署 Marshall/Granelli ✓✓，2022 年录音室选段表把专辑所用那一版标为「<strong>#4, Take 1，录于 1965-09-17</strong>」✓✓；<strong>但维基另称 1964-10-26 由 Budwig/Bailey 录下的旧版才是收在专辑上的那一版</strong> ⚠️。维基还引了 Fantasy 后来的一句判断：<strong>「带 Budwig/Bailey 的录音用在电视特别节目里，Marshall/Granelli 录的是专辑」</strong> ✓✓ —— 这与乐评讲的其实是同一件事的两个说法 ⚠️。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐ 《What Child Is This》与《Greensleeves》是同一段旋律</p><p class="nb">乐评同时提到这两首并不矛盾 ✓✓：<strong>两者共用同一首古老的英国民谣旋律</strong> ✓✓ ——《Greensleeves》就是那个旋律；《What Child Is This》是 <strong>William Chatterton Dix 于 1865 年</strong>为它配上的圣诞词 ✓✓。维基干脆把这一轨写成「<strong>What Child Is This / Greensleeves</strong>」✓✓。<strong>所以第 12 轨的《Greensleeves》不是一首新曲，而是同一段旋律的另一个录音版本</strong> ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⚠️⭐ 《Hark! The Herald Angels Sing》的署名有两个说法</p><p class="nb">唱片本身署「<strong>Traditional</strong>」✓✓（1988 CD 与 2017 Craft LP 均如此 ✓✓）；<strong>歌词是 Charles Wesley 于 1713 年写的赞美诗</strong> ✓✓，<strong>曲调改编自 Felix Mendelssohn</strong> ✓✓（维基即署 Mendelssohn ✓✓）。中文更完整的说法是「<strong>词：Charles Wesley；曲：改编自 Felix Mendelssohn</strong>」✓✓。另外：<strong>电视特别节目结尾用的那版「略有走音」</strong> ✓✓ —— 那是<strong>电视版</strong>，<strong>不是专辑版</strong> ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 三段录音、六周、五个地点</p><p class="nb">最早的器乐素材录于 <strong>1965 年 3 月 6 日，加州格伦代尔 Whitney Studio</strong> ✓✓；专辑本身的录音<strong>跨六周、分六次完成：1965 年 9 月 17 日至 10 月 28 日</strong> ✓✓；<strong>童声合唱另在旧金山 Fantasy Studios 于深秋录制</strong> ✓✓。2022 年超级豪华版把各次 session 逐条列出 ✓✓（<strong>双 LP 版收录 13 段选段</strong> ✓✓，<strong>4CD+Blu-ray 版收了约 50 首未发行 take</strong> ✓✓）。<strong>Guaraldi 不做详细的乐手记录</strong>，所以哪一轨是谁至今仍有争议 ✓✓ —— 维基另列了贝斯手 Eugene Firth、Al Obidinski 与鼓手 Paul Distel、Benny Barth ✓✓，其中 Firth 与 Distel 出现在 Guaraldi 提交给美国音乐家工会的 session 报告上 ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 唱诗班：68 个孩子，一人一美元 —— 不，是五美元</p><p class="nb">合唱团是<strong>加州圣拉斐尔圣保罗圣公会教堂的 68 人合唱团</strong> ✓✓，指挥 <strong>Barry（唱片署 Barret）Mineah</strong> ✓✓；Guaraldi 此前刚与他们合作录过《At Grace Cathedral》✓✓。<strong>录音常拖到深夜，录完请孩子们吃冰淇淋</strong> ✓✓；<strong>每个孩子拿到五美元</strong> ✓✓；因为有些家长不许孩子再来录，<strong>不同场次用的是不同的孩子</strong> ✓✓。合唱团也录了片尾的《Hark! The Herald Angels Sing》✓✓ 与结尾那句「<strong>Merry Christmas, Charlie Brown!</strong>」✓✓ —— <strong>这句并不在专辑上</strong> ✓✓。Mineah 想要打磨过的合唱效果，Mendelson 与 Guaraldi 更喜欢自然的声音 ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 哪些曲子在电视里、哪些不在</p><p class="nb">电视特别节目用到的《<strong>Charlie Brown Theme</strong>》《<strong>Happiness Theme</strong>》（来自《Jazz Impressions of A Boy Named Charlie Brown》）与《<strong>Air Music (Surfin' Snoopy)</strong>》（来自《Charlie Brown's All Stars!》）<strong>全都不在原版专辑上</strong> ✓✓ —— 维基的说法是<strong>后来的重播版才把这些补进去</strong> ✓✓。反过来，<strong>《What Child Is This》《My Little Drum》《The Christmas Song》只为 LP 录制，从未出现在电视里</strong> ✓✓。<strong>电视播出的《Christmas Time Is Here (Vocal)》长 2:23，与专辑上的 2:44 版不是同一版</strong> ✓✓ —— 电视版出现在 1965 年拷贝开头的可口可乐赞助段 ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ 《Christmas Is Coming》原本叫《Track Meet》</p><p class="nb">这首曲子最初叫《<strong>Track Meet</strong>》，录于 <strong>1965 年 7 月 29 日</strong> ✓✓，后来收在《Charlie Brown's Holiday Hits》✓✓；<strong>圣诞版重录了好几次才定下最终 take</strong> ✓✓。乐评把它称作 swing tune ⚠️，但它的律动其实是 <strong>bossa nova</strong> ✓✓ —— 维基也这么说 ✓✓，并称它是全片最活泼的段落之一 ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐⭐ 销量：「爵士第二」这个说法已经过时</p><p class="nb"><strong>2022 年 5 月 RIAA 五白金</strong>（500 万张）✓✓，当时是<strong>继《Kind of Blue》之后第二张拿到五白金认证的爵士专辑</strong> ✓✓；<strong>2026 年 8 月 RIAA 六白金</strong>（600 万张）✓✓ —— <strong>正式超过《Kind of Blue》，成为史上销量最高的爵士专辑</strong> ✓✓（Craft Recordings 于 <strong>2026 年 11 月</strong>公开宣布，并推出一批纪念限量版 ✓✓）。另有：<strong>2014 年 11 月它是 SoundScan 时代美国圣诞类专辑销量第 10 名</strong> ✓✓ · <strong>2007 年入选 Grammy Hall of Fame</strong> ✓✓ · <strong>2012 年列入美国国会图书馆国家录音登记处</strong> ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐⭐ 血统、荣誉与内页</p><p class="nb"><strong>Pitchfork 8.3 / 10</strong> ✓✓ · <strong>《Rolling Stone》2019 年列为史上第四伟大的圣诞专辑</strong> ✓✓ · <strong>《洛杉矶时报》《GQ》《卫报》</strong> 均为正面评价 ✓✓（维基评分表另列《企鹅爵士指南》与 Sputnikmusic ✓✓）· 电视特别节目拿过 <strong>Emmy</strong> 与 <strong>Peabody</strong> ✓✓ · 原版 LP 内页文字出自《旧金山纪事报》乐评人 <strong>Ralph J. Gleason</strong> ✓✓ · 封面设计 <strong>Balzer / Shopes</strong> ✓✓、插图 <strong>Schulz 原画</strong> ✓✓、录音工程师 <strong>S. S. Weiss</strong> ✓✓、排版 <strong>Jim Melvin</strong> ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐⭐ 版本谱系与选版判据</p><p class="nb">谱系：1965 原版 <strong>Fantasy 9453 / F-9453</strong> ✓✓ → 1988 年 CD <strong>FCD-8431-2</strong>（<strong>George Horn 母带</strong> ✓✓，1994 年后压的版本加第 12 轨 ✓✓）→ 2009 / 2020 Target 绿胶 ✓✓ → <strong>2017 Craft CR00061 180g</strong>（<strong>George Horn 刻纹</strong> ✓✓、QRP 压片 ✓✓、Stoughton tip-on ✓✓）→ 2021 闪粉限量 750 张 ✓✓ → <strong>2022 Craft 2LP 双碟豪华版 CR00444</strong>（<strong>11 首新混音 + 13 段选段</strong> ✓✓、<strong>Paul Blakemore 混音与母带</strong> ✓✓、<strong>Kevin Gray 在 Cohearent Audio 刻纹</strong> ✓✓）→ 2022 4CD+Blu-ray 超级豪华版 ✓✓ → 2022 金色彩色单张（原混音）✓✓ → 2025 Zoetrope 动态版 ✓✓ → 2026 冬季限量系列 ✓✓。<strong>判据</strong>：<strong>要原貌</strong> → 2017 Craft 180g（George Horn 刻纹，母带与 1988 CD 同源 ✓✓）；<strong>要最清晰 + 录音室花絮</strong> → 2022 双 LP（Kevin Gray 刻纹 ✓✓、含 13 段选段 ✓✓）；<strong>要全部 take</strong> → 2022 4CD+Blu-ray（约 50 首 ✓✓）；<strong>要原混音的彩色单张</strong> → 2022 金色彩胶 ✓✓；<strong>想听《Greensleeves》</strong> → 得找<strong>带第 12 轨</strong>的版本（1988 CD ✓✓、2021 闪粉 ✓✓、绿胶 ✓✓）⚠️。</p></div></li><li><span class="n">14</span><div><p class="nt">⭐ 原文自身的一处笔误</p><p class="nb">原文把曲名写成「<strong>Christmastime Is Here</strong>」✓✓，而专辑、电视片与所有再版的正式写法是「<strong>Christmas Time Is Here</strong>」✓✓ —— 属原文笔误，本译文按正式写法译出，并在曲目表中标注原评写法 ✓✓。<strong>英文正文一律照录、未作任何改动</strong> ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.allmusic.com/album/mw0000341387">AllMusic 专辑页《A Charlie Brown Christmas [Original TV Soundtrack]》乐评｜Shawn M. Haney｜© Shawn Haney /TiVo｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/mw0000341387">AllMusic 专辑页（mw0000341387）：Release Date December 1965、Duration 01:07:00、Genre Holiday / Stage &amp; Screen / Jazz、Styles Christmas / West Coast Jazz / Holidays / Cool / Mainstream Jazz / Soundtracks / TV Soundtracks，以及该页的 24 轨曲表（11 首专辑曲 + 13 段录音室选段）与 Shawn M. Haney 的乐评全文</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas_(soundtrack)">《A Charlie Brown Christmas (soundtrack)》条目：六次录音跨六周（1965-09-17 至 10-28）、最早的器乐素材录于 1965-03-06 的格伦代尔 Whitney Studio、童声合唱在旧金山 Fantasy Studios 录制、圣保罗圣公会教堂 68 人合唱团与指挥 Barry Mineah、每个孩子五美元、Guaraldi 不做详细乐手记录、Firth 与 Distel 出现在音乐家工会 session 报告上、《Linus and Lucy》1964-10-26 的 Budwig/Bailey 版与电视版之别、电视版 2:23 与专辑版 2:44 的差别、《Christmas Is Coming》原名《Track Meet》录于 1965-07-29、2007 Grammy Hall of Fame、2012 国家录音登记处、2014 年 SoundScan 第 10 名、2022 五白金与 2026 六白金、Pitchfork 8.3、Rolling Stone 2019 第四名等</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas">《A Charlie Brown Christmas》电视条目：1965-12-09 CBS 首播（加拿大提前 4 天）、时长 25 分钟、预算 7.6 万–9.6 万美元、执行制片 Lee Mendelson、制片兼导演 Bill Melendez、剪辑 Robert T. Gillis、片头曲与片尾曲、可口可乐委托与赞助、Emmy 与 Peabody、播出前被普遍看衰</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/2428814-Vince-Guaraldi-Trio-A-Charlie-Brown-Christmas">Vince Guaraldi Trio – A Charlie Brown Christmas（release 2428814：1988 年 Fantasy CD FCD-8431-2，含第 12 轨 Greensleeves 5:25，逐轨署名 Fred Marshall 与 Jerry Granelli 负责第 1–11 轨、Monty Budwig 与 Colin Bailey 负责第 12 轨，George Horn 母带，Ralph J. Gleason 内页）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/580479-Vince-Guaraldi-Trio-A-Charlie-Brown-Christmas-Original-Sound-Track-Recording-Of-The-CBS-Television-S">Vince Guaraldi Trio – A Charlie Brown Christmas（release 580479：同一 FCD-8431-2 的 1994 年后压制，注明「加入第 12 轨」的版本说明，George Horn 在 Fantasy Studios 母带）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/11157900-Vince-Guaraldi-A-Charlie-Brown-Christmas">Vince Guaraldi – A Charlie Brown Christmas（release 11157900：2017 年 Craft CR00061 180g 单张，George Horn 在 Fantasy Studios 刻纹、QRP 压片、Stoughton tip-on 封套，A1–A5 / B1–B6 共 11 轨且不含 Greensleeves，封面设计 Balzer / Shopes、合唱指导 Barret Mineah、工程师 S. S. Weiss、排版 Jim Melvin）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/20969665-Vince-Guaraldi-Trio-A-Charlie-Brown-Christmas">Vince Guaraldi Trio – A Charlie Brown Christmas（release 20969665：2021 年 Craft CR03616 闪粉透明胶限量 750 张，A1–A5 / B1–B7 共 12 轨并含 Greensleeves，署名与 1988 CD 同源，George Horn 母带）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/24827525-Vince-Guaraldi-A-Charlie-Brown-Christmas">Vince Guaraldi – A Charlie Brown Christmas（release 24827525：2022 年 Craft / Fantasy CR00444 双 LP 豪华版，2022 新混音 11 首 + 录音室选段 13 首，Paul Blakemore 混音与母带，Kevin Gray 在 Cohearent Audio 刻纹，180g）</a></span></li><li><span class="k">MusicBrainz</span><span><a href="https://musicbrainz.org/release/f8415eed-a289-4653-9a81-9cfbab3b6346">《A Charlie Brown Christmas》2017 年 Craft 发行条目（release f8415eed）：把同一张 CR00061 记为 12 轨（含 B7 Greensleeves），并给出 Fred Marshall 的贝斯署名与 1988 母带、QRP 压片的说明</a></span></li><li><span class="k">2022 超级豪华版</span><span><a href="https://ondarock.com/miscellaneous/dont-box-me-in-vince-guaraldi-a-charlie-brown-christmas">OndaRock 评测：Craft 2022 超级豪华版（4CD + Blu-ray）的完整 session 目录与逐 take 日期（1965-09-17、09-21、09-22、10-28 及未标日期场次）、约 50 首未发行 take、Derrick Bang 撰写的书册、Paul Blakemore 新混音与 12 首 bonus alternate takes 的说法</a></span></li><li><span class="k">RIAA 六白金</span><span><a href="https://saexaminer.org/2026/11/11">Craft Recordings 宣布《A Charlie Brown Christmas》获 RIAA 六白金认证（600 万张）、正式成为史上销量最高的爵士专辑，并公布 2026 冬季限量发行：Walmart 银翠绿、Barnes &amp; Noble 彩盘、Target 雪色镭射、Urban Outfitters 蓝宝石、300 张液态雪花球，以及由 Matthew Lutthans 从原始母带刻纹的新一轮 OJC 系列 180g 与 Zoetrope 动态版再压</a></span></li><li><span class="k">RIAA 六白金</span><span><a href="https://celebnmusic247.com/music-news/charlie-brown-christmas-6x-platinum">CelebnMusic247 对 Craft 宣布的报道：六白金认证与「史上最畅销爵士专辑」的表述，以及 1965-12-09 首播、Guaraldi 三重奏与 Fred Marshall、Jerry Granelli 的阵容、Cast Your Fate to the Wind 与 Mendelson 的渊源</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
