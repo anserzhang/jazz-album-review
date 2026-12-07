@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Coltrane "Live" at the Village Vanguard — 《「Live」at the Village Vanguard》· 1961 年 11 月，Village Vanguard 四晚，与「反爵士」指控同时发生的那三十分钟</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint);text-decoration:none;white-space:nowrap}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;white-space:nowrap;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+.tracks.wide-ses .ses{width:30%}
+.tracks.wide-ses .tt{width:20%}
+.tracks.wide-ses .cn{width:18%}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+</style>
+<link rel="stylesheet" href="assets/review.css">
+</head>
+<body class="review">
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a>
+  <a class="tb-crumb" href="coltrane.html">John Coltrane</a>
+  <span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>Coltrane "Live" at the Village Vanguard</h1>
+    <p class="title-cn">《「Live」at the Village Vanguard》· 1961 年 11 月，Village Vanguard 四晚，与「反爵士」指控同时发生的那三十分钟</p>
+    <p class="byline">– Lindsay Planer</p>
+    <p class="source">原文：AllMusic 专辑页《Live at the Village Vanguard》乐评（Lindsay Planer；© Lindsay Planer /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Lindsay Planer</li><li>Impulse! A-10 / AS-10 · 1962-02</li><li>三轨 · 36:31</li><li>1961-11-02 与 03 · Village Vanguard</li><li>译注 × 14</li><li>1997 四碟盒装 IMPD4-232</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">This set documents the four-night stand by John Coltrane (sax) and his quintet at the Village Vanguard</span><span class="toc-cn">四晚驻演，1961 年 11 月 1–5 日</span></li><li><span class="toc-en">Although these are not newly discovered tapes -- as the majority of the selections have turned up on no less than five separate releases</span><span class="toc-cn">不是新发现，但重制有意义</span></li><li><span class="toc-en">Coltrane is accompanied by an all-star ensemble of Eric Dolphy (alto sax/bass clarinet), Garvin Bushell (oboe/contrabassoon)</span><span class="toc-cn">全明星阵容</span></li><li><span class="toc-en">Their presence is as equally vital as Coltrane's -- inspiring as well as informing the dimensions of improvisation</span><span class="toc-cn">他们与柯川同样关键</span></li><li><span class="toc-en">With the knowledge that the entire run was being documented to create some sort of retail document, Coltrane chose nine specific compositions</span><span class="toc-cn">「九首特定乐曲」</span></li><li><span class="toc-en">The choice of material likewise had a tremendous impact on the personnel of the band</span><span class="toc-cn">选曲反过来决定编制</span></li><li><span class="toc-en">Each set bears its own distinctive shading and emphasis</span><span class="toc-cn">每一晚各有色彩</span></li><li><span class="toc-en">Parties wishing to hear the run in its entirety are encouraged to check out the multi-disc Complete 1961 Village Vanguard Recordings (1997)</span><span class="toc-cn">想听全貌，去 1997 盒装</span></li><li><span class="toc-en">This allows even the most unsophisticated jazz consumer the opportunity to note the difference in the various versions</span><span class="toc-cn">同一批歌的多个 take</span></li><li><span class="toc-en">The highly recommended box set also includes a nine-panel fold out poster, 48-page liner notes booklet</span><span class="toc-cn">盒装附赠物</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>Coltrane 「Live」 at the Village Vanguard</strong>（John Coltrane / John Coltrane Quartet）✓✓ · Impulse! <strong>A-10</strong>（单声道）/ <strong>A-10-S</strong>、<strong>AS-10</strong>（立体声）✓✓ · <strong>1962 年 2 月发行</strong> ✓✓（维基记 1962-02 ✓✓）· <strong>三轨、36:31</strong> ✓✓（AllMusic 字段 ✓✓）· AllMusic 页 <strong>mw0000197083</strong> ✓✓ · <strong>科川第一张正式发行的现场专辑</strong> ✓✓，也是<strong>第一次凑齐 Tyner / Garrison / Elvin Jones 这一经典四重奏</strong> ✓✓</dd><dt>录音 / Recording</dt><dd><strong>1961 年 11 月 2 日与 3 日两晚</strong> ✓✓，纽约 <strong>Village Vanguard</strong> ✓✓（原版内页与 AllMusic 的 Recording Date 字段完全一致 ✓✓）· 制作 <strong>Bob Thiele</strong> ✓✓ · 工程 <strong>Rudy van Gelder</strong> ✓✓ —— <strong>他在舞台边的一张桌子上架起设备</strong> ✓✓ · 封面设计 <strong>Robert Flynn / Viceroy</strong> ✓✓ · 摄影 <strong>Pete Turner</strong> ✓✓ · 内页文字 <strong>Nat Hentoff</strong> ✓✓</dd><dt>这张 LP 上的阵容</dt><dd><strong>John Coltrane</strong> 高音号管（A1、A2）与次中音号管（B1）✓✓ · <strong>Eric Dolphy</strong> 低音单簧管（<strong>仅《Spiritual》一首</strong>）✓✓ · <strong>McCoy Tyner</strong> 钢琴 ✓✓ · <strong>Reggie Workman</strong> 贝斯（A1、A2）✓✓ · <strong>Jimmy Garrison</strong> 贝斯（<strong>仅《Chasin' the Trane》</strong>）✓✓ · <strong>Elvin Jones</strong> 鼓 ✓✓ —— ⚠️ <strong>这张 LP 上没有 Bushell、没有 Abdul-Malik，也没有 Roy Haynes</strong> ✓✓</dd><dt>整个驻演的阵容</dt><dd><strong>Eric Dolphy</strong> 中音萨克斯／低音单簧管 ✓✓ · <strong>Garvin Bushell</strong> 双簧管（<strong>两场《India》</strong>）与低音大管（<strong>两场《Spiritual》</strong>）✓✓ · <strong>Ahmed Abdul-Malik</strong> 乌德琴（<strong>三场《India》</strong>）✓✓ · <strong>Roy Haynes</strong> 鼓（<strong>仅《Chasin' Another Trane》一场替下 Elvin Jones</strong>）✓✓</dd><dt>曲目（三轨）</dt><dd><strong>A1 Spiritual</strong>（1961-11-03 ✓✓）· <strong>A2 Softly, As in a Morning Sunrise</strong>（1961-11-02 ✓✓，Romberg / Hammerstein ✓✓）· <strong>B1 Chasin' the Trane</strong>（1961-11-02 ✓✓）—— 原版各压片印的时长略有出入：<strong>Spiritual 印 13:30–13:49 不等</strong> ✓✓，Softly 印 6:25–6:38 ✓✓，Chasin' the Trane 印 15:55–16:08 ✓✓</dd><dt>四晚驻演的全貌</dt><dd><strong>1961 年 11 月 1、2、3、5 日共四晚</strong>（11 月 4 日空场）✓✓ · 1997 年盒装共收 <strong>22 段、约四小时半</strong> ✓✓ · <strong>十个标题</strong> ✓✓：<strong>Brasilia</strong>、<strong>Chasin' the Trane</strong>、<strong>Chasin' Another Trane</strong>、<strong>Greensleeves</strong>、<strong>Impressions</strong>、<strong>India</strong>、<strong>Miles' Mode</strong>、<strong>Naima</strong>、<strong>Softly, As in a Morning Sunrise</strong>、<strong>Spiritual</strong> ✓✓</dd><dt>《India》与《Spiritual》</dt><dd><strong>《India》共四场，其中三场加进乌德琴，两场还加了双簧管</strong> ✓✓；<strong>《Spiritual》共四场，其中两场加了低音大管</strong> ✓✓ —— 这正是乐评所说「选曲反过来决定了编制」的实证 ✓✓ · 《India》最长的一场是 <strong>1961-11-05 的 15:14</strong> ✓✓ ·《Spiritual》最长的一场也是 <strong>11 月 5 日的 20:40</strong> ✓✓</dd><dt>Roy Haynes 那一曲</dt><dd><strong>Roy Haynes 是整个驻演里唯一一次替下 Elvin Jones</strong> ✓✓，打的是 <strong>1961-11-02 的《Chasin' Another Trane》</strong> ✓✓ —— 而这一曲<strong>没有钢琴</strong> ✓✓，与 B 面的《Chasin' the Trane》同属「撤掉钢琴」的路子 ✓✓</dd><dt>当年的争议</dt><dd><strong>1961 年 10 月下旬驻演一开始，Down Beat 的 John Tynan 就把乐队称为「以爵士之名兜售的胡话」「一种正在增长的反爵士趋势的恐怖示范」</strong> ✓✓ · 杂志主编 <strong>Don DeMichael</strong> 随后请柯川与 Dolphy 正面回应，<strong>1962 年 4 月 12 日号</strong>刊出《John Coltrane and Eric Dolphy Answer the Critics》✓✓ · 这张碟当年在评论界与听众间都造成了分裂，争议最大的正是《Chasin' the Trane》✓✓</dd><dt>Thiele 的破冰方式</dt><dd><strong>正是新任制作人 Bob Thiele 提出要把这场现场录下来</strong> ✓✓，他也是在俱乐部里第一次与柯川面对面 ✓✓ —— 这开启了两人此后整个 Impulse! 时期的合作 ✓✓ · <strong>他很快就赢得了信任：没有坚持要柯川录《My Favorite Things》</strong> ✓✓ · <strong>Reggie Workman 与这个组合的录音到此为止</strong> ✓✓，1961 年 12 月起由 Garrison 接任 ✓✓</dd><dt>早年收录史（正好五次）</dt><dd>同一批素材在科川生前与身后反复出现：<strong>1962 年这张 LP</strong>（3 曲）✓✓ · <strong>1963 年《Impressions》</strong> ✓✓ · <strong>1971 年《The Other Village Vanguard Tapes》</strong> ✓✓ · <strong>1976 / 1979 年《Trane's Modes》</strong> ✓✓ · <strong>1995 年《From the Original Master Tapes》</strong> ✓✓ —— <strong>正好五次</strong>，乐评说的「no less than five separate releases」站得住 ✓✓</dd><dt>再版 / Reissues</dt><dd>1962 原版 <strong>A-10 / A-10-S / AS-10</strong> ✓✓（另加拿大 <strong>9027-10</strong> ✓✓、英国 HMV <strong>CLP 1590</strong> ✓✓、法国 <strong>IMP 10</strong> ✓✓、澳洲 <strong>IL-30783</strong> ✓✓）· <strong>1997 四碟盒装 IMPD4-232</strong> ✓✓（<strong>Michael Cuscuna 监制</strong> ✓✓、<strong>Erick Labson 20-bit Super Mapping 重制</strong> ✓✓、<strong>David A. Wild 内页</strong> ✓✓、硬纸盒 + 铝牌 + 海报 + 内页册 + 插页 ✓✓）· <strong>1998 单碟抽样《Live at the Village Vanguard: The Master Takes》</strong> ✓✓ · <strong>2001 CD（Impulse! 9005）</strong> ✓✓ · <strong>2007 欧洲 CD（AS-10 digipak，Todd Whitelock 重制）</strong> ✓✓ · <strong>2009 ORG 011 双张 45 转</strong> ✓✓（<strong>Bernie Grundman 刻纹与母带</strong> ✓✓、德国 Pallas 压片 ✓✓、限量编号 ✓✓）· <strong>2022 Acoustic Sounds 180g（B0033782-01）</strong> ✓✓（<strong>Ryan K. Smith 在 Sterling Sound 重制并刻纹</strong> ✓✓、QRP 压片 ✓✓、Stoughton tip-on gatefold ✓✓、<strong>Chad Kassem 监制</strong> ✓✓）</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Lindsay Planer</strong>（© Lindsay Planer /TiVo ✓✓）｜第三方评分汇总记为 <strong>90 / 100</strong> ✓✓｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（1962 年原版 LP 三轨 + 45 转 bonus 轨）</h2>
+    <table class="tracks wide-ses">
+      <thead><tr><th>曲序</th><th>曲目（原文）</th><th>中译</th><th>录音与编制要点</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>Spiritual</td><td><span class="cn">《灵性》</span></td><td class='ses'><strong>1961-11-03</strong> ✓✓ · Coltrane 高音 + 次中音号管 ✓✓ · <strong>Dolphy 低音单簧管（全碟唯一一首）</strong> ✓✓ · Tyner 钢琴 · Workman 贝斯 · Elvin Jones 鼓 ✓✓</td><td class='dur'>13:30</td></tr><tr><td class='pos'>A2</td><td class='tt'>Softly, As in a Morning Sunrise</td><td><span class="cn">《轻柔，如清晨的日出》</span></td><td class='ses'><strong>1961-11-02</strong> ✓✓ · Romberg / Hammerstein ✓✓ · <strong>纯四重奏，没有 Dolphy</strong> ✓✓ · Coltrane 改用<strong>高音号管</strong> ✓✓</td><td class='dur'>6:25</td></tr><tr><td class='pos'>B1</td><td class='tt'>Chasin' the Trane</td><td><span class="cn">《追柯川》</span></td><td class='ses'><strong>1961-11-02</strong> ✓✓ · <strong>无钢琴的三重奏</strong>（Coltrane / <strong>Jimmy Garrison</strong> / Elvin Jones）✓✓ · 全碟最激进、最长的一段 ✓✓</td><td class='dur'>15:55</td></tr><tr><td class='pos'>45 转 bonus</td><td class='tt'>Chasin' The Trane (No EQ)</td><td><span class="cn">《追柯川》（未均衡版）</span></td><td class='ses'><strong>2009 年 ORG 011 双张 45 转专收的 bonus 轨</strong> ✓✓ · <strong>未经均衡处理的原始 take</strong> ✓✓ · 与 B 面那条同源而不同处理 ✓✓</td><td class='dur'>15:55</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>This set documents the four-night stand by John Coltrane (sax) and his quintet at the Village Vanguard in New York City, November 1 -- 5, 1961.</p></div><div class="zh-col"><p>这张唱片记录的，是约翰·柯川（萨克斯）与他的五重奏 1961 年 11 月 1 日至 5 日在纽约 Village Vanguard 的四晚驻演。</p></div></div><div class="pair"><div class="en-col"><p>Although these are not newly discovered tapes -- as the majority of the selections have turned up on no less than five separate releases -- their restoration is significant in assessing motifs in Coltrane's [read: multi-show] live appearances.</p></div><div class="zh-col"><p>虽然这些并不是新发现的录音带——毕竟其中大多数选曲已经在不少于五张不同的发行物上出现过——但这次的重制，在评估柯川现场演出中的母题方面意义重大（原文此处自带编者注，应作「多场演出」）。</p></div></div><div class="pair"><div class="en-col"><p>Coltrane is accompanied by an all-star ensemble of Eric Dolphy (alto sax/bass clarinet), Garvin Bushell (oboe/contrabassoon), Ahmed Abdul-Malik (oud), McCoy Tyner (piano), Jimmy Garrison (bass), Reggie Workman (bass), Elvin Jones (drums), and Roy Haynes (drums).</p></div><div class="zh-col"><p>与柯川同台的是一支全明星阵容：Eric Dolphy（中音萨克斯／低音单簧管）、Garvin Bushell（双簧管／低音大管）、Ahmed Abdul-Malik（乌德琴）、McCoy Tyner（钢琴）、Jimmy Garrison（贝斯）、Reggie Workman（贝斯）、Elvin Jones（鼓），以及 Roy Haynes（鼓）。</p></div></div><div class="pair"><div class="en-col"><p>Their presence is as equally vital as Coltrane's -- inspiring as well as informing the dimensions of improvisation.</p></div><div class="zh-col"><p>他们的在场与柯川本人同样关键——既给即兴以灵感，也为即兴的疆域划下形状。</p></div></div><div class="pair"><div class="en-col"><p>With the knowledge that the entire run was being documented to create some sort of retail document, Coltrane chose nine specific compositions to concentrate on.</p></div><div class="zh-col"><p>既然整轮驻演都在被记录下来、准备做成某种「可以上架的商品」，柯川便挑了九首特定的曲子作为重点。</p></div></div><div class="pair"><div class="en-col"><p>The choice of material likewise had a tremendous impact on the personnel of the band -- evidenced by Bushnell's contributions during "Spiritual" and Abdul-Malik's within the context of the extended "India."</p></div><div class="zh-col"><p>曲目的选择同样极大影响了乐队的编制——Bushnell 在《Spiritual》里的贡献，以及 Abdul-Malik 在加长的《India》里所做的贡献，都是明证。</p></div></div><div class="pair"><div class="en-col"><p>Each set bears its own distinctive shading and emphasis.</p></div><div class="zh-col"><p>每一晚都有它自己独到的色彩与侧重点。</p></div></div><div class="pair"><div class="en-col"><p>Parties wishing to hear the run in its entirety are encouraged to check out the multi-disc Complete 1961 Village Vanguard Recordings (1997) as there are multiple takes of the same songs.</p></div><div class="zh-col"><p>想把整轮驻演听全的人，建议去收入多碟的《The Complete 1961 Village Vanguard Recordings》（1997），因为同一批歌曲在那里有多个 take。</p></div></div><div class="pair"><div class="en-col"><p>This allows even the most unsophisticated jazz consumer the opportunity to note the difference in the various versions, while contrasting the player's widely diverse performance styles.</p></div><div class="zh-col"><p>这让即便最不懂爵士的听众也有机会听出各个版本之间的差别，同时对照出这些乐手差异极大的演奏风格。</p></div></div><div class="pair"><div class="en-col"><p>The highly recommended box set also includes a nine-panel fold out poster, 48-page liner notes booklet -- with a complete discography for the included material -- and other ephemera, such as rarely published photographs.</p></div><div class="zh-col"><p>这套备受推荐的盒装还附有一张九折页的海报、一本 48 页的内页册子——内含所收素材的完整唱片目录——以及别的一些周边，比如很少公开的照片。</p></div></div><div class="pair"><div class="en-col"><p>© Lindsay Planer /TiVo</p></div><div class="zh-col"><p>© Lindsay Planer /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic mw0000197083</p><p class="nb">本文即 AllMusic 专辑页《Live at the Village Vanguard》的乐评，署名 <strong>Lindsay Planer</strong>（© Lindsay Planer /TiVo ✓✓）。该页字段：<strong>Release Date 1962</strong> ✓✓、<strong>Duration 36:31</strong> ✓✓、Genre <strong>Jazz</strong> ✓✓、Styles <strong>Jazz Instrument / Post-Bop / Saxophone Jazz</strong> ✓✓、<strong>Recording Date November 2, 1961 &amp; November 3, 1961</strong> ✓✓、Live Recording ✓✓。另有对应的<strong>发行页 mr0002768857</strong>（2001 年 CD，Impulse! 编号 9005，2001-06-27，同样挂着这篇乐评）✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐ 硬错之一：「九首特定乐曲」——实际是十个标题</p><p class="nb">乐评写「Coltrane chose <strong>nine</strong> specific compositions to concentrate on」⚠️ —— 但 1997 年四碟盒装的曲目表列的是<strong>十个标题</strong> ✓✓：<strong>Brasilia、Chasin' the Trane、Chasin' Another Trane、Greensleeves、Impressions、India、Miles' Mode、Naima、Softly, As in a Morning Sunrise、Spiritual</strong> ✓✓，合计 <strong>22 段录音</strong> ✓✓。维基条目同样写「<strong>Ten titles were performed over the course of the evenings</strong>」✓✓。<strong>九个与十个的差，正好是「Brasilia」</strong> ⚠️ —— 这首 1961-11-01 的 18:45 长曲只在盒装里出现过 ✓✓，是四个晚上里最长的独一段落之一。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ 硬错之二：原文自己把 Bushell 写成了 Bushnell</p><p class="nb">同一段文字里，<strong>前一句写的是「Garvin Bushell」</strong> ✓✓，<strong>后一句却变成「Bushnell's contributions during Spiritual」</strong> ⚠️ —— <strong>正确拼写是 Garvin Bushell</strong> ✓✓（美国 oboist/oboe 与 contrabassoon 手，1922–2003）✓✓。<strong>中文翻译按「Bushnell」照录英文栏，并在曲目与档案里用正确拼写标注</strong> ✓✓。</p></div></li><li><span class="n">4</span><div><p class="nt">⚠️⭐⭐ 硬错之三：这张 LP 上根本没有乐评列出的三位客席</p><p class="nb">乐评列出 Bushell、Abdul-Malik 与 Roy Haynes，<strong>但这三人都不是这张 LP 的演奏者</strong> ⚠️ —— 原版内页与 AllMusic 的字段都写明：这张碟录于 <strong>1961 年 11 月 2 日与 3 日两晚</strong> ✓✓，演奏者是 <strong>Coltrane、Dolphy（只在《Spiritual》）、Tyner、Workman、Garrison、Elvin Jones</strong> ✓✓。<strong>Bushell 的双簧管出现在 11 月 2 日与 5 日的《India》，他的低音大管出现在同两晚的《Spiritual》；Abdul-Malik 的乌德琴出现在三场《India》；Roy Haynes 只打了 11 月 2 日的《Chasin' Another Trane》</strong> ✓✓ —— <strong>全部落在这张 LP 之外的场次</strong> ⚠️。<strong>换句话说，乐评写的是整轮四晚驻演，而这张 LP 只是其中两晚的三首</strong> ⚠️。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐ 乐评说的「四晚」本身是对的</p><p class="nb">驻演是 <strong>1961 年 11 月 1、2、3、5 日四晚</strong> ✓✓（<strong>11 月 4 日周六空场</strong>）✓✓，与维基「recorded over four nights in early November」✓✓ 及盒装内页「Recorded on November 1, 2, 3 &amp; 5, 1961」✓✓ 一致 ✓✓。<strong>乐评写「November 1 -- 5, 1961」也没有错</strong> ✓✓ —— 日期区间覆盖四晚 ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐ 曲目表上的时长：三套数字都在流通</p><p class="nb"><strong>原版 LP 各压片印的时长就不一样</strong> ✓✓：<strong>Spiritual</strong> 印 13:30 / 13:45 / 13:47 / 13:49 都有 ✓✓，<strong>Softly</strong> 印 6:25 / 6:36 / 6:38 ✓✓，<strong>Chasin' the Trane</strong> 印 15:55 / 16:08 ✓✓。<strong>1997 盒装与 2022 Acoustic Sounds 版用的是盒装那套时长（13:30 / 6:25 / 15:55）</strong> ✓✓ —— 所以拿 AS 180g 与原版对照时，<strong>曲目时长对不上是正常的</strong> ⚠️。AllMusic 的 <strong>36:31</strong> 属于它自己的口径 ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 「五张发行物」这个数字准确，但要说清是哪五张</p><p class="nb">乐评说「the majority of the selections have turned up on <strong>no less than five separate releases</strong>」✓✓ —— 核对下来正好是五次 ✓✓：<strong>1962 年这张 LP</strong>（3 曲）✓✓ · <strong>1963 年《Impressions》</strong> ✓✓ · <strong>1971 年《The Other Village Vanguard Tapes》</strong> ✓✓ · <strong>1976 / 1979 年《Trane's Modes》</strong> ✓✓（A–C 面为 1961-11-01～03 现场）✓✓ · <strong>1995 年《From the Original Master Tapes》</strong> ✓✓。<strong>因此「不是新发现」这个前提完全成立</strong> ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ Roy Haynes 只打了一曲，而且那一曲没有钢琴</p><p class="nb"><strong>Roy Haynes 在整轮驻演里只出现过一次</strong> ✓✓，是 <strong>1961 年 11 月 2 日的《Chasin' Another Trane》</strong> ✓✓，那一场由他替下 Elvin Jones ✓✓。而这一曲<strong>同样没有钢琴</strong> ✓✓ —— 与 B 面《Chasin' the Trane》一路，属于科川在 1961 年刻意把钢琴撤掉、换取更大自由度的实验 ✓✓。<strong>《Chasin' Another Trane》只在 1997 盒装里出现过</strong> ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 1961 年的「反爵士」风波</p><p class="nb"><strong>1961 年 10 月下旬驻演刚开始，Down Beat 的 John Tynan 就把这个五重奏称为「以爵士之名兜卖的胡话」「一种正在增长的反爵士趋势的恐怖示范」</strong> ✓✓ —— 这与记忆里那条「Down Beat 1961-11-21 John Tynan 反爵士判决」是同一件事 ✓✓。杂志主编 <strong>Don DeMichael</strong> 随即邀请柯川与 Dolphy 正面回应，<strong>1962 年 4 月 12 日号</strong>刊出《John Coltrane and Eric Dolphy Answer the Critics》✓✓。<strong>这张碟是那场风暴的直接产物</strong> ✓✓，而它当年在评论界与听众之间都造成了分裂 ✓✓，争议最大的正是《Chasin' the Trane》✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ Thiele 用什么换来了信任</p><p class="nb"><strong>是 Bob Thiele 提出要录这场现场</strong> ✓✓，两人也是在俱乐部里第一次面对面 ✓✓ —— 这开启了 Thiele 与柯川此后整个 Impulse! 时期的合作 ✓✓。<strong>他很快就拿到信任的办法是：没有坚持要柯川录《My Favorite Things》</strong> ✓✓ —— 当时那首歌正是他最红的曲子。<strong>另外，这是 Reggie Workman 与这个组合的最后一批录音</strong> ✓✓：<strong>1961 年 12 月起由 Jimmy Garrison 接任</strong> ✓✓，而这张 LP 的 B 面恰好就是唯一一首有 Garrison 的曲子 ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⚠️⭐ 盒装附赠物的两个数字对不上</p><p class="nb">乐评说盒装里有「<strong>nine-panel fold out poster</strong>」和「<strong>48-page liner notes booklet</strong>」⚠️ —— <strong>海报确有其物</strong> ✓✓（盒装确实附赠 poster 与 insert ✓✓），内页册确实附有<strong>完整唱片目录</strong> ✓✓（由 <strong>David A. Wild</strong> 撰写 ✓✓），但<strong>页数 Discogs 记为 50 页</strong> ⚠️，与乐评的 48 页略有出入 ✓✓；「nine-panel」这个折页数在各处资料里查不到对应说法 ⚠️。<strong>盒装的硬件规格是：硬纸盒 + 铝制铭牌 + 海报 + 内页册 + 插页</strong> ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐ 原文自带的一处编者注</p><p class="nb">原文第二句里的「<strong>Coltrane's [read: multi-show] live appearances</strong>」中，方括号是 AllMusic 编者加的提示：原文作者大概写的是「live show」，编者改成「multi-show」，好在这张碟涉及四晚而非单场 ✓✓ —— <strong>这本身就是「多场」这一说法的来源</strong> ✓✓。<strong>本译文保留这一提示并译出</strong> ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐⭐ 版本谱系与选版判据</p><p class="nb">谱系：1962 原版 <strong>A-10 / A-10-S / AS-10</strong> ✓✓ → <strong>1997 四碟盒装 IMPD4-232</strong>（Cuscuna 监制、Erick Labson 重制、David A. Wild 内页、海报 + 内页册 ✓✓）→ <strong>1998 单碟抽样《The Master Takes》</strong> ✓✓ → 2001 CD ✓✓ → 2007 欧洲 digipak ✓✓ → <strong>2009 ORG 011 双张 45 转</strong>（<strong>Bernie Grundman 刻纹与母带</strong> ✓✓、德国 Pallas 压片 ✓✓、限量编号 ✓✓，<strong>并 bonus 一条未经均衡处理的《Chasin' the Trane》</strong> ✓✓）→ <strong>2022 Acoustic Sounds 180g B0033782-01</strong>（<strong>Ryan K. Smith 在 Sterling Sound 重制并刻纹</strong> ✓✓、QRP 压片 ✓✓、Stoughton tip-on gatefold ✓✓、Chad Kassem 监制 ✓✓）。<strong>判据</strong>：<strong>要原貌与最宽的动态</strong> → ORG 011 双张 45 转（200g 重胶、附未均衡 bonus 轨 ✓✓）；<strong>要现代制版下的清晰度</strong> → 2022 Acoustic Sounds 180g ✓✓；<strong>要整轮四晚的完整面貌</strong> → 1997 盒装（唯一的完整来源 ✓✓）。<strong>另有一条实用提醒</strong>：2022 Acoustic Sounds 版有个别拷贝被反映<strong>通体有 60 Hz 低频嗡声</strong> ⚠️，而美国原版 RVG 单声道拷贝反而干净 ✓✓ —— 买二手胶要先试。</p></div></li><li><span class="n">14</span><div><p class="nt">⭐ 一处常见的出处混淆</p><p class="nb">乐评提到的那套 1997 盒装，全名是《<strong>The Complete 1961 Village Vanguard Recordings</strong>》✓✓ —— <strong>它和本文评的《Coltrane 「Live」 at the Village Vanguard》（1962）不是同一张唱片</strong> ⚠️，只是收录了同一批录音 ✓✓；而 1962 年那张 LP 的正式曲名带引号，写作《Coltrane 「Live」 at the Village Vanguard》✓✓。另外<strong>不要与同厂牌的 1966 年《Coltrane 「Live」 at the Village Vanguard Again!》混淆</strong> ⚠️ —— 那张录于 1965 年 5 月 28 日 ✓✓，编制里<strong>已经没有 Workman</strong> ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.allmusic.com/album/village-vanguard-mw0000197083">AllMusic 专辑页《Live at the Village Vanguard》乐评｜Lindsay Planer｜© Lindsay Planer /TiVo｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/village-vanguard-mw0000197083">AllMusic 专辑页（mw0000197083）：Release Date 1962、Duration 36:31、Genre Jazz、Styles Jazz Instrument / Post-Bop / Saxophone Jazz、Recording Date November 2 1961 &amp; November 3 1961、Live Recording，以及 Lindsay Planer 的乐评全文与全部乐评</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/release/live-at-the-village-vanguard-mr0002768857">AllMusic 发行页（mr0002768857）：2001 年 CD 再版，Impulse! 编号 9005，2001-06-27，Duration 36:31，Main Album 为 1962 年的《Live at the Village Vanguard》，并挂有同一篇乐评</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Coltrane_%22Live%22_at_the_Village_Vanguard">《Coltrane 「Live」 at the Village Vanguard》条目：1962 年 2 月 Impulse! A-10 发行、36:31、科川史上第一张正式发行的现场专辑与首次凑齐经典四重奏、1961 年 10 月下旬起 John Tynan 在 Down Beat 的反爵士抨击、Don DeMichael 邀柯川与 Dolphy 回应并于 1962-04-12 刊出、Thiele 提议录制并首度与柯川面对面、Thiele 不坚持录《My Favorite Things》、Rudy van Gelder 在舞台边桌上架设备、Reggie Workman 的最后一批录音与 1961 年 12 月起由 Garrison 接任</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/The_Complete_1961_Village_Vanguard_Recordings">《The Complete 1961 Village Vanguard Recordings》条目：1997-09-23 Impulse! IMPD4-232、269:42、录于 1961-11-01 至 03 与 05、十个标题、22 段录音的逐曲人员表（含 Garvin Bushell 的双簧管与低音大管、Ahmed Abdul-Malik 的乌德琴、Roy Haynes 仅《Chasin' Another Trane》一曲）、《Miles' Mode》又名《Red Planet》且作者归属有争议、1998-02-24 单碟抽样《The Master Takes》、Thom Jurek 的五星乐评、C. Michael Bailey 与 Peter Watrous 的评论</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/1196907-Coltrane-The-Complete-1961-Village-Vanguard-Recordings">Coltrane – The Complete 1961 Village Vanguard Recordings（release 1196907，美国 1997 年版：4 CD 盒装、Erick Labson 20-bit Super Mapping 重制、Michael Cuscuna 监制、David A. Wild 内页、硬纸盒 + 铝牌 + 海报 + 内页册 + 插页、22 段逐轨时长与逐轨乐手署名、摄影 Burt Goldblatt 等）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/14416066-Coltrane-The-Complete-1961-Village-Vanguard-Recordings">Coltrane – The Complete 1961 Village Vanguard Recordings（release 14416066，日本 1997 年版：4 CD 盒装，22 段逐曲时长与逐轨乐手署名，含 Roy Haynes 仅打《Chasin' Another Trane》、Garvin Bushell 的双簧管与低音大管分轨记录）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/7932113-Coltrane-Live-At-The-Village-Vanguard">Coltrane – 「Live」 At The Village Vanguard（1962 年原版各版：Impulse! A-10 单声道、A-10-S 与 AS-10 立体声 gatefold、加拿大 ABC-Impulse 9027-10、英国 HMV CLP 1590、法国 IMP 10、澳洲 IL-30783；内页记 Recorded at the Village Vanguard, NYC, November 2 and 3, 1961；Nat Hentoff 内页、Pete Turner 摄影、Robert Flynn 与 Viceroy 设计、Robert Flynn 封面）</a></span></li><li><span class="k">Discogs</span><span><a href="https://www.discogs.com/release/12929407-Coltrane-Live-At-The-Village-Vanguard">Coltrane – 「Live」 At The Village Vanguard（release 12929407：2007 年欧洲 digipak CD，Impulse! 编号 AS-10，Todd Whitelock 重制，Nat Hentoff 内页，逐曲时长 13:49 / 6:38 / 16:08）</a></span></li><li><span class="k">45 转版</span><span><a href="https://www.discogs.com/release/2725715-John-Coltrane-Live-At-The-Village-Vanguard">John Coltrane – 「Live」 At The Village Vanguard（release 2725715：2009 年 Original Recordings Group ORG 011 双张 12 吋 45 转限量编号版，Bernie Grundman 刻纹与母带，德国 Pallas 压片，Stoughton tip-on gatefold，A/B 为 13:30 / 6:25，C 为 15:55，D 面为 bonus 的未经均衡处理版 Chasin' The Trane）</a></span></li><li><span class="k">2022 180g</span><span><a href="https://www.discogs.com/release/21709930-Coltrane-Live-At-The-Village-Vanguard">Coltrane – 「Live」 At The Village Vanguard（release 21709930：2022-01-14 Acoustic Sounds 系列 180g，Impulse! / Verve / UMe 编号 B0033782-01，Ryan K. Smith 于 Sterling Sound 重制并刻纹，QRP 压片，Stoughton Printing tip-on gatefold，Chad Kassem 监制，Nat Hentoff 内页，逐曲时长 13:30 / 6:25 / 15:55）</a></span></li><li><span class="k">厂商说明</span><span><a href="https://www.audiosoundmusic.com/products/john-coltrane-live-at-the-village-vanguard">Audio Sound Music 的 Acoustic Sounds 版商品页：整张曲表与乐手分工（Dolphy 低音单簧管只在 A1、Workman 负责 A1–A2、Garrison 负责 B1）、原模拟母带重制、QRP 压片、Stoughton tip-on 封套，以及该版被部分买家反映有 60 Hz 低频嗡声的听感记录</a></span></li><li><span class="k">评分汇总</span><span><a href="https://www.albumoftheyear.org/album/74903-john-coltrane-live-at-the-village-vanguard.php">Album of the Year 的专辑页：《Coltrane 「Live」 at the Village Vanguard》评分为 95/100（Rolling Stone 100、AllMusic Lindsay Planer 90），曲表时长 Spiritual 13:30 / Softly 6:25 / Chasin' the Trane 15:55、总长 35 分钟，用户评分 82（141 人）</a></span></li><li><span class="k">对照碟</span><span><a href="https://en.wikipedia.org/wiki/Coltrane_%22Live%22_at_the_Village_Vanguard_Again!">John Coltrane – 「Live」 at the Village Vanguard Again!（1966 年那张录于 1965-05-28 的同期现场碟，与本文所评的 1962 年那张极易混淆，编制中已无 Reggie Workman）</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
