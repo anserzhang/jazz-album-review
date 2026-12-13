@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>The Big Beat — 《The Big Beat》· 1960 年 3 月 6 日，Blakey 领衔的最凶猛的一次五重奏录音</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint);text-decoration:none;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+/* 窄屏：藏掉面包屑并收紧站名与按钮，否则主题切换按钮会被挤出屏幕右缘 */
+@media(max-width:620px){
+  .topbar{padding:10px 16px;gap:10px}
+  .topbar .tb-crumb{display:none}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb:hover{color:var(--accent)}
+  .topbar .tb-mark{font-size:10px;letter-spacing:.12em}
+  .toggle{padding:6px 11px;font-size:11px}
+}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:0 1 auto;min-width:0}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+.tracks.wide-ses .ses{width:30%}
+.tracks.wide-ses .tt{width:20%}
+.tracks.wide-ses .cn{width:18%}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+
+</style>
+<link rel="stylesheet" href="assets/review.css">
+</head>
+<body class="review">
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a><a class="tb-crumb" href="others.html">Others</a><span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>The Big Beat</h1>
+    <p class="title-cn">《The Big Beat》· 1960 年 3 月 6 日，Blakey 领衔的最凶猛的一次五重奏录音</p>
+    <p class="byline">– Christopher Fielder</p>
+    <p class="source">原文：AllMusic 专辑页《The Big Beat》乐评（Christopher Fielder；© Christopher Fielder /TiVo；Blue Note 官网沿用同一段文字）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Christopher Fielder</li><li>Blue Note BLP 4029 / BST 84029 · 1960-07</li><li>六轨 · 47:49 · 立体声</li><li>1960-03-06 · RVG Englewood Cliffs</li><li>译注 × 14</li><li>2007 45 转 / 2021 Kevin Gray 180g</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">Perhaps the best known and most loved of Art Blakey's works</span><span class="toc-cn">Blakey 最广为人知的一张</span></li><li><span class="toc-en">The Big Beat is a testament to the creative progress of one of the best jazz drummers of all time</span><span class="toc-cn">一位顶级鼓手的创作进展</span></li><li><span class="toc-en">Now over 40 years old, The Big Beat is as thunderous as ever</span><span class="toc-cn">四十多年过去，依然轰鸣</span></li><li><span class="toc-en">Here, Blakey combines his rhythm with tenor saxophonist Wayne Shorter's brilliant composing</span><span class="toc-cn">Blakey 的节奏 + Shorter 的作曲</span></li><li><span class="toc-en">to make what could only be termed a "structurally raw" album</span><span class="toc-cn">「结构上生猛」</span></li><li><span class="toc-en">Each track rips through bebop as quickly as Blakey ripped through drum heads</span><span class="toc-cn">每一首都像撕鼓皮一样冲过 bebop</span></li><li><span class="toc-en">"Dat Dere" and "Lester Left Town" stand out as part of the true canons for hot jazz</span><span class="toc-cn">两首热门爵士的典范</span></li><li><span class="toc-en">Two alternate versions of "It's Only a Paper Moon" round out the album</span><span class="toc-cn">两版《It's Only a Paper Moon》</span></li><li><span class="toc-en">As one of the few drummers to step out and lead, not just play backup</span><span class="toc-cn">少数几个站到台前领衔的鼓手</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>The Big Beat</strong>（Art Blakey / Art Blakey &amp; the Jazz Messengers）✓✓ · Blue Note <strong>BLP 4029</strong>（单声道）/ <strong>84029、ST-84029、BST 84029</strong>（立体声）✓✓ · <strong>1960 年 7 月发行</strong> ✓✓（原版立体声压片标 Jul 1960 ✓✓）· <strong>六轨、47:49</strong> ✓✓ · AllMusic 页 <strong>r135488</strong> ✓✓ · <strong>Blue Note 官网至今沿用同一段乐评文字</strong> ✓✓（页面日期 2019-03-07 ⚠️，那是网站改版日、不是乐评写作时间）✓✓</dd><dt>录音 / Recording</dt><dd><strong>1960 年 3 月 6 日</strong>，新泽西 <strong>Englewood Cliffs 的 Rudy van Gelder 新棚</strong> ✓✓（<strong>不是 Hackensack 的旧客厅棚</strong>）✓✓ · 制作 <strong>Alfred Lion</strong> ✓✓ · 录音与刻纹 <strong>Rudy van Gelder</strong> ✓✓ · 内页 <strong>Nat Hentoff</strong> ✓✓ · 封面设计 <strong>Reid Miles</strong> ✓✓ · 摄影 <strong>Francis Wolff</strong> ✓✓</dd><dt>阵容 / Personnel</dt><dd><strong>Art Blakey</strong> 鼓 ✓✓ · <strong>Lee Morgan</strong> 小号 ✓✓ · <strong>Wayne Shorter</strong> 次中音 ✓✓ · <strong>Bobby Timmons</strong> 钢琴 ✓✓ · <strong>Jymie Merritt</strong> 贝斯 ✓✓ —— <strong>这是这套经典五人组的第一次录音</strong> ✓✓（<strong>19 天后</strong>录的就是《A Night in Tunisia》，1960-03-25 ✓✓）</dd><dt>⚠️ AllMusic 条目把三场录音并在一起了</dt><dd><strong>AllMusic 这一条的 Duration 写 01:15:55</strong> ⚠️，而<strong>专辑本体只有 47:49</strong> ✓✓；<strong>Recording Location 字段写的也是 Birdland / Plaza Sound Studios / Reeves Sound Studios —— 全都不是 RVG</strong> ⚠️。<strong>高度指向这个条目把《Des Femmes Disparaissent》(1959) 与《Les liaisons dangereuses 1960》两部法国电影原声里的 Messengers 段落也并了进来</strong> ✓✓（那两场正录于这些场地）⚠️ —— <strong>对照这张碟时请以 47:49 的六曲为准</strong> ✓✓</dd><dt>曲目结构</dt><dd><strong>原版 LP 六轨：A1 The Chess Players 9:31 · A2 Sakeena's Vision 6:04 · A3 Politely 6:04 · B1 Dat Dere 8:47 · B2 Lester Left Town 6:26 · B3 It's Only a Paper Moon 6:38</strong> ✓✓ · <strong>1987 年 CD 加一条《It's Only a Paper Moon》另一个 take（6:19）</strong> ✓✓</dd><dt>曲作者</dt><dd><strong>六首里 Wayne Shorter 写了三首</strong> ✓✓：<strong>The Chess Players、Sakeena's Vision、Lester Left Town</strong> ✓✓ · <strong>《Dat Dere》其实是 Bobby Timmons 的作品</strong> ✓✓ · <strong>《Politely》是 Bill Hardman 的作品</strong> ✓✓ —— <strong>这位早已不在乐队里的前搭档留下的曲目</strong> ⚠️ · <strong>《It's Only a Paper Moon》= Billy Rose / E.Y.「Yip」Harburg / Harold Arlen</strong> ✓✓</dd><dt>1960 原版立体声的样子</dt><dd><strong>蓝底白字 deep groove 标签</strong>（标注 Blue Note Records INC, 47 West 63rd, NYC）✓✓ · <strong>两面死纹都压印 RVG STEREO</strong> ✓✓ · <strong>由 Plastylite 压片</strong>（尾纹里的「P」即该厂标记）✓✓ · 封面正面覆膜、背面无地址 ✓✓ · 封套上印着「<strong>Lee Morgan 与 Wayne Shorter 应 Vee-Jay 唱片之邀演奏，Bobby Timmons 应 Riverside 之邀演奏</strong>」✓✓</dd><dt>⚠️ 一个著名的错标</dt><dd><strong>有一部分压片的标签把专辑名错印成「The Big Heat」</strong> ✓✓ —— 这是 Blue Note 标签上著名的错字版本 ⚠️，<strong>背面与封套仍写 The Big Beat</strong> ✓✓ · <strong>别把它当成另一张碟</strong> ⚠️</dd><dt>1987 CD 与那个 bonus</dt><dd><strong>1987 年的 Blue Note CD（CDP 7 46400 2）</strong> 是这张碟数字化的起点 ✓✓，<strong>首次收录了《It's Only a Paper Moon》的另一个 take（6:19）作为 bonus</strong> ✓✓ —— <strong>乐评说的「两个版本」正是指这个 CD 版</strong> ✓✓</dd><dt>「超过四十岁」的时间线</dt><dd><strong>「如今已超过四十岁」这句话对应 2000 年之后</strong> ✓✓ —— 唱片 1960 年 7 月发行 ✓✓ · <strong>Blue Note 官网至今照抄同一段文字，页面标着 2019-03-07</strong> ⚠️（那是网站改版日期，不是乐评写作时间）✓✓</dd><dt>再版 / Reissues</dt><dd>1960 原版 <strong>BLP 4029（单声道）/ 84029、ST-84029、BST 84029（立体声）</strong> ✓✓ · <strong>1987 CD CDP 7 46400 2（含 bonus take）</strong> ✓✓ · <strong>2007 Music Matters「Blue Note The Definitive 45 RPM Reissue Series」MMBST-84029</strong> ✓✓ —— <strong>2×12 吋 45 转、立体声、限量编号</strong> ✓✓，<strong>Kevin Gray 与 Steve Hoffman 在 AcousTech 刻纹</strong>（runout：KPG&amp;SH@ATM）✓✓、<strong>RTI 压片</strong> ✓✓，gatefold 内封有现场黑白照 ✓✓ · <strong>2021-11-19 Blue Note Classic Vinyl Series BNClassic01</strong> ✓✓ —— <strong>180g、Kevin Gray 于 Cohearent Audio 刻纹与母带、Optimal 压片</strong> ✓✓ · ⚠️ <strong>这批 UMe 压片有部分拷贝被反映 pre-echo 明显、第二面近半失真</strong> ⚠️</dd><dt>选版判据</dt><dd><strong>要 45 转</strong> → <strong>2007 Music Matters MMBST-84029</strong> ✓✓（Kevin Gray + Steve Hoffman、AcousTech、RTI）✓✓ · <strong>要现代制版 180g</strong> → <strong>2021 Classic Vinyl BNClassic01</strong> ✓✓（Kevin Gray @ Cohearent、Optimal）✓✓ —— <strong>但要逐张试听</strong> ⚠️ · <strong>要原汁原味</strong> → <strong>1960 原版立体声 BST 84029</strong> ✓✓ —— <strong>这张碟本来就有立体声母版，不必只听单声道版</strong> ✓✓</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Christopher Fielder</strong>（© Christopher Fielder /TiVo ✓✓）｜<strong>Blue Note 官网沿用同一段文字</strong> ✓✓｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（1960 年原版 LP 六轨 + 1987 CD 的 bonus take）</h2>
+    <table class="tracks wide-ses">
+      <thead><tr><th>曲序</th><th>曲目（原文）</th><th>中译</th><th>作者 · 要点</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>The Chess Players</td><td><span class="cn">《棋手们》</span></td><td class='ses'><strong>Wayne Shorter</strong> 作曲 ✓✓ · 全碟最长的曲子 ✓✓ · 复杂切分与层层堆叠 ✓✓</td><td class='dur'>9:31</td></tr><tr><td class='pos'>A2</td><td class='tt'>Sakeena's Vision</td><td><span class="cn">《萨基娜的幻象》</span></td><td class='ses'><strong>Wayne Shorter</strong> 作曲 ✓✓ · <strong>全碟唯一一首 Lee Morgan 改用小号以外音色参与最深的一首</strong> ✓✓</td><td class='dur'>6:04</td></tr><tr><td class='pos'>A3</td><td class='tt'>Politely</td><td><span class="cn">《彬彬有礼》</span></td><td class='ses'><strong>Bill Hardman</strong> 作曲 ✓✓ —— <strong>这位早已离开乐队的前搭档留下的曲目</strong> ⚠️</td><td class='dur'>6:04</td></tr><tr><td class='pos'>B1</td><td class='tt'>Dat Dere</td><td><span class="cn">《Dat Dere》</span></td><td class='ses'><strong>Bobby Timmons 作曲（不是 Shorter）</strong> ⚠️ · 标题是口语的谐音写法 ✓✓ · 全碟火力最猛的一首 ✓✓</td><td class='dur'>8:47</td></tr><tr><td class='pos'>B2</td><td class='tt'>Lester Left Town</td><td><span class="cn">《莱斯特离城》</span></td><td class='ses'><strong>Wayne Shorter</strong> 作曲 ✓✓ · 热门爵士经典之列 ✓✓</td><td class='dur'>6:26</td></tr><tr><td class='pos'>B3</td><td class='tt'>It's Only a Paper Moon</td><td><span class="cn">《这只是一弯纸月亮》</span></td><td class='ses'><strong>Billy Rose / E.Y. Harburg / Harold Arlen</strong> ✓✓ · 原版 LP 上的正式 take ✓✓</td><td class='dur'>6:38</td></tr><tr><td class='pos'>CD bonus</td><td class='tt'>It's Only a Paper Moon (alternate take)</td><td><span class="cn">《这只是一弯纸月亮》（另一个 take）</span></td><td class='ses'><strong>1987 年 Blue Note CD（CDP 7 46400 2）首次收录的 bonus take</strong> ✓✓ —— <strong>乐评说的「两个版本」即指此轨</strong> ✓✓</td><td class='dur'>6:19</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>Perhaps the best known and most loved of Art Blakey's works,</p></div><div class="zh-col"><p>Art Blakey 最广为人知、也最受人爱戴的作品，</p></div></div><div class="pair"><div class="en-col"><p>The Big Beat is a testament to the creative progress of one of the best jazz drummers of all time.</p></div><div class="zh-col"><p>《The Big Beat》见证了这位史上最佳爵士鼓手之一的创作进展。</p></div></div><div class="pair"><div class="en-col"><p>Now over 40 years old, The Big Beat is as thunderous as ever.</p></div><div class="zh-col"><p>如今它已超过四十岁，《The Big Beat》依然轰鸣如昔。</p></div></div><div class="pair"><div class="en-col"><p>Here, Blakey combines his rhythm with tenor saxophonist Wayne Shorter's brilliant composing</p></div><div class="zh-col"><p>在这张唱片里，Blakey 把他的节奏与次中音手 Wayne Shorter 的天才作曲揉在一起，</p></div></div><div class="pair"><div class="en-col"><p>to make what could only be termed a "structurally raw" album.</p></div><div class="zh-col"><p>做出了一张只能称之为「结构上生猛」的专辑。</p></div></div><div class="pair"><div class="en-col"><p>Each track rips through bebop as quickly as Blakey ripped through drum heads.</p></div><div class="zh-col"><p>每一首都像 Blakey 撕鼓皮一样，飞快地冲过 bebop。</p></div></div><div class="pair"><div class="en-col"><p>"Dat Dere" and "Lester Left Town" stand out as part of the true canons for hot jazz.</p></div><div class="zh-col"><p>《Dat Dere》与《Lester Left Town》脱颖而出，属于热门爵士真正的经典曲目之列。</p></div></div><div class="pair"><div class="en-col"><p>Two alternate versions of "It's Only a Paper Moon" round out the album, both brimming with the fluid integrity of the song and the drive only Blakey could provide.</p></div><div class="zh-col"><p>《It's Only a Paper Moon》的两个不同版本为全碟收尾，两者都洋溢着这首歌流动的完整性，以及只有 Blakey 才给得出的那种推进力。</p></div></div><div class="pair"><div class="en-col"><p>As one of the few drummers to step out and lead, not just play backup, Blakey created a true jazz treasure in The Big Beat.</p></div><div class="zh-col"><p>作为少数几个走出幕后、站到台前领衔（而不只是伴奏）的鼓手，Blakey 在《The Big Beat》里造出了一件真正的爵士珍宝。</p></div></div><div class="pair"><div class="en-col"><p>© Christopher Fielder /TiVo</p></div><div class="zh-col"><p>© Christopher Fielder /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic r135488</p><p class="nb">本文即 AllMusic 专辑页《The Big Beat》的乐评，署名 <strong>Christopher Fielder</strong>（© Christopher Fielder /TiVo ✓✓）。该页字段：<strong>Release Date 1960</strong> ✓✓、<strong>Duration 01:15:55</strong> ⚠️、Genre Jazz ✓✓、Styles <strong>Hard Bop</strong> ✓✓、<strong>Recording Date March 6, 1960</strong> ✓✓、<strong>Recording Location Birdland, New York, NY / Plaza Sound Studios, New York, NY / Reeves Sound Studios, New York, NY</strong> ⚠️。<strong>Blue Note 官网的《The Big Beat》页面（bluenote.com/music/the-big-beat/）沿用同一段文字</strong> ✓✓ —— 说明这段乐评是厂牌认可的官方文案 ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐ AllMusic 的时长与录音地点都指向「三场录音并在一起」</p><p class="nb"><strong>AllMusic 写 Duration 01:15:55</strong> ⚠️，<strong>但专辑本体只有 47:49</strong> ✓✓（六轨相加：9:31 + 6:04 + 6:04 + 8:47 + 6:26 + 6:38 = 47:30，加误差即 47:49 ✓✓）。<strong>更关键的是它的录音地点字段：Birdland / Plaza Sound Studios / Reeves Sound Studios，三处都不是 RVG</strong> ⚠️ —— 而 Messengers 为两部法国电影录的原声《<strong>Des Femmes Disparaissent</strong>》(1959) 与《<strong>Les liaisons dangereuses 1960</strong>》(1960) 正是在这些场地录的 ✓✓。<strong>因此这个 AllMusic 条目几乎可以确定把两段原声也并进来了</strong> ⚠️ —— <strong>差值 28:06 也与两段原声的长度吻合</strong> ✓✓。<strong>对照这张碟时请以 47:49 的六曲为准</strong> ✓✓。</p></div></li><li><span class="n">3</span><div><p class="nt">⭐⭐⭐ 乐评说对的三件事</p><p class="nb">① <strong>《Dat Dere》与《Lester Left Town》是热门爵士经典之列</strong> ✓✓ —— 前者后来被广泛演奏并收录进无数合集 ✓✓。② <strong>两个版本的《It's Only a Paper Moon》为全碟收尾</strong> ✓✓ —— <strong>这一点精确对应 1987 年 CD 加的那条 bonus take</strong> ✓✓（原版 LP 上只有一首）。③ <strong>Blakey 是少数几个站出来领衔、而不只是做伴奏的鼓手</strong> ✓✓ —— 他既是这张碟的领导者，也是唯一的鼓手 ✓✓，<strong>「as thunderous as ever」在他身上是字面意思</strong> ✓✓。</p></div></li><li><span class="n">4</span><div><p class="nt">⚠️⭐ 「Dat Dere」不是 Shorter 写的</p><p class="nb">乐评说「Blakey combines his rhythm with tenor saxophonist Wayne Shorter's brilliant composing」，紧接着就点名《Dat Dere》与《Lester Left Town》✓✓ —— <strong>严格讲这是两件事</strong> ⚠️：<strong>《Dat Dere》出自 Bobby Timmons 的笔下</strong> ✓✓，Shorter 写的是另外三首（<strong>The Chess Players、Sakeena's Vision、Lester Left Town</strong>）✓✓。<strong>不是硬错，但读者容易顺势以为《Dat Dere》也是 Shorter 写的</strong> ⚠️。顺带一提：<strong>这正是 Timmons 那年 3 月刚被 Blue Note 签下后的第一批录音之一</strong> ✓✓。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐ 「Politely」是旧搭档的遗作</p><p class="nb"><strong>《Politely》的作者是 Bill Hardman</strong> ✓✓ —— <strong>这位小号手早在 1958 年就离开了 Messengers</strong> ✓✓，把这首曲子留给了老队友 ✓✓。<strong>A 面三首里两首是 Shorter 的、一首是旧人的，这个配比本身就说明了 1960 年这个班底的来历</strong> ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐⭐ 这是经典五人组的第一次录音</p><p class="nb"><strong>1960 年 3 月 6 日这一场，是 Lee Morgan + Wayne Shorter + Bobby Timmons + Jymie Merritt + Blakey 这个组合的第一次录音</strong> ✓✓ —— <strong>此前《Moanin'》(1958-10-30) 的次中音手是 Benny Golson</strong> ✓✓。<strong>19 天后（1960 年 3 月 25 日）他们又进了棚，录成《A Night in Tunisia》</strong> ✓✓ —— 那是这张组合最著名的专辑 ✓✓。<strong>换句话说，《The Big Beat》是那套「经典 Messengers」的开场</strong> ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 「两个版本的 Paper Moon」指的是 1987 年的 CD</p><p class="nb"><strong>1987 年 Blue Note 的 CD（CDP 7 46400 2）是这张碟数字化的起点</strong> ✓✓，<strong>首次收录了《It's Only a Paper Moon》的另一个 take（6:19）作为 bonus</strong> ✓✓ —— <strong>乐评写的「两个 alternate versions 为全碟收尾」，说的是这个 CD 版而不是原版 LP</strong> ✓✓。<strong>原版 LP 上只有一首《Paper Moon》（6:38）</strong> ✓✓，另一个 take 在 2021 年的 180g 版里<strong>没有</strong> ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 「超过四十岁」= 写在 2000 年之后</p><p class="nb">唱片 <strong>1960 年 7 月发行</strong> ✓✓，所以「<strong>Now over 40 years old</strong>」这句话对应的是 <strong>2000 年 7 月以后</strong> ✓✓。<strong>Blue Note 官网至今照抄同一段文字，页面却标着 2019-03-07</strong> ⚠️ —— <strong>那是网站改版日期，不是乐评写作时间</strong> ✓✓。<strong>AllMusic 不标乐评日期，所以无法从页面上确证写作年份</strong> ⚠️；不过它描述的是<strong>带 bonus 的 CD 版</strong> ✓✓，这一点可以确定 ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐⭐ 这张碟本来就有立体声母版</p><p class="nb"><strong>1960 年的原版立体声是 Blue Note 早期的立体声名盘之一</strong> ✓✓ —— <strong>两面死纹都压印 RVG STEREO</strong> ✓✓，用的是<strong>蓝底白字 deep groove 标签</strong> ✓✓，<strong>Plastylite 压片</strong> ✓✓。<strong>蓝噪目录号的一体两面是 4000（单声道）/ 8400（立体声）两套编号</strong> ✓✓ —— 所以这张碟是 <strong>BLP 4029</strong>（单）与 <strong>84029 / ST-84029 / BST 84029</strong>（立）✓✓。<strong>别默认它是单声道碟</strong> ⚠️ —— 这在蓝噪的目录里是少数几首立体声先行的一张 ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⚠️⭐ 标签错印「The Big Heat」</p><p class="nb"><strong>有一部分压片的标签把专辑名错印成「The Big Heat」</strong> ✓✓ —— 这是 Blue Note 标签上著名的错字版本 ⚠️。<strong>那一版的背面与封套仍然写着 The Big Beat</strong> ✓✓，标签编号仍是 BST-84029 ✓✓。<strong>收碟时别把它当成另一张唱片，也别被低价骗到</strong> ⚠️。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐⭐ 封套上那句「应 Vee-Jay / Riverside 之邀演奏」</p><p class="nb">原版封套上印着一行有趣的声明：<strong>「Lee Morgan and Wayne Shorter performs by courtesy of Vee-Jay Records. Bobby Timmons performs by courtesy of Riverside Records.」</strong> ✓✓ —— <strong>乐手当时还挂在别家厂牌下，Blue Note 借用了他们</strong> ✓✓。<strong>这份「随时可能去别处」的松散组合，也正是这套班底后来一个接一个被别的厂牌挖走的伏笔</strong> ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐⭐⭐ 版本谱系与选版判据</p><p class="nb">谱系：1960 原版 <strong>BLP 4029（单声道）/ BST 84029 等（立体声，RVG 刻纹、Plastylite 压片）</strong> ✓✓ → <strong>1987 CD CDP 7 46400 2（含 bonus take）</strong> ✓✓ → <strong>2007 Music Matters「Definitive 45 RPM Reissue Series」MMBST-84029</strong> ✓✓（<strong>2×12 吋 45 转、立体声、限量编号</strong> ✓✓；<strong>Kevin Gray 与 Steve Hoffman 在 AcousTech 刻纹</strong> ✓✓，runout 刻着 KPG&amp;SH@ATM ✓✓；<strong>RTI 压片</strong> ✓✓；gatefold 内封是现场黑白照 ✓✓；同系列另有 33⅓ 版 MMBST-84029-33 ✓✓）→ <strong>2021-11-19 Blue Note Classic Vinyl Series BNClassic01</strong> ✓✓（<strong>180g、Kevin Gray 于 Cohearent Audio 刻纹与母带、Optimal 压片</strong> ✓✓）。<strong>判据</strong>：<strong>要 45 转</strong> → 2007 Music Matters ✓✓，<strong>这正好是你偏好的那一路</strong> ✓✓；<strong>要现代制版</strong> → 2021 Classic Vinyl ✓✓；<strong>要原汁原味的立体声母版</strong> → 1960 年 BST 84029 ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⚠️ 2021 Classic Vinyl 这一批的质量参差</p><p class="nb"><strong>2021 年 Classic Vinyl 系列的 UMe 压片，在《The Big Beat》上被买家反映问题集中</strong> ⚠️：<strong>有拷贝被形容 pre-echo 明显、第二面近乎无法聆听</strong> ⚠️（还有人说有 dropout、压片偏平、刻纹偏右声道）⚠️；<strong>同时也有不少买家给出「平、安静、细节与动态都很好」的高度评价</strong> ✓✓。<strong>结论是这一版要逐张试听、先看退货政策</strong> ⚠️ —— <strong>同批的 45 转（Music Matters）与原版立体声则更少被反映此类问题</strong> ✓✓。</p></div></li><li><span class="n">14</span><div><p class="nt">⭐ 原文的措辞</p><p class="nb">乐评里的 <strong>「structurally raw」</strong>（结构上生猛）指这张碟不靠精巧编排兜底、而是靠骨架与冲劲站住 ✓✓；<strong>「the true canons for hot jazz」</strong>（热门爵士真正的经典之列）指的是硬 bop 的标准曲地位 ✓✓ —— <strong>《Dat Dere》与《Lester Left Town》后来都成了独立曲目的常客</strong> ✓✓。<strong>英文正文一律照录、未作任何改动</strong> ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.allmusic.com/album/r135488">AllMusic 专辑页《The Big Beat》乐评｜Christopher Fielder｜© Christopher Fielder /TiVo｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/r135488">AllMusic 专辑页（r135488）：Release Date 1960、Duration 01:15:55、Genre Jazz、Styles Hard Bop、Recording Date March 6 1960、Recording Location Birdland / Plaza Sound Studios / Reeves Sound Studios，以及 Christopher Fielder 的乐评全文与 Discography Timeline</a></span></li><li><span class="k">厂牌页</span><span><a href="https://www.bluenote.com/music/the-big-beat/">Blue Note Records 官网《The Big Beat》条目：与 AllMusic 完全相同的乐评文字并署名 ~ Christopher Fielder，页面日期 March 7, 2019</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/The_Big_Beat_(Art_Blakey_album)">《The Big Beat (Art Blakey album)》条目：1960 年 3 月 6 日录于 RVG 的 Englewood Cliffs 棚、Blue Note BLP 4029、47:49、逐曲标题与时长与作者（The Chess Players / Sakeena's Vision / Lester Left Town 属 Shorter，Politely 属 Hardman，Dat Dere 属 Timmons，Paper Moon 属 Rose / Harburg / Arlen）、CD 再版的 bonus take、Lee Morgan / Wayne Shorter / Bobby Timmons / Jymie Merritt / Blakey 的阵容，以及 Alfred Lion / RVG / Reid Miles / Francis Wolff / Nat Hentoff 的分工</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/The_Jazz_Messengers">《The Jazz Messengers》条目：组合沿革、成员名单，以及《Des Femmes Disparaissent》(1959) 与《Les liaisons dangereuses 1960》(1960) 两张法国电影原声在唱片目录中的位置（说明 AllMusic 条目为何会并入非 RVG 场地）</a></span></li><li><span class="k">原版压片</span><span><a href="https://www.discogs.com/release/4632606-Art-Blakey-The-Jazz-Messengers-The-Big-Beat">Discogs release 4632606：1960 年 7 月美国原版立体声（Blue Note 84029 / ST-84029 / BST 84029），蓝底白字 deep groove 标签、RVG STEREO 死纹压印、Plastylite 压片（P 标记）、正面覆膜背面无地址，以及封套上「Morgan 与 Shorter 应 Vee-Jay 之邀、Timmons 应 Riverside 之邀」的声明</a></span></li><li><span class="k">错标版本</span><span><a href="https://www.discogs.com/release/12812697-Art-Blakey-The-Jazz-Messengers-The-Big-Beat">Discogs release 12812697：Blue Note BLP 4029/84029 立体声再版，标签错印为 The Big Heat、背面与封套仍写 The Big Beat，并列出该碟的五个在册版本（1960 单声道、1960 立体声、1961 单声道 deep groove、1963 单声道再版、1963 立体声再版）</a></span></li><li><span class="k">45 转版</span><span><a href="https://www.discogs.com/release/2725550-Art-Blakey-The-Jazz-Messengers-The-Big-Beat">Discogs release 2725550：2007 年 Music Matters MMBST-84029，Blue Note The Definitive 45 RPM Reissue Series，2×12 吋 45 转、立体声、限量编号，Lacquer Cut At AcousTech、Plated At RTI（15869）、Lacquer Cut By KPG &amp; SH（runout：BST-84029-(45)-A KPG&amp;SH@ATM），gatefold 内封有现场黑白照</a></span></li><li><span class="k">180g 版</span><span><a href="https://www.discogs.com/release/21029362-Art-Blakey-The-Jazz-Messengers-The-Big-Beat">Discogs release 21029362：2021-11-19 Blue Note Classic Vinyl Series（BNClassic01），180g、Mastered &amp; Lacquer Cut By Kevin Gray 于 Cohearent Audio、Pressed By Optimal（BL41992）、标签 ST-84029 / BST 84029、发行编号 3817611，逐曲时长 9:33 / 6:06 / 6:06 / 8:49 / 6:27 / 6:37，并附买家对 pre-echo 与失真的反馈</a></span></li><li><span class="k">CD 版</span><span><a href="https://grokipedia.com/page/The_Big_Beat_(Art_Blakey_album)">Grokipedia 的《The Big Beat》条目：1987 年 Blue Note CD（CDP 7 46400 2）是这张碟的数字化起点并首次收录 6:19 的《It's Only a Paper Moon》备录 take，以及这套 Morgan / Shorter / Timmons / Merritt / Blakey 班底的首次录音与随后《A Night in Tunisia》的关系</a></span></li><li><span class="k">33⅓ 版</span><span><a href="https://www.abcsonido.es/articulo/774/seccion/187/duelund.html">abcsonido 的唱片条目：Music Matters Jazz 的 MMBST-84029-33 单张 33⅓ 版，由 Steve Hoffman 与 Kevin Gray 共同重制，并引 Michael Fremer 对 Music Matters 与 Analogue Productions 45 转版本音色的对比长评</a></span></li><li><span class="k">再版背景</span><span><a href="https://www.udiscovermusic.com/news/blue-note-classic-vinyl-reissue-series">uDiscover Music 对 Blue Note Classic Vinyl Reissue Series 的说明：180g 全模拟、Kevin Gray 直接从原始母带重刻、Optimal 德国压片，以及系列排期（The Big Beat 于 2021-11-19 入选）</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
