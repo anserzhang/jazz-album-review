@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Coltrane Live at Birdland — 《Coltrane Live at Birdland》· 1963 年 10 月 8 日的 Birdland 三曲，加上两段棚内录音</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint);text-decoration:none;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+/* 窄屏：藏掉面包屑并收紧站名与按钮，否则主题切换按钮会被挤出屏幕右缘 */
+@media(max-width:620px){
+  .topbar{padding:10px 16px;gap:10px}
+  .topbar .tb-crumb{display:none}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb:hover{color:var(--accent)}
+  .topbar .tb-mark{font-size:10px;letter-spacing:.12em}
+  .toggle{padding:6px 11px;font-size:11px}
+}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:0 1 auto;min-width:0}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+.tracks.wide-ses .ses{width:30%}
+.tracks.wide-ses .tt{width:20%}
+.tracks.wide-ses .cn{width:18%}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+
+</style>
+<link rel="stylesheet" href="assets/review.css">
+</head>
+<body class="review">
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a><a class="tb-crumb" href="coltrane.html">John Coltrane</a><span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>Coltrane Live at Birdland</h1>
+    <p class="title-cn">《Coltrane Live at Birdland》· 1963 年 10 月 8 日的 Birdland 三曲，加上两段棚内录音</p>
+    <p class="byline">– Scott Yanow</p>
+    <p class="source">原文：AllMusic 专辑页《Live at Birdland》乐评（Scott Yanow；© Scott Yanow /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Scott Yanow（五星）</li><li>Impulse! A-50 / AS-50 · 1964-01</li><li>五轨 + CD bonus · 38:54 / 43:35</li><li>1963-10-08 Birdland + 11-18 棚内</li><li>译注 × 15</li><li>2026 Acoustic Sounds 180g</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">Arguably John Coltrane's finest all-around album</span><span class="toc-cn">最全面的一张</span></li><li><span class="toc-en">brilliant versions of "Afro Blue" and "I Want to Talk About You"</span><span class="toc-cn">两首极好的版本</span></li><li><span class="toc-en">the second half of the latter features Coltrane on unaccompanied tenor</span><span class="toc-cn">后一半是清一色次中音独奏</span></li><li><span class="toc-en">but never losing sight of the fact that it is a beautiful ballad</span><span class="toc-cn">却始终记得它本是一首美慢歌</span></li><li><span class="toc-en">The remainder of this album ("Alabama," "The Promise," and "Your Lady")</span><span class="toc-cn">其余三首同样高水准</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>Coltrane Live at Birdland</strong>（封面写作 Coltrane live at Birdland）✓✓ · Impulse! <strong>A-50</strong>（单声道）/ <strong>AS-50</strong>（立体声）✓✓ · <strong>1964 年 1 月 9 日发行</strong> ✓✓（加拿大压片标 ene 1964 ✓✓、维基与 Verve Acoustic Sounds 的说明均写 1964 年 1 月 ✓✓）· 原版 LP <strong>38:54</strong> ✓✓ / CD 再版 <strong>43:35</strong> ✓✓ · AllMusic 页 <strong>r136928</strong>（另 mw0000076846）✓✓</dd><dt>⚠️ AllMusic 的三个字段</dt><dd><strong>① Release Date 写 October 8, 1963</strong> ⚠️ —— <strong>那恰好是录音日，不是发行日</strong> ⚠️（真实发行是 1964-01-09 ✓✓）。<strong>② Recording Date 写 March 6, 1963 - November 18, 1963</strong> ⚠️ —— <strong>正好漏掉了 10 月 8 日那一晚</strong> ⚠️，而全碟最核心的三首正是那一晚录的 ✓✓（这个区间反而把 CD 追加轨《Vilia》的 3 月 6 日那场算了进去 ✓✓）。<strong>③ Duration 写 40:47</strong> ⚠️ —— <strong>与该页自身逐曲相加（38:51）不符</strong> ⚠️，原版 LP 印 38:54、CD 版 43:35 ✓✓</dd><dt>录音 / Recording</dt><dd><strong>1963 年 10 月 8 日，纽约 Birdland（前三曲，现场）</strong> ✓✓ · <strong>1963 年 11 月 18 日，新泽西 Englewood Cliffs 的 RVG 棚（后两曲，棚内）</strong> ✓✓ · <strong>1963 年 3 月 6 日（同棚，CD 追加轨《Vilia》）</strong> ✓✓ · 制作 <strong>Bob Thiele</strong> ✓✓ · 录音与刻纹 <strong>Rudy van Gelder</strong> ✓✓ · 内页文字 <strong>LeRoi Jones（后来改名 Amiri Baraka）</strong> ✓✓ · 内页设计 <strong>Joe Lebow</strong> ✓✓ · 封面摄影 <strong>Joe Alper</strong> ✓✓、内页照片 <strong>Bob Ghiraldini</strong> ✓✓</dd><dt>阵容 / Personnel</dt><dd><strong>John Coltrane</strong> 次中音 + 高音号管 ✓✓ · <strong>McCoy Tyner</strong> 钢琴 ✓✓ · <strong>Jimmy Garrison</strong> 贝斯 ✓✓ · <strong>Elvin Jones</strong> 鼓 ✓✓ —— <strong>LP 正片的署名只有这四位</strong> ✓✓ · <strong>AllMusic 的演职员表里另有 Roy Haynes</strong> ✓✓，<strong>他出自 1963-03-06 那一场（即 CD 追加轨《Vilia》的那场）</strong> ✓✓</dd><dt>曲目</dt><dd><strong>五轨：A1 Afro Blue 10:50 · A2 I Want to Talk About You 8:11 · B1 The Promise 8:10 · B2 Alabama 5:09 · B3 Your Lady 6:39</strong> ✓✓ · <strong>CD 追加轨《Vilia》4:36</strong> ✓✓</dd><dt>曲作者</dt><dd><strong>《Afro Blue》= Mongo Santamaría</strong> ✓✓ · <strong>《I Want to Talk About You》= Billy Eckstine</strong> ✓✓（柯川 1958 年在《Soultrane》上已录过一版 ✓✓）· <strong>《The Promise》《Alabama》《Your Lady》三首都是柯川自己写的</strong> ✓✓ · <strong>《Vilia》= 弗朗茨·雷哈尔（《The Merry Widow》）</strong> ✓✓</dd><dt>《I Want to Talk About You》</dt><dd><strong>这是 1958 年《Soultrane》里那首的现场重录</strong> ✓✓ —— <strong>后半段是柯川清一色次中音的三分钟华彩（cadenza）</strong> ✓✓ · <strong>乐评说这后半段「把曲子撕开一层，却始终没忘它本是一首美慢歌」——这句完全站得住</strong> ✓✓</dd><dt>《Afro Blue》</dt><dd><strong>取自 Mongo Santamaría 的非洲古巴主题，是一首圆舞曲</strong> ✓✓ · <strong>这一轨给了柯川改用高音号管的机会</strong> ✓✓ · <strong>是爵士史上被翻唱最多的曲子之一</strong> ✓✓ · ⚠️ <strong>这一轨正是 1997 年那张 CD 母带出事的所在</strong> ✓✓</dd><dt>《Alabama》</dt><dd><strong>写于 1963-09-15 伯明翰 16 街浸信会教堂爆炸之后</strong> ✓✓ —— <strong>四名黑人女孩遇害</strong> ✓✓（Addie Mae Collins、Carole Robertson、Cynthia Wesley、Denise McNair ✓✓）· <strong>据 McCoy Tyner 说，柯川的灵感来自马丁·路德·金在爆炸后第三天葬礼悼词里的说话方式</strong> ✓✓ · <strong>Ben Ratliff 的评价是：这首曲子不只动人，更是「一个时代准确的心理肖像」</strong> ✓✓</dd><dt>《Your Lady》与《Vilia》</dt><dd><strong>《Your Lady》是柯川写给他即将成为第二任妻子的 Alice 的一封情书</strong> ✓✓ · <strong>《Vilia》是对雷哈尔《The Merry Widow》里 Es levt' une Vilja 的爵士化改编</strong> ✓✓，<strong>首次收录在 1965 年 Impulse! 的一张合辑上</strong> ✓✓</dd><dt>⚠️ 原版 LP 里的假启动</dt><dd><strong>首版压片把《Alabama》的一处假启动（false start）一起刻进了唱片</strong> ⚠️ —— <strong>后出的拷贝改掉了，但 CD 版又把它恢复了</strong> ⚠️ ✓✓ · <strong>1997 年的再版把 take 4 与 take 5 的完整段落都收了进去</strong> ✓✓</dd><dt>⚠️⚠️ 「Afro Blue 只剩 8 分 05 秒」的母带事故</dt><dd><strong>1997 年的 GRP/Impulse! CD（IMPD-198 / IMP 11982）拿错了母带，《Afro Blue》只有 8:05，而不是 10:40 —— Tyner 的钢琴独奏被整段剪掉了</strong> ✓✓ ⚠️ · <strong>大部分拷贝被收回销毁，但仍有少量流到海外</strong> ✓✓ ⚠️ · <strong>更麻烦的是，后来有些再版甚至把内页上的时长「修正」成 8:05</strong> ⚠️ ✓✓ · <strong>买 CD 先听这一轨的长度：8:05 就是错母带，10:40 才是对的</strong> ✓✓</dd><dt>再版 / Reissues</dt><dd>1964 原版 <strong>Impulse! A-50（单）/ AS-50（立）</strong> ✓✓（另加拿大 A-50 ✓✓、英国 HMV <strong>CLP 1741 / CSD 1544</strong> ✓✓、日本 <strong>SH 3036</strong> ✓✓）→ <strong>1997 年「Impulse! Reissue Series」IMP-198 立体声黑胶 + GRP CD（⚠️ 《Afro Blue》错母带）</strong> ✓✓ → <strong>2018 年 DOL 1011HG 180g 六轨版（含《Vilia》）</strong> ✓✓ → <strong>2026 年 Verve Acoustic Sounds 系列 180g（编号 5708549，Matthew Lutthans 从原始模拟母带重制、QRP 压片、tip-on gatefold）</strong> ✓✓ · <strong>无 AP 45 转版</strong> ✓✓</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Scott Yanow</strong>（© Scott Yanow /TiVo ✓✓）｜<strong>评分五星</strong> ✓✓｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（1964 年原版 LP 五轨 + CD 追加轨）</h2>
+    <table class="tracks wide-ses">
+      <thead><tr><th>曲序</th><th>曲目（原文）</th><th>中译</th><th>录音场次与作者</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>Afro Blue</td><td><span class="cn">《非洲蓝》</span></td><td class='ses'><strong>Mongo Santamaría</strong> 作曲 ✓✓ · <strong>1963-10-08 · Birdland 现场</strong> ✓✓ · 圆舞曲 · <strong>柯川改用高音号管</strong>的绝佳场合 ✓✓</td><td class='dur'>10:50</td></tr><tr><td class='pos'>A2</td><td class='tt'>I Want to Talk About You</td><td><span class="cn">《我想与你谈谈》</span></td><td class='ses'><strong>Billy Eckstine</strong> 作曲 ✓✓ · <strong>1963-10-08 · Birdland 现场</strong> ✓✓ · <strong>后半段是柯川清一色次中音的三分钟华彩</strong> ✓✓ · 1958 年《Soultrane》已录过一版 ✓✓</td><td class='dur'>8:11</td></tr><tr><td class='pos'>B1</td><td class='tt'>The Promise</td><td><span class="cn">《承诺》</span></td><td class='ses'><strong>Coltrane</strong> 作曲 ✓✓ · <strong>1963-10-08 · Birdland 现场</strong> ✓✓ · 另一首柯川写的圆舞曲 ✓✓</td><td class='dur'>8:10</td></tr><tr><td class='pos'>B2</td><td class='tt'>Alabama</td><td><span class="cn">《阿拉巴马》</span></td><td class='ses'><strong>Coltrane</strong> 作曲 ✓✓ · <strong>1963-11-18 · 棚内</strong> ✓✓ · <strong>纪念 1963-09-15 伯明翰 16 街浸信会教堂爆炸</strong> ✓✓</td><td class='dur'>5:09</td></tr><tr><td class='pos'>B3</td><td class='tt'>Your Lady</td><td><span class="cn">《你的女士》</span></td><td class='ses'><strong>Coltrane</strong> 作曲 ✓✓ · <strong>1963-11-18 · 棚内</strong> ✓✓ · <strong>写给他即将成为第二任妻子的 Alice 的一封情书</strong> ✓✓</td><td class='dur'>6:39</td></tr><tr><td class='pos'>CD bonus</td><td class='tt'>Vilia</td><td><span class="cn">《维莉娅》</span></td><td class='ses'><strong>Franz Lehár</strong>（《The Merry Widow》）✓✓ · <strong>1963-03-06 · 棚内</strong> ✓✓ · <strong>CD 版才有的追加轨</strong> ✓✓ · 首次收录于 1965 年 Impulse! 合辑 ✓✓</td><td class='dur'>4:36</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>Arguably John Coltrane's finest all-around album,</p></div><div class="zh-col"><p>要论柯川最全面的那张专辑，大概就是这一张了，</p></div></div><div class="pair"><div class="en-col"><p>this recording has brilliant versions of "Afro Blue" and "I Want to Talk About You";</p></div><div class="zh-col"><p>这张录音里的《Afro Blue》与《I Want to Talk About You》都演得极好；</p></div></div><div class="pair"><div class="en-col"><p>the second half of the latter features Coltrane on unaccompanied tenor tearing into the piece</p></div><div class="zh-col"><p>后一首的后半段，是柯川清一色的次中音独奏，把曲子撕开一层</p></div></div><div class="pair"><div class="en-col"><p>but never losing sight of the fact that it is a beautiful ballad.</p></div><div class="zh-col"><p>却始终没有忘记：它本来就是一首美极了的慢歌。</p></div></div><div class="pair"><div class="en-col"><p>The remainder of this album ("Alabama," "The Promise," and "Your Lady") is almost at the same high level.</p></div><div class="zh-col"><p>这张碟的其余部分（《Alabama》《The Promise》《Your Lady》）几乎都在同样高的水准上。</p></div></div><div class="pair"><div class="en-col"><p>© Scott Yanow /TiVo</p></div><div class="zh-col"><p>© Scott Yanow /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic r136928</p><p class="nb">本文即 AllMusic 专辑页《Live at Birdland》的乐评，署名 <strong>Scott Yanow</strong>（© Scott Yanow /TiVo ✓✓），<strong>评分五星</strong> ✓✓。该页字段：<strong>Release Date October 8, 1963</strong> ⚠️、<strong>Duration 40:47</strong> ⚠️、Genre Jazz ✓✓、Styles <strong>Avant-Garde Jazz / Free Jazz / Jazz Instrument / Saxophone Jazz</strong> ✓✓、<strong>Recording Date March 6, 1963 - November 18, 1963</strong> ⚠️、<strong>Recording Location Birdland, New York, NY · Van Gelder Studios, Englewood Cliffs, NJ</strong> ✓✓。另有对应的专辑页 <strong>mw0000076846</strong> ✓✓，挂的是同一篇乐评 ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐ 硬错：AllMusic 的发行日期写的是录音日</p><p class="nb"><strong>AllMusic 把 Release Date 写成 October 8, 1963</strong> ⚠️ —— <strong>但那天是录音日，不是发行日</strong> ⚠️。<strong>实际发行是 1964 年 1 月 9 日</strong> ✓✓：维基条目写 1964-01-09 ✓✓、<strong>加拿大压片的 Discogs 记录标「ene 1964」</strong> ✓✓、<strong>Verve Acoustic Sounds 的官方说明也写「Originally released on Impulse! Records in January 1964」</strong> ✓✓。<strong>换句话说，AllMusic 的这个字段恰好等于那场最著名的 Birdland 录音日</strong> ⚠️ —— <strong>拿它当发行年会把整张碟提前一年</strong> ⚠️。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ AllMusic 的录音日期区间漏掉了最关键的一晚</p><p class="nb"><strong>AllMusic 写 Recording Date「March 6, 1963 - November 18, 1963」</strong> ⚠️ —— <strong>这个区间里没有 1963 年 10 月 8 日</strong> ⚠️，<strong>而全碟最核心的前三曲正是那一晚在 Birdland 现场录的</strong> ✓✓。<strong>反倒是 1963 年 3 月 6 日那场被算了进去</strong> ⚠️ —— <strong>那是 CD 追加轨《Vilia》的来源场次</strong> ✓✓（同一场也留下了 2018 年才发行的《Both Directions at Once》）✓✓。<strong>所以这个字段描述的是「最早到最晚」的区间，而不是这张碟真正的三场录音</strong> ⚠️。</p></div></li><li><span class="n">4</span><div><p class="nt">⚠️⭐ 时长：三套数字</p><p class="nb"><strong>AllMusic 写 40:47</strong> ⚠️，<strong>但它自己列的逐曲时长相加是 38:51</strong> ⚠️ —— <strong>连它自己的曲表都对不上</strong> ⚠️。<strong>原版 LP 印 38:54</strong> ✓✓、<strong>CD 再版（含 bonus 与被恢复的假启动）43:35</strong> ✓✓。<strong>所以这张碟的「标准时长」是 38:54</strong> ✓✓，<strong>拿 40:47 去核对母带会误判</strong> ⚠️。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐⭐ 只有前三曲是真正的现场</p><p class="nb"><strong>尽管唱片名叫《Live at Birdland》，真正在 Birdland 俱乐部现场录的只有前三首</strong> ✓✓ —— <strong>《Afro Blue》《I Want to Talk About You》《The Promise》录于 1963 年 10 月 8 日</strong> ✓✓；<strong>《Alabama》与《Your Lady》是 1963 年 11 月 18 日在 Englewood Cliffs 的棚内录音</strong> ✓✓。<strong>这是这张碟最容易被误解的地方</strong> ⚠️ —— 原版内页其实写得很清楚：Tracks A1, A2 &amp; B1 recorded live at Birdland on October 8, 1963；Tracks B2 &amp; B3 recorded in the studio on November 18, 1963 ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐⭐ 《Alabama》：这首曲子的来龙去脉</p><p class="nb"><strong>1963 年 9 月 15 日，伯明翰 16 街浸信会教堂被炸</strong> ✓✓ —— <strong>四名黑人女孩遇难</strong> ✓✓（Addie Mae Collins、Carole Robertson、Cynthia Wesley、Denise McNair ✓✓）。<strong>柯川在一个月后的 11 月 18 日录下了这首曲子</strong> ✓✓。<strong>据 McCoy Tyner 说，柯川的灵感来自马丁·路德·金在爆炸后第三天葬礼悼词中的说话方式</strong> ✓✓。<strong>Ben Ratliff 的评论是：如果想知道柯川为什么能如此迅速地激发敬畏，原因大概就在《Alabama》里——他能在长时间即兴中掀起的那种咒语般的骚动、对和声的钢铁般精准、以及写作；「而《Alabama》同时也是那个时代一幅准确的心理肖像，一种没人能刻画得更好的复杂心境」</strong> ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 《I Want to Talk About You》：三分钟清唱华彩</p><p class="nb"><strong>这是 1958 年《Soultrane》里那首的现场重录</strong> ✓✓ —— 1958 年那版是完整编制下的小编制处理，<strong>这一版的后半段是柯川清一色次中音的三分钟华彩（cadenza）</strong> ✓✓。<strong>乐评那句「把曲子撕开一层，却始终没有忘记它本是一首美慢歌」</strong> —— <strong>这不是客套，是准确描述</strong> ✓✓：那段华彩确实凶猛，但旋律的抒情骨架一直在 ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 《Afro Blue》：柯川的高音号管时刻</p><p class="nb"><strong>《Afro Blue》取自 Mongo Santamaría 的非洲古巴主题，是一首圆舞曲</strong> ✓✓ —— <strong>它给了柯川一个改用高音号管的绝佳场合</strong> ✓✓，<strong>是爵士史上被翻唱最多的曲子之一</strong> ✓✓。<strong>但这一轨也正是 1997 年那张 CD 母带出事的所在</strong> ⚠️（见下一条）✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⚠️⭐⭐⭐ 头号买碟陷阱：8 分 05 秒的《Afro Blue》</p><p class="nb"><strong>1997 年的 GRP/Impulse! CD（IMPD-198 / IMP 11982）拿错了母带：《Afro Blue》只有 8:05，而不是 10:40 —— McCoy Tyner 的钢琴独奏被整段剪掉了</strong> ✓✓ ⚠️。<strong>大部分拷贝被收回销毁，但仍有少量流到海外市场</strong> ✓✓ ⚠️。<strong>更麻烦的是，后来有些再版甚至把内页上的时长「修正」成 8:05</strong> ⚠️ ✓✓ —— <strong>于是「时长只有 8 分钟」这件事本身也成了版本标识</strong>。<strong>买 CD 的硬标准：先量这一轨的长度，8:05 = 错母带，10:40 = 正确母带</strong> ✓✓。<strong>这是这张碟最值得记住的版本知识</strong> ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⚠️⭐ 原版 LP 里那段假启动</p><p class="nb"><strong>首版压片把《Alabama》的一处假启动（false start）一起刻进了唱片</strong> ⚠️ —— <strong>后出的拷贝把它改掉了，但 CD 版又把它恢复了</strong> ⚠️ ✓✓。<strong>1997 年的再版干脆把 take 4 与 take 5 的完整段落都收了进去</strong> ✓✓。<strong>所以原版 LP、后来的 LP 与 CD 三者的《Alabama》长度会不一样，这不是压片错误，是历史遗留</strong> ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐⭐ Roy Haynes 为什么出现在演职员表里</p><p class="nb"><strong>原版内页的正片署名只有 Coltrane、Tyner、Garrison、Elvin Jones 四位</strong> ✓✓ —— <strong>AllMusic 的演职员表里另有 Roy Haynes</strong> ✓✓，<strong>他出自 1963 年 3 月 6 日那一场（即 CD 追加轨《Vilia》的来源场次）</strong> ✓✓ —— <strong>同一场还留下了 2018 年才发行的《Both Directions at Once》</strong> ✓✓。<strong>所以那张表混了整张碟所有场次的人员，看正片时别被多出来的名字绕晕</strong> ⚠️。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐⭐ 《Your Lady》与《Vilia》</p><p class="nb"><strong>《Your Lady》是柯川写给他即将成为第二任妻子的 Alice 的一封情书</strong> ✓✓ ✓。<strong>《Vilia》则是对弗朗茨·雷哈尔《The Merry Widow》里 Es levt' une Vilja, ein Waldmägdelein 的爵士化改编</strong> ✓✓ —— <strong>它首次收录在 1965 年 Impulse! 的一张合辑上</strong> ✓✓，<strong>到 CD 版才被加回这张碟</strong> ✓✓。</p></div></li><li><span class="n">13</span><div><p class="nt">⭐⭐ 乐评说对的三件事</p><p class="nb">① <strong>《Afro Blue》与《I Want to Talk About You》都有极好的版本</strong> ✓✓ —— 前者靠高音号管、后者靠华彩 ✓✓。② <strong>后半段的清一色次中音既撕开曲子又没丢掉慢歌的身份</strong> ✓✓ —— 这段华彩确实是爵士史上最漂亮的段落之一 ✓✓。③ <strong>其余三首《Alabama》《The Promise》《Your Lady》几乎同样高水准</strong> ✓✓ —— <strong>《Alabama》是抗议作品、而且是六十年代最有力的抗议音乐之一</strong> ✓✓。<strong>Scott Yanow 给它五星</strong> ✓✓，<strong>Pitchfork 2017 年把它列为六十年代第 128 佳专辑</strong> ✓✓。</p></div></li><li><span class="n">14</span><div><p class="nt">⭐⭐ 版本谱系与选版判据</p><p class="nb">谱系：1964 原版 <strong>Impulse! A-50（单）/ AS-50（立）</strong> ✓✓ → <strong>1997 年「Impulse! Reissue Series」IMP-198 立体声 LP + GRP CD</strong> ✓✓（⚠️ <strong>《Afro Blue》错母带</strong>）✓✓ → <strong>2018 年 DOL 1011HG 180g 六轨版（含《Vilia》）</strong> ✓✓ → <strong>2026 年 Verve Acoustic Sounds 180g（编号 5708549）</strong> ✓✓（<strong>Matthew Lutthans 从原始模拟母带重制、QRP 压片、tip-on gatefold</strong> ✓✓）。<strong>判据</strong>：<strong>要原貌 → 1964 原版 AS-50</strong> ✓✓；<strong>要现代制版 → 2026 Acoustic Sounds 180g</strong> ✓✓；<strong>要数字版最完整 → 1997 CD</strong> ✓✓（<strong>但必须先验《Afro Blue》是不是 10:40</strong> ⚠️）；⚠️ <strong>这张碟没有 AP 45 转版，也没有 Kevin Gray 参与的重发</strong> ✓✓ —— <strong>Acoustic Sounds 这一版是 Matthew Lutthans 刻的</strong> ✓✓。</p></div></li><li><span class="n">15</span><div><p class="nt">⭐ 一处术语</p><p class="nb">乐评说的「<strong>finest all-around album</strong>」（最全面的一张）指的是这张碟曲风跨度大、有现场有慢歌有抗议曲，不是「音量最大」✓✓。另外 AllMusic 给这张碟的 Styles 是 <strong>Avant-Garde Jazz / Free Jazz / Jazz Instrument / Saxophone Jazz</strong> ✓✓，而维基与 Penguin 把它归为 <strong>post-bop</strong> ✓✓ —— <strong>同一张碟在不同评价体系里分类不同，引用时注明出处即可</strong> ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.allmusic.com/album/live-at-birdland-r136928">AllMusic 专辑页《Live at Birdland》乐评｜Scott Yanow｜© Scott Yanow /TiVo｜评分 5 / 5｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/live-at-birdland-r136928">AllMusic 专辑页（r136928）：Release Date October 8 1963、Duration 40:47、Genre Jazz、Styles Avant-Garde Jazz / Free Jazz / Jazz Instrument / Saxophone Jazz、Recording Date March 6 1963 - November 18 1963、Recording Location Birdland / Van Gelder Studios, Englewood Cliffs, NJ，以及 Scott Yanow 的五星乐评全文与全部演职员表</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Live_at_Birdland_(John_Coltrane_album)">《Live at Birdland (John Coltrane album)》条目：1964-01-09 由 Impulse! 发行、三首现场（1963-10-08 Birdland）与两首棚内（1963-11-18 Englewood Cliffs）、原版 38:54 与 CD 版 43:35、首版误收的假启动与 CD 版的恢复、《I Want to Talk About You》的加长华彩与《Soultrane》的关系、逐曲时长与作者、LeRoi Jones 内页、Scott Yanow 的五星评价、Ben Ratliff 论《Alabama》、Pitchfork 2017 年六十年代第 128 名</a></span></li><li><span class="k">原版压片</span><span><a href="https://www.discogs.com/release/8247963-Coltrane-Live-At-Birdland">Discogs release 8247963：1964 年 1 月加拿大 Impulse! / Sparton A-50 单声道 gatefold 压片，逐曲时长 10:40 / 8:05 / 8:04 / 5:05 / 6:35，署名 Coltrane、Tyner、Garrison、Elvin Jones，Mastered By RVG，Liner Notes LeRoi Jones，内页设计 Joe Lebow，并载明前三曲录于 1963-10-08 的 Birdland、后两曲录于 1963-11-18 的棚内</a></span></li><li><span class="k">1997 再版</span><span><a href="https://www.discogs.com/release/733894-Coltrane-Live-At-Birdland">Discogs release 733894：1997 年「The Impulse! Reissue Series」IMP-198 立体声重发 LP，GRP 制造，含逐曲时长与母带信息；同批的 GRP CD（IMP 11982）则因《Afro Blue》错母带而长期有争议</a></span></li><li><span class="k">母带事故</span><span><a href="https://www.organissimo.org/forum/topic/59529-cds-for-sale">Organissimo 爵士论坛的讨论：《Coltrane Reference》指出 IMPD 198 的 CD 用了错误母带，《Afro Blue》只有 8:05 而非 10:40（Tyner 的独奏被删），1996 年 GRP CD 亦同；大部分拷贝被收回销毁、少量流至海外，后续再版甚至把内页时长改成 8:05</a></span></li><li><span class="k">厂牌说明</span><span><a href="https://hcpunk.com/en-us/products/john-coltrane-coltrane-live-at-birdland-lp">Verve / Acoustic Sounds 官方说明页：三首现场（1963-10-08）与两首棚内（1963-11-18）、《Alabama》的来历、Matthew Lutthans 从原始模拟母带重制、180g、QRP 压片、高质量 tip-on gatefold，以及《Afro Blue》的孟加拉古巴主题与高音号管</a></span></li><li><span class="k">2026 版</span><span><a href="https://diginrecords.com/products/john-coltrane-live-at-birdland-acoustic-sounds-180g-vinyl-lp-reissue">Dig In Records 的 2026 年 Acoustic Sounds 180g 版商品页：编号 5708549、条码 0199957085496、发行日 2026-10-23、Impulse! 标签、黑胶 180g，并复述该系列从原始模拟母带重制的说明</a></span></li><li><span class="k">背景</span><span><a href="https://everythingjazz.com/story/coltrane-live-at-birdland-more-than-a-concert-album">Everything Jazz 的专文：1963-10-08 是柯川当年在 Birdland 的第三场驻演、LeRoi Jones 内页、《Alabama》与马丁·路德·金悼词的关系、《Your Lady》写给 Alice、3 月 6 日那场后来成为《Both Directions at Once》、以及《I Want to Talk About You》结尾的三分钟华彩</a></span></li><li><span class="k">再版评介</span><span><a href="https://www.allaboutjazz.com/php/article.php?id=2422">All About Jazz 对 1997 年再版的评介：「Elvin banging and cursin', McCoy a steady force maintaining the form, Jimmy Garrison pacing the beat and Coltrane stretching out into space filling the void」，并说明 bonus 轨《Vilia》出自 1963-03-06、该再版补入了《Alabama》take 4 与 take 5 的完整段落</a></span></li><li><span class="k">对照</span><span><a href="https://audiophilia.com/reviews/2026/1/21/john-coltrane-1960-1964-mono-rhino-high-fidelity-6lp-boxed-set">Rhino High Fidelity 2025 年「1960-1964 Mono」六张盒装评介：其中收录的是 Atlantic 的《Coltrane's Sound》（1964，1960 年录制、1964 年才发行、由 Kevin Gray 从 AAA 单声道母带重刻、Optimal 压片）——与本文所评的 Impulse!《Live at Birdland》是两张完全不同的唱片 ⚠️</a></span></li><li><span class="k">易混辨析</span><span><a href="https://www.circleme.com/items/coltranes-sound">《Coltrane's Sound》的说明（CircleMe 转载）：该碟 1960 年录制、1964 年 6 月才发行（依 Atlantic 再版内页），编制为 Tyner / Elvin Jones / Steve Davis（不是 Garrison）——用于说明它与《Live at Birdland》并非同一张唱片</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
