@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="both" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="坂本龍一《Playing the Piano》(2009) 的 AllMusic 乐评双语对照：Mark Deming 短评、专辑档案、版本对照、曲目出处与事实核查译注。">
+<title>坂本龍一《Playing the Piano》(2009) — AllMusic 评论双语对照</title>
+<style>
+:root{
+  --bg:#0d0e11; --bg-soft:#15171c; --bg-card:#191b21; --line:#2a2d36; --line-soft:#22252c;
+  --fg:#e8e6e1; --fg-dim:#a7a49c; --fg-mute:#75726b;
+  --accent:#d8a24a; --accent-soft:#3a2f1a;
+  --en:#9fb6d4; --zh:#e8e6e1;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Songti SC",Georgia,serif;
+}
+html[data-theme="light"]{
+  --bg:#f7f5f1; --bg-soft:#fffdfa; --bg-card:#ffffff; --line:#e0dcd4; --line-soft:#ebe7df;
+  --fg:#22201d; --fg-dim:#5c584f; --fg-mute:#8a857b;
+  --accent:#9a6b12; --accent-soft:#f5e9cf;
+  --en:#3f5d80; --zh:#22201d;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:var(--sans); font-size:16px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.topbar h1{font-size:14px;margin:0;font-weight:600;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar h1 span{color:var(--fg-mute);font-weight:400}
+.tb-title{min-width:0;display:flex;flex-direction:column;gap:5px}
+.tb-links{display:flex;align-items:center;gap:10px;min-width:0}
+.tb-mark{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-mute);text-decoration:none;white-space:nowrap}
+.tb-crumb{font-size:11px;color:var(--fg-dim);text-decoration:none;border-left:1px solid var(--line);padding-left:10px;white-space:nowrap}
+.tb-mark:hover,.tb-crumb:hover{color:var(--accent)}
+.ctrls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--bg-soft)}
+.seg button{
+  appearance:none;border:0;background:transparent;color:var(--fg-dim);
+  font:inherit;font-size:12.5px;padding:5px 13px;cursor:pointer;letter-spacing:.03em;
+}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.seg button:hover{color:var(--fg)}
+.tbtn{
+  appearance:none;border:1px solid var(--line);background:var(--bg-soft);color:var(--fg-dim);
+  border-radius:999px;font:inherit;font-size:12.5px;padding:5px 12px;cursor:pointer
+}
+.tbtn:hover{color:var(--fg);border-color:var(--accent)}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:44px 0 34px;align-items:start}
+@media (max-width:720px){.hero{grid-template-columns:1fr}}
+.cover{width:180px;height:180px;border-radius:6px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.45);border:1px solid var(--line)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+h2.title{font-family:var(--serif);font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:0 0 6px;font-weight:600}
+.subtitle{color:var(--fg-dim);font-size:15px;margin:0 0 20px;max-width:62ch}
+.factline{display:flex;flex-wrap:wrap;gap:8px 10px;font-size:12.5px;color:var(--fg-dim)}
+.tag{border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--bg-soft)}
+
+/* ---------- toc ---------- */
+.toc{border:1px solid var(--line);border-radius:10px;background:var(--bg-card);padding:18px 22px 20px;margin-bottom:40px}
+.toc h3{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-mute);font-weight:600}
+.toc ol{margin:0;padding-left:1.3em;columns:2;column-gap:36px}
+@media (max-width:640px){.toc ol{columns:1}}
+.toc a{color:var(--fg-dim);text-decoration:none;border-bottom:1px solid transparent}
+.toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.toc li{margin:3px 0;font-size:14px;break-inside:avoid}
+
+/* ---------- sections ---------- */
+section{margin:0 0 52px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 20px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sec-head .num{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.1em}
+.sec-head h3{margin:0;font-size:17px;font-weight:600;letter-spacing:.01em}
+.sec-head .note{margin-left:auto;font-size:12px;color:var(--fg-mute)}
+
+/* ---------- paired text ---------- */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media (max-width:860px){.pair{grid-template-columns:1fr;gap:16px}}
+.block-en,.block-zh{margin:0}
+.block-en{
+  font-family:var(--serif);font-size:16.5px;line-height:1.85;color:var(--en);
+  border-left:2px solid var(--line);padding-left:16px;
+}
+.block-zh{
+  font-size:16.5px;line-height:1.9;color:var(--zh);
+  border-left:2px solid var(--accent);padding-left:16px;
+}
+.block-zh .inline-note{
+  font-size:12.5px;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);
+  border-radius:4px;padding:0 5px;margin-left:3px;cursor:pointer;vertical-align:1px;
+}
+.byline{margin-top:18px;font-size:13px;color:var(--fg-mute)}
+html[data-mode="zh"] .block-en,html[data-mode="en"] .block-zh{display:none}
+html[data-mode="zh"] .pair,html[data-mode="en"] .pair{grid-template-columns:1fr}
+
+/* ---------- tables ---------- */
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-mute);font-weight:600;border-bottom:1px solid var(--line)}
+tbody tr:hover{background:var(--bg-soft)}
+td.num{font-family:var(--mono);color:var(--fg-mute);white-space:nowrap;width:1%}
+td.dur{font-family:var(--mono);color:var(--fg-dim);white-space:nowrap}
+td.src{color:var(--fg-dim)}
+.tag2{display:inline-block;font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:3px;padding:0 5px;color:var(--fg-dim);margin-right:4px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg-card)}
+
+/* ---------- notes ---------- */
+.notes{list-style:none;margin:0;padding:0;counter-reset:note}
+.notes li{
+  counter-increment:note;position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--line-soft);
+  font-size:14.5px;line-height:1.75;color:var(--fg-dim)
+}
+.notes li:last-child{border-bottom:0}
+.notes li::before{
+  content:counter(note);position:absolute;left:0;top:12px;
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  border:1px solid var(--accent-soft);background:var(--accent-soft);
+  width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center
+}
+.notes b{color:var(--fg);font-weight:600}
+.notes code{font-family:var(--mono);font-size:12.5px;color:var(--accent)}
+
+/* ---------- bio ---------- */
+.bio{font-size:15px;line-height:1.9;color:var(--fg-dim)}
+.bio p{margin:0 0 14px}
+.bio b{color:var(--fg)}
+.bio .tl{list-style:none;margin:0;padding:0}
+.bio .tl li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--line-soft);font-size:14px}
+@media (max-width:600px){.bio .tl li{grid-template-columns:1fr;gap:2px}}
+.bio .tl .y{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+/* ---------- sources ---------- */
+.src-list{list-style:none;margin:0;padding:0}
+.src-list li{padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:13px;color:var(--fg-dim);display:flex;gap:12px;flex-wrap:wrap}
+.src-list li .k{font-family:var(--mono);font-size:11px;color:var(--fg-mute);min-width:116px}
+.src-list a{color:var(--en);word-break:break-all}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--fg-mute);line-height:1.9}
+footer p{margin:0 0 6px}
+footer a{color:var(--fg-dim);text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+@media print{
+  html,body{background:#fff;color:#111}
+  .topbar,.toc{display:none}
+  .pair{grid-template-columns:1fr 1fr;gap:20px}
+  .block-en,.block-zh{display:block!important}
+  .block-en{color:#444;border-left:2px solid #ccc}
+  .block-zh{color:#111;border-left:2px solid #000}
+  .cover{box-shadow:none}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="tb-title">
+      <div class="tb-links">
+        <a class="tb-mark" href="index.html">Jazz Album Review</a>
+        <a class="tb-crumb" href="beyond-jazz.html">Beyond Jazz</a>
+      </div>
+      <h1>坂本龍一《Playing the Piano》 <span>· AllMusic 评论双语对照</span></h1>
+    </div>
+    <div class="ctrls">
+      <div class="seg" role="group" aria-label="显示模式">
+        <button type="button" data-mode="both" aria-pressed="true">双语对照</button>
+        <button type="button" data-mode="zh" aria-pressed="false">仅中文</button>
+        <button type="button" data-mode="en" aria-pressed="false">仅 English</button>
+      </div>
+      <button class="tbtn" id="themeBtn" type="button">☾ 暗色</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="cover">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/22/48/cc224811-3e15-3a37-b6fb-972ff431f4c8/881036000093_cover.jpg/600x600bb.jpg" alt="Ryuichi Sakamoto — Playing the Piano 专辑封面">
+    </div>
+    <div>
+      <p class="kicker">Album Review · Bilingual Edition</p>
+      <h2 class="title">《Playing the Piano》<br>坂本龍一 / Ryuichi Sakamoto</h2>
+      <p class="subtitle">坂本龍一钢琴独奏概念辑《Playing the Piano》(2009) 的 AllMusic 短评双语对照，附专辑档案、版本谱系、逐曲出处与事实核查译注。</p>
+      <div class="factline">
+        <span class="tag">评论：Mark Deming</span>
+        <span class="tag">首发：2009-09-23（日本 / commmons）</span>
+        <span class="tag">国际版：Decca</span>
+        <span class="tag">12 首 · 钢琴独奏</span>
+        <span class="tag">核查日期：2026-12-26</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <h3>目录 / Contents</h3>
+    <ol>
+      <li><a href="#s1">评论原文与译文</a></li>
+      <li><a href="#s2">专辑档案</a></li>
+      <li><a href="#s3">版本对照</a></li>
+      <li><a href="#s4">曲目索引与出处</a></li>
+      <li><a href="#s5">译注与事实核查</a></li>
+      <li><a href="#s6">乐手小传：坂本龍一</a></li>
+      <li><a href="#s7">数据来源</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <div class="sec-head"><span class="num">01</span><h3>评论原文与译文</h3><span class="note">AllMusic · Mark Deming</span></div>
+    <div class="pair">
+      <div class="block-en" lang="en">
+        <p>Ryuichi Sakamoto was one of Japan's innovators in electronic pop with the group Yellow Magic Orchestra, and he later established himself as a world-class composer, winning an Academy Award for his score for the film <em>The Last Emperor</em>. But Sakamoto's evocative music can be just as effective on a smaller scale, and on the album <em>Playing the Piano</em>, he performs 12 pieces -- some new, some new interpretations of older works -- that have been arranged for solo acoustic piano. Several tracks from the Japanese albums <em>04</em> and <em>05</em> have been included in this collection.</p>
+      </div>
+      <div class="block-zh" lang="zh-CN">
+        <p>坂本龍一是日本电子流行乐最重要的革新者之一——他和<b>黄色魔术乐团</b>（Yellow Magic Orchestra）并肩而立<span class="inline-note" data-note="1">[注1]</span>；后来，他又以世界级作曲家的身份站住脚，斩获奥斯卡最佳原创配乐奖，获奖作品正是电影<b>《末代皇帝》</b>（The Last Emperor）。<span class="inline-note" data-note="2">[注2]</span>但坂本龍一那种极具画面感的音乐，换到更小的尺度上同样奏效：在《Playing the Piano》这张专辑里，他演奏了 12 首曲子——<b>有些是新写的，有些是旧作的重新演绎</b>——全部改编成钢琴独奏（acoustic piano）的形式。<span class="inline-note" data-note="3">[注3]</span>这张合辑里，还收进了他在日本发行的《/04》《/05》两张专辑中的<b>若干曲目</b>。<span class="inline-note" data-note="4">[注4]</span></p>
+      </div>
+    </div>
+    <p class="byline">© Mark Deming / TiVo　—　原文英文照录，未作改动；中文为译者所加，事实性更正见下方译注。</p>
+  </section>
+
+  <section id="s2">
+    <div class="sec-head"><span class="num">02</span><h3>专辑档案</h3></div>
+    <div class="tbl-wrap">
+      <table>
+        <tbody>
+          <tr><td class="num">专辑名</td><td>Playing the Piano（国际版 12 首）</td></tr>
+          <tr><td class="num">艺人</td><td>坂本龍一 / Ryuichi Sakamoto（钢琴独奏）</td></tr>
+          <tr><td class="num">类型</td><td>概念／选辑专辑（concept album），坂本龍一自称「self covers（自我翻唱）」</td></tr>
+          <tr><td class="num">日本首发</td><td>2009-09-23　commmons　RZCM-46381　2×CD（14+13，共 27 首）</td></tr>
+          <tr><td class="num">国际发行</td><td>2009-10-02　Decca　4763609（欧洲）<br>2009　Decca　B0014662-72（北美）</td></tr>
+          <tr><td class="num">豪华双碟</td><td>2010-09-28　《Playing the Piano》与《Out of Noise》合辑（北美 / 数字版）</td></tr>
+          <tr><td class="num">版权</td><td>℗ 2009 KAB America Inc.</td></tr>
+          <tr><td class="num">制作</td><td>坂本龍一</td></tr>
+          <tr><td class="num">风格标签</td><td>ambient / classical / electronic / experimental（MusicBrainz 社区标签）</td></tr>
+          <tr><td class="num">相关专辑</td><td><span class="tag2">/04</span>2004-11-24　<span class="tag2">/05</span>2005-09-28（均为华纳音乐日本，日本限定）<br><span class="tag2">Out of Noise</span>2009-03-04　<span class="tag2">BTTB</span>1998/1999　<span class="tag2">Thousand Knives</span>1978</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s3">
+    <div class="sec-head"><span class="num">03</span><h3>版本对照</h3><span class="note">同一「Playing the Piano」名下的多个发行</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>版本</th><th>发行</th><th>曲目</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>国际版（AllMusic 评测对象）</td><td>2009　Decca</td><td class="num">12</td><td>本文评论对应的版本，曲目与发行年均为 2009</td></tr>
+          <tr><td>日本 2CD 特别版</td><td>2009-09-23　commmons　RZCM-46381</td><td class="num">14 + 13</td><td>除旧作新演绎外，另收 2009 年新录的钢琴独奏曲（tango、ambiguous lucidity、before long 等）</td></tr>
+          <tr><td>北美豪华双碟</td><td>2010-09-28　Decca</td><td class="num">12 + 12</td><td>与实验专辑《Out of Noise》合辑发行</td></tr>
+          <tr><td>Japan Fan&rsquo;s Selections</td><td>2009-09-23　KAB</td><td class="num">25</td><td>2009 年「Playing the Piano」巡演现场录音选集</td></tr>
+          <tr><td>2020 线上直播场</td><td>2021-12-12　commmons　RZCM-77479</td><td class="num">15</td><td>2020-12-12 东京线上独奏会实录</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s4">
+    <div class="sec-head"><span class="num">04</span><h3>曲目索引与出处</h3><span class="note">国际版 12 首 · 时长取自 iTunes 元数据</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>#</th><th>曲名</th><th>时长</th><th>原始出处</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Amore</td><td class="dur">5:09</td><td class="src"><span class="tag2">/05</span>2005 钢琴版</td></tr>
+          <tr><td class="num">2</td><td>Merry Christmas Mr. Lawrence</td><td class="dur">4:42</td><td class="src"><span class="tag2">/04</span>2004 钢琴版；原为 1983 年同名电影配乐</td></tr>
+          <tr><td class="num">3</td><td>A Flower Is Not a Flower</td><td class="dur">6:34</td><td class="src"><span class="tag2">/05</span>2005 钢琴版</td></tr>
+          <tr><td class="num">4</td><td>The Sheltering Sky</td><td class="dur">4:54</td><td class="src"><span class="tag2">/05</span>2005 钢琴版；原为 1990 年电影配乐</td></tr>
+          <tr><td class="num">5</td><td>Tamago 2004</td><td class="dur">2:50</td><td class="src"><span class="tag2">/04</span>2004 原版 3:15，本辑时长不同，属重新录制版</td></tr>
+          <tr><td class="num">6</td><td>The Last Emperor</td><td class="dur">6:43</td><td class="src"><span class="tag2">/05</span>2005 钢琴版；原为 1987 年电影配乐</td></tr>
+          <tr><td class="num">7</td><td>Tibetan Dance</td><td class="dur">4:23</td><td class="src"><span class="tag2">/05</span>2005 钢琴版</td></tr>
+          <tr><td class="num">8</td><td>Thousand Knives</td><td class="dur">5:22</td><td class="src"><span class="tag2">/05</span>2005 钢琴版（原版 6:09），曲作原为 1978 年首张个人专辑《Thousand Knives》同名曲</td></tr>
+          <tr><td class="num">9</td><td>Riot in Lagos</td><td class="dur">4:35</td><td class="src"><span class="tag2">/04</span>2004 钢琴版；原为 1980 年《B-2 Unit》</td></tr>
+          <tr><td class="num">10</td><td>Reversing</td><td class="dur">3:31</td><td class="src"><span class="tag2">/05</span>2005 钢琴版；原为 1998/1999《BTTB》</td></tr>
+          <tr><td class="num">11</td><td>Mizu no Naka no Bagatelle</td><td class="dur">3:46</td><td class="src">2000 年代初旧作（2002 年 Midi Inc. 商业音乐选集《Works I: CM》等版本），本辑为钢琴独奏新演绎</td></tr>
+          <tr><td class="num">12</td><td>Bolerish</td><td class="dur">5:09</td><td class="src">2002 年电影《Femme Fatale》配乐（原声带收录 4:42 钢琴版），本辑为 2009 年重录</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s5">
+    <div class="sec-head"><span class="num">05</span><h3>译注与事实核查</h3><span class="note">原文照录，更正集中列于此</span></div>
+    <ol class="notes">
+      <li><b>“one of Japan&rsquo;s innovators in electronic pop”</b> — 译作「日本电子流行乐最重要的革新者之一」。坂本龍一与细野晴臣（Haruomi Hosono）、高桥幸宏（Yukihiro Takahashi）于 1978 年组建 YMO，此说有据。</li>
+      <li><b>奥斯卡</b> — 《末代皇帝》配乐由坂本龍一与 David Byrne、Cong Su 共同署名，获第 61 届奥斯卡（1989）最佳原创配乐奖。影片为贝纳尔多·贝托鲁奇执导、1987 年上映。原文表述准确。</li>
+      <li><b>“12 pieces” 与 “some new”</b> — 国际版确为 12 首（iTunes 与 MusicBrainz 一致），无误。但「新作品」主要体现在日本 2CD 特别版：那张唱片收录了 tango、ambiguous lucidity、before long、sweet revenge、high heels、silk endroll、mc_08 (tong poo) 等 2009 年新录的钢琴独奏曲。国际 12 首则几乎全是旧作的新演绎。</li>
+      <li><b>“Several tracks from the Japanese albums 04 and 05”</b> — <b>实际远不止「若干」</b>：12 首里有 <b>10 首</b>取自这两张专辑（《/04》3 首：《Merry Christmas Mr. Lawrence》《Riot in Lagos》《Tamago 2004》；《/05》7 首：《Amore》《A Flower Is Not a Flower》《The Sheltering Sky》《The Last Emperor》《Tibetan Dance》《Thousand Knives》《Reversing》），只有《Mizu no Naka no Bagatelle》与《Bolerish》两首来自别处。另需注意两张专辑的正式写法是<b>《/04》《/05》</b>（带斜杠），且均为日本限定发行：/04 为 2004-11-24，/05 为 2005-09-28，均由华纳音乐日本发行。常见资料（包括维基百科条目）把两者一并写成「in 2004」，属笔误。</li>
+      <li><b>“arranged for solo acoustic piano”</b> — 成立。全辑为原声钢琴独奏，不含电子音色，与《/04》《/05》一贯的「钢琴再录」路线一致；其中《Thousand Knives》（5:22 vs 原版 6:09）与《Tamago 2004》（2:50 vs 原版 3:15）时长与原版不同，说明这两首并非简单搬运，而是重新录制／重新演绎。</li>
+      <li><b>译名对照</b> — 坂本龍一（Ryuichi Sakamoto）／黄色魔术乐团（Yellow Magic Orchestra，YMO）／《末代皇帝》（The Last Emperor）／《遮蔽的天空》（The Sheltering Sky）／《圣诞快乐劳伦斯先生》（Merry Christmas Mr. Lawrence）。「electric pop」译作「电子流行乐」，「acoustic piano」译作「原声钢琴（此处即钢琴独奏）」。补充：《/05》收录《末代皇帝》主题时，曲名写作「The Last Emperor-Theme」。</li>
+      <li><b>时间线补充</b> — 这篇短评写于 2009 年专辑发行前后。坂本龍一于 2014 年罹咽喉癌、2020 年确诊直肠癌，2023 年 3 月 28 日在东京去世，享年 71 岁；身后仍出版有《async》(2017)、《12》(2023) 与《Opus》(2024)。</li>
+      <li><b>核查方法与存疑项</b> — 曲目、时长、厂牌与发行年经 iTunes Lookup、MusicBrainz 与维基百科条目交叉核对；Discogs 与 AllMusic 页面在本次核查中受反爬限制无法直连读取，故《Mizu no Naka no Bagatelle》的最早收录版本仅能确认「早于 2009 年」，具体首发专辑未完全坐实。</li>
+    </ol>
+  </section>
+
+  <section id="s6">
+    <div class="sec-head"><span class="num">06</span><h3>乐手小传：坂本龍一</h3></div>
+    <div class="bio">
+      <p><b>坂本龍一（Ryuichi Sakamoto，1952-01-17 – 2023-03-28）</b>，生于东京中野。东京国立大学美术音乐学部作曲科毕业，师从伊福部昭郎，同时修习民族音乐学。他从会话乐手与制作人做起，1978 年与细野晴臣、高桥幸宏组成 <b>YMO</b>，同年发行首张个人专辑《Thousand Knives》——那首曲子今天正是《Playing the Piano》的第 8 轨。</p>
+      <ul class="tl">
+        <li><span class="y">1978</span><span>与细野晴臣、高桥幸宏组建 Yellow Magic Orchestra；首张个人专辑《Thousand Knives》</span></li>
+        <li><span class="y">1980</span><span>《B-2 Unit》，内含后来被无数人翻弹的「Riot in Lagos」</span></li>
+        <li><span class="y">1983</span><span>《圣诞快乐劳伦斯先生》电影配乐</span></li>
+        <li><span class="y">1987</span><span>《末代皇帝》配乐（与 David Byrne、Cong Su 合作），1989 年获奥斯卡最佳原创配乐</span></li>
+        <li><span class="y">1990</span><span>《遮蔽的天空》配乐，获金球奖最佳原创配乐</span></li>
+        <li><span class="y">1998–99</span><span>钢琴专辑《BTTB》（Back To The Basics）与单曲《ura BTTB》，「Energy Flow」成为跨世代名曲</span></li>
+        <li><span class="y">2004–05</span><span>日本限定发行钢琴再录专辑《/04》《/05》</span></li>
+        <li><span class="y">2009</span><span>《Playing the Piano》（12 首）与《Out of Noise》；随后展开欧美巡演</span></li>
+        <li><span class="y">2014 / 2020</span><span>先后确诊咽喉癌、直肠癌</span></li>
+        <li><span class="y">2017–2024</span><span>《async》《12》《Opus》</span></li>
+        <li><span class="y">2023</span><span>3 月 28 日在东京去世，享年 71 岁</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s7">
+    <div class="sec-head"><span class="num">07</span><h3>数据来源</h3><span class="note">核查日期 2026-12-26</span></div>
+    <ul class="src-list">
+      <li><span class="k">Apple Music / iTunes</span><span>专辑与曲目元数据、时长、版权行：<a href="https://itunes.apple.com/lookup?id=1581111685&amp;entity=song&amp;limit=50&amp;country=us">Playing the Piano (US)</a>、<a href="https://itunes.apple.com/lookup?id=81901964&amp;entity=song&amp;limit=20&amp;country=jp">/04 (JP)</a>、<a href="https://itunes.apple.com/lookup?id=81902097&amp;entity=song&amp;limit=20&amp;country=jp">/05 (JP)</a>、<a href="https://itunes.apple.com/lookup?id=660608653&amp;entity=song&amp;limit=60&amp;country=jp">Playing The Piano 2009 Japan (JP 2CD)</a></span></li>
+      <li><span class="k">MusicBrainz</span><span>发行组与各版本（commmons RZCM-46381／Decca 4763609／B0014662-72 等）：<a href="https://musicbrainz.org/release-group/7746e70d-85f0-40af-a574-039866f6ec09">release-group 7746e70d</a></span></li>
+      <li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Playing_the_Piano">Playing the Piano</a>、<a href="https://en.wikipedia.org/wiki/Ryuichi_Sakamoto">Ryuichi Sakamoto</a>、<a href="https://en.wikipedia.org/wiki/BTTB_(album)">BTTB</a>（用于发行信息、曲目谱系与生卒核对）</span></li>
+      <li><span class="k">Discogs（检索页）</span><span><a href="https://www.discogs.com/release/743862">Ryuichi Sakamoto – Femme Fatale</a>：确认「Bolerish」原为 2002 年电影配乐（含 4:42 钢琴版）</span></li>
+      <li><span class="k">原始乐评</span><span>AllMusic《Playing the Piano》专辑页，作者 Mark Deming（本文所引文字，© Mark Deming / TiVo）</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><a href="index.html">← 返回专辑目录</a> ｜ <a href="beyond-jazz.html">爵士之外</a></p>
+    <p>本页面为个人学习用途的翻译与资料整理：英文原文照录 AllMusic 评论，© Mark Deming / TiVo；中文译文、档案表格与译注为整理者所写，引用第三方资料时已在「数据来源」中标注出处。</p>
+    <p>排版：暗色默认，可切回亮色（主题偏好与站内其他页面共享）；显示模式（双语／仅中文／仅英文）的选择记忆在浏览器本地存储中。</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var KEY_MODE = 'ptp-mode', KEY_THEME = 'mavis-theme';
+  var mode = localStorage.getItem(KEY_MODE) || 'both';
+  var theme = localStorage.getItem(KEY_THEME) || 'dark';
+  function setMode(m){
+    root.setAttribute('data-mode', m);
+    localStorage.setItem(KEY_MODE, m);
+    document.querySelectorAll('.seg button').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.dataset.mode === m));
+    });
+  }
+  function setTheme(t){
+    root.setAttribute('data-theme', t);
+    localStorage.setItem(KEY_THEME, t);
+    document.getElementById('themeBtn').textContent = t === 'dark' ? '☾ 暗色' : '☀ 亮色';
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){
+    b.addEventListener('click', function(){ setMode(b.dataset.mode); });
+  });
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+  document.querySelectorAll('.inline-note').forEach(function(el){
+    el.addEventListener('click', function(){
+      document.getElementById('s5').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  setMode(mode); setTheme(theme);
+})();
+</script>
+</body>
+</html>

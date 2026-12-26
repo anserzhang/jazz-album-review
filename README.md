@@ -75,14 +75,15 @@ index.html                              专题首页：特别专题 + 艺人索�
 │   ├── brubeck-timeout-full.html          1959（Dave Brubeck）
 │   ├── adderley-se-full.html              1958（Cannonball Adderley）
 │   └── silver-jazz-messengers-full.html   1956（Horace Silver & the Jazz Messengers）
-└── beyond-jazz.html                    爵士之外 · 非爵士唱片（古典、摇滚、流行、民谣等，待收录）
+└── beyond-jazz.html                    爵士之外 · 非爵士唱片（古典、摇滚、流行、民谣等）
+    └── sakamoto-playing-the-piano.html  2009（坂本龍一 / Ryuichi Sakamoto）
 assets/site.css                         站点共用样式（与专辑页同一套设计令牌）
 assets/home.css + assets/home.js        首页专用美化层（规则锁在 body.home 之下）
 assets/review.css                       专辑评论页美化层（规则锁在 body.review 之下）
 assets/site.js                          主题切换脚本
 ```
 
-共 4 位艺人（另有「其他领奏」与「爵士之外」两页，后者待收录）、61 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
+共 4 位艺人（另有「其他领奏」与「爵士之外」两页）、62 篇专辑评论（61 篇爵士 + 1 篇爵士之外）、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
 
 ## 发布
 
@@ -103,11 +104,11 @@ git add -A && git commit -m "..." && git push origin main
 - **特别专题**：周年、纪念、跨代合作等不进年表，单开一块，排在专辑年表之前。
 - **归类**：按**领奏者**算。领奏是蒙克、柯川客席，则归蒙克页，不进柯川年表；《马利根遇上蒙克》是蒙克与 Mulligan 并列署名的合录，归蒙克页；《Miles & Monk at Newport》是两位主线艺人并列署名的拼装碟，按封面署名在前者（戴维斯）归页，不重复进蒙克页。《轨道之上》(In Orbit) 领奏是翼号手 Clark Terry、蒙克只是客串，因本站暂无 Terry 的艺人页，仍列在蒙克页并注明是例外。
 - **其他页**：领奏者不在四位主线上的专辑不单独开艺人页，统一收在 `others.html`，条目按「**发行年份 领奏 专辑名**」列出，排序与其他年表一致（发行年份从新到旧）。首页对应一张「Others」卡片。
-- **爵士之外**：非爵士唱片（古典、摇滚、流行、民谣等）不进 `others.html`，统一收在 `beyond-jazz.html`，条目同样按「**发行年份 艺人 专辑名**」列出、发行年份从新到旧；与爵士交界的类型（波萨诺瓦、灵魂乐、融合爵士等）仍按既有口径归爵士，留在原艺人页或「其他领奏」页。首页对应最后一行整行跨栏的「Beyond Jazz」卡片。
+- **爵士之外**：非爵士唱片（古典、摇滚、流行、民谣等）不进 `others.html`，统一收在 `beyond-jazz.html`，条目同样按「**发行年份 艺人 专辑名**」列出、发行年份从新到旧；与爵士交界的类型（波萨诺瓦、灵魂乐、融合爵士等）仍按既有口径归爵士，留在原艺人页或「其他领奏」页。首页对应最后一行整行跨栏的「Beyond Jazz」卡片。该页的评论页面可保留原独立排版（首篇 `sakamoto-playing-the-piano.html` 即如此），只需补上站内顶栏入口、页脚返回链接、favicon 与共享主题键 `mavis-theme`。
 - **专辑页骨架**固定六段：目录 → 专辑档案 → 曲目 → 对照正文 → 译注 → 资料来源。特别专题另有自己的骨架（人物档案 / 编年表）。
 - **主题**：全站统一用 `mavis-theme` 键（百年纪念页兼容旧的 `coltrane-theme`），偏好存浏览器本地。
 - **图标**：`favicon.svg` 全站各页都引（标签页/书签栏真正显示的图标）；标题里不放 emoji，顶栏站名前也不加——favicon 即站点标识。
-- **样式分层**：`assets/site.css` 是全站共用底座（各艺人页与首页都引）；`assets/home.css` + `assets/home.js` 是首页专用的美化层，规则一律锁在 `body.home` 之下；`assets/review.css` 是专辑评论页专用的美化层，规则一律锁在 `body.review` 之下。**不改动 `site.css` 就不影响其他页面**。首页已按这套做过一轮视觉升级（数字条、专题栅格、艺人卡跨栏、滚动淡入）；61 篇专辑评论页也已全量接入 `review.css`（页头氛围光、区块序号底色、专辑档案与曲目卡片化、目录/译注/来源悬停态），艺人页与专题页尚未套用。
+- **样式分层**：`assets/site.css` 是全站共用底座（各艺人页与首页都引）；`assets/home.css` + `assets/home.js` 是首页专用的美化层，规则一律锁在 `body.home` 之下；`assets/review.css` 是专辑评论页专用的美化层，规则一律锁在 `body.review` 之下。**不改动 `site.css` 就不影响其他页面**。首页已按这套做过一轮视觉升级（数字条、专题栅格、艺人卡跨栏、滚动淡入）；61 篇爵士专辑评论页已全量接入 `review.css`（页头氛围光、区块序号底色、专辑档案与曲目卡片化、目录/译注/来源悬停态），艺人页与专题页尚未套用；爵士之外首篇 `sakamoto-playing-the-piano.html` 保留原独立排版，不引 `review.css`。
 - **免责声明**：`index.html` 的免责声明段落建站后**不再逐篇增补**。新稿只更新正文、计数与目录，免责一个字都不动。
 - **上线验证**：push 之后**不做**逐页线上比对。只在本地跑一遍校验（断链、标签闭合、计数一致、年份序、译名残留、标记口径），通过即算完成。
 
