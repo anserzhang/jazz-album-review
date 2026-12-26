@@ -62,26 +62,27 @@ index.html                              专题首页：特别专题 + 艺人索�
 │   ├── evans-empathy-full.html            1962（录音 1962-08-14）
 │   ├── evans-vanguard-full.html           1961（录音 1961-06-25）
 │   └── evans-portrait-in-jazz-full.html    1960（录音 1959）
-└── others.html                         其他页 · 其他领奏者（不在四位主线）
-    ├── simone-i-put-a-spell-on-you-full.html  1965（Nina Simone）
-    ├── guaraldi-charlie-brown-christmas-full.html  1965（Vince Guaraldi）
-    ├── getz-gilberto-full.html            1964（Stan Getz & João Gilberto）
-    ├── mingus-black-saint-full.html       1963（Charles Mingus）
-    ├── burrell-bjc-full.html              1963（Kenny Burrell）
-    ├── adderley-kwim-full.html            1962（Cannonball Adderley）
-    ├── blakey-big-beat-full.html          1960（Art Blakey）
-    ├── blakey-moanin-full.html             1959（Art Blakey，1 月发行，录音 1958-10-30）
-    ├── mingus-ah-um-full.html              1959（Charles Mingus，10 月发行，录音 1959-05）
-    ├── brubeck-timeout-full.html          1959（Dave Brubeck）
-    ├── adderley-se-full.html              1958（Cannonball Adderley）
-    └── silver-jazz-messengers-full.html   1956（Horace Silver & the Jazz Messengers）
+├── others.html                         其他页 · 其他领奏者（不在四位主线）
+│   ├── simone-i-put-a-spell-on-you-full.html  1965（Nina Simone）
+│   ├── guaraldi-charlie-brown-christmas-full.html  1965（Vince Guaraldi）
+│   ├── getz-gilberto-full.html            1964（Stan Getz & João Gilberto）
+│   ├── mingus-black-saint-full.html       1963（Charles Mingus）
+│   ├── burrell-bjc-full.html              1963（Kenny Burrell）
+│   ├── adderley-kwim-full.html            1962（Cannonball Adderley）
+│   ├── blakey-big-beat-full.html          1960（Art Blakey）
+│   ├── blakey-moanin-full.html             1959（Art Blakey，1 月发行，录音 1958-10-30）
+│   ├── mingus-ah-um-full.html              1959（Charles Mingus，10 月发行，录音 1959-05）
+│   ├── brubeck-timeout-full.html          1959（Dave Brubeck）
+│   ├── adderley-se-full.html              1958（Cannonball Adderley）
+│   └── silver-jazz-messengers-full.html   1956（Horace Silver & the Jazz Messengers）
+└── beyond-jazz.html                    爵士之外 · 非爵士唱片（古典、摇滚、流行、民谣等，待收录）
 assets/site.css                         站点共用样式（与专辑页同一套设计令牌）
 assets/home.css + assets/home.js        首页专用美化层（规则锁在 body.home 之下）
 assets/review.css                       专辑评论页美化层（规则锁在 body.review 之下）
 assets/site.js                          主题切换脚本
 ```
 
-共 4 位艺人（另有 1 页「其他领奏」专辑）、61 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
+共 4 位艺人（另有「其他领奏」与「爵士之外」两页，后者待收录）、61 篇专辑评论、3 篇特别专题。直接双击 `index.html` 即可浏览，无需服务器。
 
 ## 发布
 
@@ -102,6 +103,7 @@ git add -A && git commit -m "..." && git push origin main
 - **特别专题**：周年、纪念、跨代合作等不进年表，单开一块，排在专辑年表之前。
 - **归类**：按**领奏者**算。领奏是蒙克、柯川客席，则归蒙克页，不进柯川年表；《马利根遇上蒙克》是蒙克与 Mulligan 并列署名的合录，归蒙克页；《Miles & Monk at Newport》是两位主线艺人并列署名的拼装碟，按封面署名在前者（戴维斯）归页，不重复进蒙克页。《轨道之上》(In Orbit) 领奏是翼号手 Clark Terry、蒙克只是客串，因本站暂无 Terry 的艺人页，仍列在蒙克页并注明是例外。
 - **其他页**：领奏者不在四位主线上的专辑不单独开艺人页，统一收在 `others.html`，条目按「**发行年份 领奏 专辑名**」列出，排序与其他年表一致（发行年份从新到旧）。首页对应一张「Others」卡片。
+- **爵士之外**：非爵士唱片（古典、摇滚、流行、民谣等）不进 `others.html`，统一收在 `beyond-jazz.html`，条目同样按「**发行年份 艺人 专辑名**」列出、发行年份从新到旧；与爵士交界的类型（波萨诺瓦、灵魂乐、融合爵士等）仍按既有口径归爵士，留在原艺人页或「其他领奏」页。首页对应最后一行整行跨栏的「Beyond Jazz」卡片。
 - **专辑页骨架**固定六段：目录 → 专辑档案 → 曲目 → 对照正文 → 译注 → 资料来源。特别专题另有自己的骨架（人物档案 / 编年表）。
 - **主题**：全站统一用 `mavis-theme` 键（百年纪念页兼容旧的 `coltrane-theme`），偏好存浏览器本地。
 - **图标**：`favicon.svg` 全站各页都引（标签页/书签栏真正显示的图标）；标题里不放 emoji，顶栏站名前也不加——favicon 即站点标识。
@@ -114,6 +116,6 @@ git add -A && git commit -m "..." && git push origin main
 1. 照 `coltrane-*-full.html` 做一份 `xxx-full.html`，保持六段骨架。
 2. 接入美化层：`<body>` 改成 `<body class="review">`，并在页内联 `</style>` 之后加一行 `<link rel="stylesheet" href="assets/review.css">`（必须放在内联 style 之后，否则会被内联样式压住）。若稿件自带内联的 `.review` 美化层，删掉那段、同样改成引用共享表，保持全站单一来源。
 3. 补好页头与顶栏：`<link rel="icon" href="favicon.svg" type="image/svg+xml">`、顶栏 `<a class="tb-mark" href="index.html">…</a>` 加 `<a class="tb-crumb" href="coltrane.html">John Coltrane</a>`，以及对应的 `.tb-mark` / `.tb-crumb` 样式。
-4. 在对应艺人页的 `<ol class="albums">` 里按年份插到正确位置；领奏者不在四位主线上的，进 `others.html` 的 `<ul class="others-list">`，条目写成「发行年份 领奏 专辑名」。
-5. 在 `index.html` 该艺人的 `<ul class="a-list">` 里加一行，并更新首页计数与免责声明里的作者名单。
+4. 在对应艺人页的 `<ol class="albums">` 里按年份插到正确位置；领奏者不在四位主线上的，进 `others.html` 的 `<ul class="others-list">`，条目写成「发行年份 领奏 专辑名」；非爵士唱片进 `beyond-jazz.html` 的 `<ul class="others-list">`，条目写成「发行年份 艺人 专辑名」。
+5. 在 `index.html` 该艺人的 `<ul class="a-list">` 里加一行，并更新首页计数与免责声明里的作者名单；非爵士唱片则在 `index.html` 的 Beyond Jazz 卡片 `<ul class="a-list">` 里加一行（替换掉「暂无条目」占位），并同步更新卡片的 `<span class="a-count">`、`beyond-jazz.html` 与首页的计数。
 6. 换新艺人：复制 `miles-davis.html` 改名，再去 `index.html` 加一张艺人卡片。
