@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>My Funny Valentine — 《My Funny Valentine：Miles Davis in Concert》· 1964 年 2 月 12 日，林肯中心爱乐厅的一场民权义演</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint);white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.topbar .spacer{flex:1}
+/* 窄屏：藏掉面包屑并收紧站名与按钮，否则主题切换按钮会被挤出屏幕右缘 */
+@media(max-width:620px){
+  .topbar{padding:10px 16px;gap:10px}
+  .topbar .tb-crumb{display:none}
+  .topbar .tb-mark{font-size:10px;letter-spacing:.12em}
+  .toggle{padding:6px 11px;font-size:11px}
+}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:0 1 auto;min-width:0}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+.tracks.wide-ses .ses{width:30%}
+.tracks.wide-ses .tt{width:20%}
+.tracks.wide-ses .cn{width:18%}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+
+</style>
+<link rel="stylesheet" href="assets/review.css">
+<style>
+/* ── 本页补丁：窄屏曲目表固定布局 ───────────────
+   长英文曲名会把 auto 布局的表格撑出容器，导致整页出现横向滚动条；
+   窄屏改用固定布局 + 强制换行。共享美化层 assets/review.css 未改动。 */
+/* ── 窄屏：曲目表改为固定布局 ───────────────
+   长英文曲名（如 Miles Runs The Voodoo Down）会把 auto 布局的表格撑出容器，
+   表现为整页出现横向滚动条。这里在窄屏改用固定布局 + 强制换行。 */
+@media(max-width:700px){
+  .review .tracks{table-layout:fixed;width:100%}
+  .review .tracks th,.review .tracks td{overflow-wrap:anywhere;word-break:break-word}
+  .review .tracks .pos{width:9%}
+  .review .tracks .tt{width:23%}
+  .review .tracks .cn{width:23%}
+  .review .tracks .ses{width:33%}
+  .review .tracks .dur{width:12%}
+  .review .tracks.wide-ses .tt{width:23%}
+  .review .tracks.wide-ses .cn{width:23%}
+  .review .tracks.wide-ses .ses{width:33%}
+}
+</style>
+</head>
+<body class="review">
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿</a><a class="tb-crumb" href="miles-davis.html">Miles Davis</a><span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿</div>
+    <h1>My Funny Valentine</h1>
+    <p class="title-cn">《My Funny Valentine：Miles Davis in Concert》· 1964 年 2 月 12 日，林肯中心爱乐厅的一场民权义演</p>
+    <p class="byline">– Scott Yanow</p>
+    <p class="source">原文：AllMusic 专辑页《My Funny Valentine》乐评（Scott Yanow；© Scott Yanow /TiVo）｜英文照录，中文对照</p>
+    <ul class="chips"><li>AllMusic 乐评 · Scott Yanow（4.5 / 5）</li><li>Columbia CL 2306 / CS 9106 · 1965</li><li>五轨 · 62:33</li><li>1964-02-12 · Philharmonic Hall, Lincoln Center</li><li>译注 × 12</li><li>2015 MoFi 180g + UHR Hybrid SACD</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">Miles Davis' concert of February 12, 1964, was divided into two LPs</span><span class="toc-cn">一场音乐会拆成两张 LP</span></li><li><span class="toc-en">with all of the ballads put on My Funny Valentine</span><span class="toc-cn">慢歌归《My Funny Valentine》</span></li><li><span class="toc-en">These five lengthy tracks ... put the emphasis on the lyricism of Davis</span><span class="toc-cn">五首长曲突出抒情性</span></li><li><span class="toc-en">along with some strong statements from tenor saxophonist George Coleman</span><span class="toc-cn">George Coleman 的硬仗</span></li><li><span class="toc-en">and freer moments from the young rhythm section</span><span class="toc-cn">年轻节奏组的自由</span></li><li><span class="toc-en">This hour-long LP complements the up-tempo romps of Four &amp; More</span><span class="toc-cn">与《Four &amp; More》相映</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>My Funny Valentine</strong>（又题 *Miles Davis in Concert*）✓✓ · Columbia <strong>CL 2306</strong>（单声道 LP，1965 年 5 月）/ <strong>CS 9106</strong>（立体声 LP，1965 年 2 月）✓✓ · <strong>五轨、62:33</strong> ✓✓ · AllMusic 页 <strong>r106151</strong> ✓✓（姊妹碟《Four &amp; More》页 r106156 ✓✓）</dd><dt>⚠️ 这不是一场普通演出</dt><dd><strong>这场音乐会是为民权运动办的义演</strong> ✓✓ —— <strong>由 NAACP 辩护基金、种族平等大会（CORE）与学生非暴力协调委员会（SNCC）联合赞助</strong> ✓✓，<strong>主题是支持密西西比与路易斯安那的选民登记</strong> ✓✓ · <strong>Davis 后来在《Melody Maker》访谈里说，其中一场是为了纪念前一年遇刺的肯尼迪</strong> ✓✓ · <strong>这场义演的时间点：1964 年 2 月 10 日《民权法案》刚过众议院，两天后他们登台</strong> ✓✓</dd><dt>录音 / Recording</dt><dd><strong>1964 年 2 月 12 日</strong>，纽约 <strong>林肯中心爱乐厅（Philharmonic Hall，今 Avery Fisher Hall）</strong> ✓✓ —— <strong>注意：不是 Village Gate</strong> ✓✓ · 制作 <strong>Teo Macero</strong> ✓✓ · 工程 <strong>Fred Plaut</strong> ✓✓ · 原版内页 <strong>Nat Hentoff</strong> ✓✓ · 封面摄影 <strong>Giorgio Molinari</strong> ✓✓</dd><dt>阵容 / Personnel</dt><dd><strong>Miles Davis</strong> 小号 ✓✓ · <strong>George Coleman</strong> 次中音 ✓✓ · <strong>Herbie Hancock</strong> 钢琴 ✓✓（<strong>当时 23 岁</strong> ✓✓）· <strong>Ron Carter</strong> 低音提琴 ✓✓（<strong>当时 25 岁</strong> ✓✓）· <strong>Tony Williams</strong> 鼓 ✓✓（<strong>当时 18 岁</strong> ✓✓）—— <strong>Davis 的「第二伟大四重奏」</strong> ✓✓</dd><dt>曲目：五首慢歌</dt><dd><strong>A1 My Funny Valentine 14:54 · A2 All of You 14:44 · B1 Stella by Starlight 12:55 · B2 All Blues 8:52 · B3 I Thought About You 11:08</strong> ✓✓（原版压片印的时长）✓✓ · <strong>《All Blues》是五首里唯一一首 Davis 自己的曲子</strong> ✓✓</dd><dt>两张碟隔了八个月</dt><dd><strong>《My Funny Valentine》1965 年 5 月发行，《Four &amp; More》1966 年 1 月 17 日才发行</strong> ✓✓ —— <strong>同一晚的素材，被分开发了八个月</strong> ✓✓ · <strong>所以乐评说的「两张 LP 互相补充」在时间上其实隔了一段</strong> ⚠️</dd><dt>两个母版编号</dt><dd><strong>原版有 CL 2306（单声道）与 CS 9106（立体声）两个母版编号</strong> ✓✓ —— <strong>而且立体声版（1965 年 2 月）反而比单声道版（1965 年 5 月）更早</strong> ✓✓ · <strong>2005 年的 CD 重制自 CS 9106 立体声母带</strong> ✓✓（<strong>Mark Wilder 于 Sony 用 DSD 重混重制</strong> ✓✓）</dd><dt>五个人的年纪与心理压力</dt><dd><strong>Hancock 当时 23 岁、Williams 18 岁、Carter 25 岁</strong> ✓✓ —— <strong>这是他们最重要的日子</strong> ✓✓ · <strong>Herbie Hancock 后来回忆</strong>：「那是我第一次在爱乐厅演出，那可是件大事，因为新的卡内基音乐厅就是爱乐厅……从声望上说我们都想好好演……但我们走出那场音乐会时，全都垂头丧气、失望透顶。我们以为自己砸了……<strong>然后我们听了唱片——听起来棒极了！</strong>」✓✓ ✓</dd><dt>Ian Carr 的判词</dt><dd><strong>柯川传记作者 Ian Carr 说</strong>：快歌那部分「<strong>太快、太潦草</strong>」，而《Funny Valentine》这些慢歌「<strong>被演出了比 Miles 此前达到的更多深度与光彩</strong>」✓✓，并称它「<strong>现场录音里最伟大的几张之一</strong>」✓✓</dd><dt>评价</dt><dd><strong>AllMusic 4.5 / 5</strong> ✓✓ · <strong>《企鹅爵士指南》3.5 / 4</strong> ✓✓（<strong>注意：不是「王冠」评级</strong> ⚠）· <strong>Down Beat</strong> 亦有评 ✓✓ · <strong>Mobile Fidelity 的说明称：这是 Davis 最后一次以标准曲（而非原创）为主的现场录音</strong> ✓✓，也是<strong>同一批人录完《Seven Steps to Heaven》之后最后几张文献之一</strong> ✓✓</dd><dt>再版 / Reissues</dt><dd>1965 原版 <strong>CL 2306 / CS 9106</strong> ✓✓ → <strong>1966-01-17 姊妹碟《Four &amp; More》</strong> ✓✓ → <strong>Mosaic《Miles Davis &amp; John Coltrane: The Complete Columbia Recordings》六碟盒装（2000）</strong> ✓✓ → <strong>最早的双碟 CD（含两碟全部与额外素材）</strong> ✓✓ → <strong>2005 年 Legacy 单碟 CD（COL 519503 2）</strong> ✓✓（<strong>Cuscuna 与 Belden 监制、Mark Wilder 用 DSD 重混重制、Ron Carter 撰写再版内页</strong> ✓✓）→ <strong>2015 年 Mobile Fidelity 180g（MFSL 1-431）</strong> ✓✓ → <strong>MoFi UHR Hybrid SACD</strong> ✓✓</dd><dt>选版判据</dt><dd><strong>要 180g 胶</strong> → <strong>2015 年 Mobile Fidelity MFSL 1-431</strong> ✓✓ · <strong>要 SACD</strong> → <strong>MoFi UHR Hybrid SACD</strong> ✓✓ · <strong>要完整那一晚（两碟合一 + 幕间报幕）</strong> → <strong>Mosaic 六碟盒装</strong> ✓✓ · <strong>要纯五首的 CD</strong> → 2005 Legacy 单碟 ✓✓ · <strong>要原版</strong> → <strong>1965 年 CS 9106 立体声或 CL 2306 单声道</strong> ✓✓</dd><dt>乐评署名 / Credit</dt><dd>AllMusic 乐评 <strong>Scott Yanow</strong>（© Scott Yanow /TiVo ✓✓）｜<strong>评分 4.5 / 5</strong> ✓✓｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（1965 年原版 LP 五轨 + 同一晚的另一张）</h2>
+    <table class="tracks wide-ses">
+      <thead><tr><th>曲序</th><th>曲目（原文）</th><th>中译</th><th>作者 · 要点</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>A1</td><td class='tt'>My Funny Valentine</td><td><span class="cn">《我可笑的情人》</span></td><td class='ses'><strong>Richard Rodgers / Lorenz Hart</strong> 作曲 ✓✓ · <strong>标题曲，也是整张碟最长的慢歌</strong> ✓✓</td><td class='dur'>14:54</td></tr><tr><td class='pos'>A2</td><td class='tt'>All of You</td><td><span class="cn">《你是全部》</span></td><td class='ses'><strong>Cole Porter</strong> 作曲 ✓✓ · <strong>近十五分钟的慢板</strong> ✓✓</td><td class='dur'>14:44</td></tr><tr><td class='pos'>B1</td><td class='tt'>Stella by Starlight</td><td><span class="cn">《星空下的斯黛拉》</span></td><td class='ses'><strong>Ned Washington / Victor Young</strong> 作曲 ✓✓</td><td class='dur'>12:55</td></tr><tr><td class='pos'>B2</td><td class='tt'>All Blues</td><td><span class="cn">《全布鲁斯》</span></td><td class='ses'><strong>Miles Davis</strong> 作曲 ✓✓ · <strong>五首里唯一一首他自己的曲子</strong> ✓✓ · 十二小节的布鲁斯 ✓✓</td><td class='dur'>8:52</td></tr><tr><td class='pos'>B3</td><td class='tt'>I Thought About You</td><td><span class="cn">《我想着你》</span></td><td class='ses'><strong>Johnny Mercer / Jimmy Van Heusen</strong> 作曲 ✓✓</td><td class='dur'>11:08</td></tr><tr><td class='pos'>另一张</td><td class='tt'>Four &amp; More</td><td><span class="cn">《四与更多》</span></td><td class='ses'><strong>同一晚的快歌部分</strong> ✓✓（So What / Walkin' / Joshua / Four / Seven Steps to Heaven / There Is No Greater Love）✓✓ · <strong>1966 年 1 月 17 日才发行</strong> ✓✓ · 制作 Teo Macero、工程 Fred Plaut ✓✓</td><td class='dur'>53:53</td></tr><tr><td class='pos'>CD 加录</td><td class='tt'>Go-Go (Theme and Announcement)</td><td><span class="cn">《Go-Go（主题与报幕）》</span></td><td class='ses'><strong>幕间的报幕段落</strong> ✓✓ · <strong>完整合辑与最早的双碟 CD 里才收得到</strong> ✓✓</td><td class='dur'>—</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>Miles Davis' concert of February 12, 1964, was divided into two LPs,</p></div><div class="zh-col"><p>Miles Davis 1964 年 2 月 12 日的那场音乐会，被拆成了两张 LP，</p></div></div><div class="pair"><div class="en-col"><p>with all of the ballads put on My Funny Valentine.</p></div><div class="zh-col"><p>所有慢歌都收在《My Funny Valentine》里。</p></div></div><div class="pair"><div class="en-col"><p>These five lengthy tracks (specifically, "All of You," "Stella by Starlight," "All Blues," "I Thought About You," and the title cut)</p></div><div class="zh-col"><p>这五首篇幅颇长的曲子——具体是《All of You》《Stella by Starlight》《All Blues》《I Thought About You》，以及那首标题曲——</p></div></div><div class="pair"><div class="en-col"><p>put the emphasis on the lyricism of Davis,</p></div><div class="zh-col"><p>把重心放在了 Davis 的抒情性上，</p></div></div><div class="pair"><div class="en-col"><p>along with some strong statements from tenor saxophonist George Coleman</p></div><div class="zh-col"><p>同时还有次中音手 George Coleman 的几句硬仗，</p></div></div><div class="pair"><div class="en-col"><p>and freer moments from the young rhythm section of pianist Herbie Hancock, bassist Ron Carter, and drummer Tony Williams.</p></div><div class="zh-col"><p>以及年轻的节奏组——钢琴手 Herbie Hancock、贝斯手 Ron Carter、鼓手 Tony Williams——更自由的片刻。</p></div></div><div class="pair"><div class="en-col"><p>This hour-long LP complements the up-tempo romps of Four &amp; More.</p></div><div class="zh-col"><p>这张一小时长的 LP，正好与《Four &amp; More》里那些快歌的嬉戏相映成趣。</p></div></div><div class="pair"><div class="en-col"><p>© Scott Yanow /TiVo</p></div><div class="zh-col"><p>© Scott Yanow /TiVo</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 正主：AllMusic r106151</p><p class="nb">本文即 AllMusic 专辑页《My Funny Valentine》的乐评，署名 <strong>Scott Yanow</strong>（© Scott Yanow /TiVo ✓✓），<strong>评分 4.5 / 5</strong> ✓✓。该页字段：<strong>Release Date May, 1965</strong> ✓✓、<strong>Duration 01:02:33</strong> ✓✓、Genre Jazz ✓✓、Styles <strong>Cool / Hard Bop / Jazz Instrument / Trumpet Jazz</strong> ✓✓、<strong>Recording Date February 12, 1964</strong> ✓✓、<strong>Recording Location Philharmonic Hall, Lincoln Center, New York, NY</strong> ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⭐⭐⭐ 这不是一场普通演出，是一场民权义演</p><p class="nb"><strong>这场音乐会是为了民权运动办的义演</strong> ✓✓ —— <strong>由 NAACP 辩护基金、种族平等大会（CORE）与学生非暴力协调委员会（SNCC）联合赞助</strong> ✓✓，<strong>名义上是支持密西西比与路易斯安那的选民登记</strong> ✓✓。<strong>Davis 后来在《Melody Maker》访谈中说，其中有一场是为了纪念前一年遇刺的肯尼迪</strong> ✓✓ —— <strong>总统遇刺（1963-11-22）刚好击中了民权运动的希望，而这场演出在 1964 年 2 月 12 日</strong> ✓✓。<strong>Davis 早在 1962 年就说过「我喜欢肯尼迪兄弟，他们是会摇摆的人」</strong> ✓✓。<strong>时间线上还有一层：《民权法案》于 1964 年 2 月 10 日在众议院通过，两天后他们登台</strong> ✓✓。</p></div></li><li><span class="n">3</span><div><p class="nt">⭐⭐⭐ 二十三岁、十八岁、二十五岁</p><p class="nb"><strong>Hancock 当时 23 岁、Tony Williams 18 岁、Ron Carter 25 岁</strong> ✓✓ —— <strong>这是这群年轻人当时最大的一场演出</strong> ✓✓。<strong>Hancock 后来在回忆里说</strong>：「那是我第一次在爱乐厅演出，那可是件大事，因为新的卡内基音乐厅就是爱乐厅……从声望上说我们都想好好演，全队都想，因为那是全队第一次在那里……只有纽约爱乐才在那儿演出……还有，我们走出那场音乐会时全都垂头丧气、失望透顶，我们以为自己真的砸了……<strong>然后我们听了唱片——听起来棒极了！</strong>」✓✓ ✓。<strong>这场演出后不久，他们发现演出不会被支付报酬</strong> ✓✓ —— <strong>这也加重了乐队的紧张</strong> ✓✓。</p></div></li><li><span class="n">4</span><div><p class="nt">⭐⭐ 两张碟隔了八个月</p><p class="nb"><strong>《My Funny Valentine》1965 年 5 月发行，《Four &amp; More》要到 1966 年 1 月 17 日才发行</strong> ✓✓ —— <strong>同一晚的素材被分开发了八个月</strong> ⚠。<strong>乐评把两张碟写成「互相补充」在音乐上完全成立，但在时间上它们其实隔了一段</strong> ⚠。<strong>而 Ian Carr 的对比判词很值得记</strong>：快歌那部分「<strong>太快、太潦草</strong>」，慢歌那部分「<strong>被演出了比 Miles 此前达到的更多深度与光彩</strong>」✓✓。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐⭐ 原版有两个母版编号，立体声版反而更早</p><p class="nb"><strong>原版有 CL 2306（单声道，1965 年 5 月）与 CS 9106（立体声，1965 年 2 月）两个母版编号</strong> ✓✓ —— <strong>立体声版比单声道版更早上市</strong> ✓✓，<strong>这是 Columbia 在 1965 年少见的做法</strong> ⚠。<strong>2005 年的 CD 重制自 CS 9106 立体声母带</strong> ✓✓，<strong>由 Mark Wilder 在 Sony Music Studios 用 DSD 重混重制</strong> ✓✓，<strong>并附上 Ron Carter 撰写的再版内页</strong> ✓✓。<strong>原版内页则是 Nat Hentoff 写的</strong> ✓✓。<strong>所以这张碟的「原貌」有两种，走哪个是收藏取向的问题</strong> ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐ 这是 Davis 最后一次以标准曲为主的现场碟</p><p class="nb"><strong>Mobile Fidelity 的版本说明里点了一句</strong>：<strong>这是 Davis 最后一次在唱片上以标准曲（而不是原创）为主进行演奏</strong> ✓✓。<strong>它同时也是录完《Seven Steps to Heaven》之后、同一批人留下的最后几份文献之一</strong> ✓✓。<strong>这解释了为什么这张碟是「第二伟大四重奏」最完整的一张现场记录</strong> ✓✓ —— <strong>五人都在，而且整晚都是标准曲</strong> ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐ 《All Blues》是五首里唯一一首他自己的曲子</p><p class="nb"><strong>五首里四首是别人的标准曲</strong> ✓✓ —— 《My Funny Valentine》（Rodgers &amp; Hart）、《All of You》（Cole Porter）、《Stella by Starlight》（Washington &amp; Young）、《I Thought About You》（Mercer &amp; Van Heusen）✓✓；<strong>唯一一首 Miles 自己的曲子是《All Blues》</strong> ✓✓ —— 一首十二小节的布鲁斯 ✓✓。<strong>它只有 8 分 52 秒，是五首里最短的一首</strong> ✓✓，<strong>但因为整张碟都是慢歌，它在这里承担了唯一的「节奏出口」</strong> ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ 三套时长并存</p><p class="nb"><strong>原版压片印的是 14:54 / 14:44 / 12:55 / 8:52 / 11:08</strong> ✓✓（合计 <strong>62:33</strong> ✓✓，与 AllMusic 的 01:02:33 一致 ✓✓）；<strong>2005 年 CD 印 15:01 / 14:54 / 12:59 / 8:54 / 11:15</strong> ✓✓；<strong>维基条目记 15:03 / 14:57 / 13:01 / 8:57 / 11:14</strong> ✓✓ —— <strong>三套都属正常，各版本压片印法不同</strong> ✓✓。<strong>乐评说的「一小时长」指的是 62 分钟这一档</strong> ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 评价：4.5 星，但企鹅没给王冠</p><p class="nb"><strong>AllMusic 4.5 / 5</strong> ✓✓ · <strong>《企鹅爵士指南》3.5 / 4</strong> ✓✓ —— <strong>注意它没有拿到《Mingus Ah Um》那种最高的「王冠」评级</strong> ⚠ · <strong>Down Beat</strong> 亦有评 ✓✓。<strong>而 Ian Carr 把它称作「现场录音里最伟大的几张之一」</strong> ✓✓，<strong>Mobile Fidelity 的说明则称它是 Davis 最后一次以标准曲为主的现场录音</strong> ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ 版本谱系与选版判据</p><p class="nb">谱系：1965 原版 <strong>CL 2306 / CS 9106</strong> ✓✓ → 1966-01-17《Four &amp; More》✓✓ → <strong>Mosaic《Miles Davis &amp; John Coltrane: The Complete Columbia Recordings》六碟盒装（2000）</strong> ✓✓ → <strong>最早的双碟 CD（两碟全收 + 额外素材）</strong> ✓✓ → <strong>2005 年 Legacy 单碟 CD（COL 519503 2）</strong> ✓✓ → <strong>2015 年 Mobile Fidelity 180g（MFSL 1-431）</strong> ✓✓ → <strong>MoFi UHR Hybrid SACD</strong> ✓✓。<strong>判据</strong>：<strong>要 180g 胶</strong> → 2015 MoFi ✓✓；<strong>要 SACD</strong> → MoFi UHR ✓✓；<strong>要完整那一晚（含幕间报幕 Go-Go）</strong> → Mosaic 六碟盒装 ✓✓；<strong>要原版两个母版都能拿</strong> → 1965 年 CL 2306 与 CS 9106 ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⚠️⭐ 别和 1956 年 Prestige 的《Cookin'》搞混</p><p class="nb"><strong>1956 年 Prestige 也有一张《Cookin'》，里面同样有一首《My Funny Valentine》</strong> ✓✓ —— <strong>那是 Miles 早期五重奏（Coltrane / Red Garland / Paul Chambers / Philly Joe Jones）的版本，与这张 1964 年的现场碟毫无关系</strong> ✓✓ ⚠。<strong>有意思的是，Analogue Productions 在 2003 年把那张《Cookin'》做成了 45 转双张（AJAZ 7094）</strong> ✓✓ —— <strong>所以「AP 的 45 转版 Miles Davis」很容易被误认成这张</strong> ⚠。<strong>这张《My Funny Valentine》没有 AP 的 45 转版</strong> ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐ 原文页面被改过</p><p class="nb"><strong>AllMusic 这篇乐评的现版与旧版措辞略有出入</strong> ✓✓ —— 旧版写「was <strong>originally</strong> divided into two LPs」「These five lengthy tracks (<strong>which include</strong>...)」，现版写作「was divided」「(<strong>specifically</strong>,...)」✓✓。<strong>英文正文一律照用户提供的版本翻译</strong> ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.allmusic.com/album/my-funny-valentine-r106151">AllMusic 专辑页《My Funny Valentine》乐评｜Scott Yanow｜© Scott Yanow /TiVo｜评分 4.5 / 5｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/my-funny-valentine-r106151">AllMusic 专辑页（r106151）：Release Date May 1965、Duration 01:02:33、Genre Jazz、Styles Cool / Hard Bop / Jazz Instrument / Trumpet Jazz、Recording Date February 12 1964、Recording Location Philharmonic Hall, Lincoln Center, New York, NY，以及 Scott Yanow 的乐评全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/four-more-mw0000191708">AllMusic 的姊妹碟《Four &amp; More》页面（r106156）：Release Date January 1966、Duration 53:55、同一录音日期与场地，Scott Yanow 另一篇乐评（谈这首快歌碟「快得惊人」与 Tony Williams 的鼓）</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/My_Funny_Valentine_(album)">《My Funny Valentine (album)》条目：1965 年 5 月发行、录于 1964-02-12 的林肯中心爱乐厅、62:33、Columbia CL 2306（单）与 CS 2306（立）、义演由 NAACP、CORE 与 SNCC 联合赞助以支持密西西比与路易斯安那的选民登记、Davis 在 Melody Maker 访谈中提到其中一场是为纪念遇刺的肯尼迪、Herbie Hancock 回忆「我们以为自己砸了……听了唱片才发现棒极了」与「演出不会被支付报酬」、Ian Carr 对慢歌与快歌的对比判词、逐曲时长与作者、Teo Macero 制作、Fred Plaut 工程、Nat Hentoff 内页、Giorgio Molinari 封面摄影</a></span></li><li><span class="k">再版</span><span><a href="https://www.discogs.com/release/1568502-Miles-Davis-My-Funny-Valentine-Miles-Davis-In-Concert">Discogs release 1568502：2005 年 Legacy CD（COL 519503 2），逐曲时长 15:01 / 14:54 / 12:59 / 8:54 / 11:15、重制自原始 CS 9106 立体声母带、DSD 重混重制、Cuscuna 与 Belden 监制、Mark Wilder 母带、Ron Carter 撰写的再版内页、以及封面题名《My Funny Valentine / Miles Davis In Concert》与摄影师 Francis Wolff 被误印为 Frances Wolff 的小错</a></span></li><li><span class="k">180g</span><span><a href="https://www.discogs.com/release/17046021-Miles-Davis-My-Funny-Valentine-">Discogs release 17046021：2015 年 Mobile Fidelity Sound Lab MFSL 1-431 的 180g 立体声压片（测试片条目），逐曲时长 14:54 / 14:44 / 12:55 / 8:52 / 11:08，并载明录于 1964-02-12 的纽约 Philharmonic Hall</a></span></li><li><span class="k">厂牌说明</span><span><a href="https://www.jazzmessengers.com/en/80974/miles-davis/my-funny-valentine-audiophile-edition">Mobile Fidelity 的《My Funny Valentine》Ultra Analog 180g 版说明：这是 Davis 最后一次在唱片上演奏标准曲而非原创、同一批人录完《Seven Steps to Heaven》后的最后文献之一、演出是肯尼迪遇刺数月后在林肯中心爱乐厅举行的民权义演、以及完整人员表</a></span></li><li><span class="k">背景</span><span><a href="http://flophousemagazine.com/2021/07/04/miles-davis-my-funny-valentine-columbia-1965">FLOPHOUSE 的《My Funny Valentine》(Columbia 1965) 专文：这場演出由 NAACP 与 CORE 联合赞助、主题为民权与选民登记、日期紧接《民权法案》通过众议院之后、科特兰以「我喜欢肯尼迪兄弟」一句表达对总统的敬意、以及曲目与人员</a></span></li><li><span class="k">背景</span><span><a href="https://www.sonymusic.com.tw/album/%E6%88%91%E5%8F%AF%E7%AC%91%E7%9A%84%E6%83%85%E4%BA%BA-miles-davies-88697569722/">Sony Music 台湾官网的《我可笑的情人》商品页：把这张现场定位为「戴维斯抒情演奏的焦点」，并记 Tony Williams 当时才十八岁、五人组「在短短十年内成为美国爵士史上最受推崇的顶尖乐团」、以及「这场演唱会共五曲、塞满一个小时」</a></span></li><li><span class="k">易混辨析</span><span><a href="https://www.discogs.com/release/3917572-Miles-Davis-Quintet-Cookin-With-The-Miles-Davis-Quintet">Discogs release 3917572：Analogue Productions 2003 年《Cookin' With The Miles Davis Quintet》45 转双张（AJAZ 7094，Fantasy 45 Series，180g，编号限量），人员为 Coltrane / Red Garland / Paul Chambers / Philly Joe Jones —— 内页同样有一首《My Funny Valentine》，用于说明它与本文这张 1964 年现场碟的区别</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
