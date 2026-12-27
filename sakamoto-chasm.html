@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="both" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="坂本龍一《CHASM》(2004) 的 AllMusic 乐评双语对照：短评原文、专辑档案、日美版本差异、逐曲出处、演职员表与事实核查译注。">
+<title>坂本龍一《CHASM》(2004) — AllMusic 评论双语对照</title>
+<style>
+:root{
+  --bg:#0d0e11; --bg-soft:#15171c; --bg-card:#191b21; --line:#2a2d36; --line-soft:#22252c;
+  --fg:#e8e6e1; --fg-dim:#a7a49c; --fg-mute:#75726b;
+  --accent:#d8a24a; --accent-soft:#3a2f1a;
+  --en:#9fb6d4; --zh:#e8e6e1;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Songti SC",Georgia,serif;
+}
+html[data-theme="light"]{
+  --bg:#f7f5f1; --bg-soft:#fffdfa; --bg-card:#ffffff; --line:#e0dcd4; --line-soft:#ebe7df;
+  --fg:#22201d; --fg-dim:#5c584f; --fg-mute:#8a857b;
+  --accent:#9a6b12; --accent-soft:#f5e9cf;
+  --en:#3f5d80; --zh:#22201d;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:var(--sans); font-size:16px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px 96px}
+
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.topbar h1{font-size:14px;margin:0;font-weight:600;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar h1 span{color:var(--fg-mute);font-weight:400}
+.tb-title{min-width:0;display:flex;flex-direction:column;gap:5px}
+.tb-links{display:flex;align-items:center;gap:10px;min-width:0}
+.tb-mark{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-mute);text-decoration:none;white-space:nowrap}
+.tb-crumb{font-size:11px;color:var(--fg-dim);text-decoration:none;border-left:1px solid var(--line);padding-left:10px;white-space:nowrap}
+.tb-mark:hover,.tb-crumb:hover{color:var(--accent)}
+.ctrls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--bg-soft)}
+.seg button{
+  appearance:none;border:0;background:transparent;color:var(--fg-dim);
+  font:inherit;font-size:12.5px;padding:5px 13px;cursor:pointer;letter-spacing:.03em;
+}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.seg button:hover{color:var(--fg)}
+.tbtn{
+  appearance:none;border:1px solid var(--line);background:var(--bg-soft);color:var(--fg-dim);
+  border-radius:999px;font:inherit;font-size:12.5px;padding:5px 12px;cursor:pointer
+}
+.tbtn:hover{color:var(--fg);border-color:var(--accent)}
+
+.hero{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:44px 0 34px;align-items:start}
+@media (max-width:720px){.hero{grid-template-columns:1fr}}
+.cover{width:180px;height:180px;border-radius:6px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.45);border:1px solid var(--line)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+h2.title{font-family:var(--serif);font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:0 0 6px;font-weight:600}
+.subtitle{color:var(--fg-dim);font-size:15px;margin:0 0 20px;max-width:62ch}
+.factline{display:flex;flex-wrap:wrap;gap:8px 10px;font-size:12.5px;color:var(--fg-dim)}
+.tag{border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--bg-soft)}
+
+.toc{border:1px solid var(--line);border-radius:10px;background:var(--bg-card);padding:18px 22px 20px;margin-bottom:40px}
+.toc h3{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-mute);font-weight:600}
+.toc ol{margin:0;padding-left:1.3em;columns:2;column-gap:36px}
+@media (max-width:640px){.toc ol{columns:1}}
+.toc a{color:var(--fg-dim);text-decoration:none;border-bottom:1px solid transparent}
+.toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.toc li{margin:3px 0;font-size:14px;break-inside:avoid}
+
+section{margin:0 0 52px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 20px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sec-head .num{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.1em}
+.sec-head h3{margin:0;font-size:17px;font-weight:600;letter-spacing:.01em}
+.sec-head .note{margin-left:auto;font-size:12px;color:var(--fg-mute)}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media (max-width:860px){.pair{grid-template-columns:1fr;gap:16px}}
+.block-en,.block-zh{margin:0}
+.block-en{
+  font-family:var(--serif);font-size:16.5px;line-height:1.85;color:var(--en);
+  border-left:2px solid var(--line);padding-left:16px;
+}
+.block-zh{
+  font-size:16.5px;line-height:1.9;color:var(--zh);
+  border-left:2px solid var(--accent);padding-left:16px;
+}
+.block-zh .inline-note{
+  font-size:12.5px;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);
+  border-radius:4px;padding:0 5px;margin-left:3px;cursor:pointer;vertical-align:1px;
+}
+.byline{margin-top:18px;font-size:13px;color:var(--fg-mute)}
+html[data-mode="zh"] .block-en,html[data-mode="en"] .block-zh{display:none}
+html[data-mode="zh"] .pair,html[data-mode="en"] .pair{grid-template-columns:1fr}
+
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-mute);font-weight:600;border-bottom:1px solid var(--line)}
+tbody tr:hover{background:var(--bg-soft)}
+td.num{font-family:var(--mono);color:var(--fg-mute);white-space:nowrap;width:1%}
+td.dur{font-family:var(--mono);color:var(--fg-dim);white-space:nowrap}
+td.src{color:var(--fg-dim)}
+.tag2{display:inline-block;font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:3px;padding:0 5px;color:var(--fg-dim);margin-right:4px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg-card)}
+
+.notes{list-style:none;margin:0;padding:0;counter-reset:note}
+.notes li{
+  counter-increment:note;position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--line-soft);
+  font-size:14.5px;line-height:1.75;color:var(--fg-dim)
+}
+.notes li:last-child{border-bottom:0}
+.notes li::before{
+  content:counter(note);position:absolute;left:0;top:12px;
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  border:1px solid var(--accent-soft);background:var(--accent-soft);
+  width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center
+}
+.notes b{color:var(--fg);font-weight:600}
+.notes code{font-family:var(--mono);font-size:12.5px;color:var(--accent)}
+
+.bio{font-size:15px;line-height:1.9;color:var(--fg-dim)}
+.bio p{margin:0 0 14px}
+.bio b{color:var(--fg)}
+.bio .tl{list-style:none;margin:0;padding:0}
+.bio .tl li{display:grid;grid-template-columns:210px 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--line-soft);font-size:14px}
+@media (max-width:640px){.bio .tl li{grid-template-columns:1fr;gap:2px}}
+.bio .tl .y{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+.src-list{list-style:none;margin:0;padding:0}
+.src-list li{padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:13px;color:var(--fg-dim);display:flex;gap:12px;flex-wrap:wrap}
+.src-list li .k{font-family:var(--mono);font-size:11px;color:var(--fg-mute);min-width:116px}
+.src-list a{color:var(--en);word-break:break-all}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--fg-mute);line-height:1.9}
+footer p{margin:0 0 6px}
+footer a{color:var(--fg-dim);text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+@media print{
+  html,body{background:#fff;color:#111}
+  .topbar,.toc{display:none}
+  .pair{grid-template-columns:1fr 1fr;gap:20px}
+  .block-en,.block-zh{display:block!important}
+  .block-en{color:#444;border-left:2px solid #ccc}
+  .block-zh{color:#111;border-left:2px solid #000}
+  .cover{box-shadow:none}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="tb-title">
+      <div class="tb-links">
+        <a class="tb-mark" href="index.html">Jazz Album Review</a>
+        <a class="tb-crumb" href="beyond-jazz.html">Beyond Jazz</a>
+      </div>
+      <h1>坂本龍一《CHASM》 <span>· AllMusic 评论双语对照</span></h1>
+    </div>
+    <div class="ctrls">
+      <div class="seg" role="group" aria-label="显示模式">
+        <button type="button" data-mode="both" aria-pressed="true">双语对照</button>
+        <button type="button" data-mode="zh" aria-pressed="false">仅中文</button>
+        <button type="button" data-mode="en" aria-pressed="false">仅 English</button>
+      </div>
+      <button class="tbtn" id="themeBtn" type="button">☾ 暗色</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="cover">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/64/a0/9b64a012-048c-116f-8058-f7bc3283c3cc/881036000024_cover.jpg/600x600bb.jpg" alt="Ryuichi Sakamoto — CHASM 专辑封面">
+    </div>
+    <div>
+      <p class="kicker">Album Review · Bilingual Edition</p>
+      <h2 class="title">《CHASM》<br>坂本龍一 / Ryuichi Sakamoto</h2>
+      <p class="subtitle">坂本龍一第 15 张录音室专辑《CHASM》(2004) 的 AllMusic 短评双语对照，附专辑档案、日美版本差异、逐曲出处、演职员表与事实核查译注。</p>
+      <div class="factline">
+        <span class="tag">首发：2004-02-25（日本 / Warner Music Japan）</span>
+        <span class="tag">美版：2005 · KAB America</span>
+        <span class="tag">第 15 张录音室专辑</span>
+        <span class="tag">ambient / electronica</span>
+        <span class="tag">核查日期：2026-12-27</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <h3>目录 / Contents</h3>
+    <ol>
+      <li><a href="#s1">评论原文与译文</a></li>
+      <li><a href="#s2">专辑档案</a></li>
+      <li><a href="#s3">版本对照</a></li>
+      <li><a href="#s4">曲目索引与出处</a></li>
+      <li><a href="#s5">译注与事实核查</a></li>
+      <li><a href="#s6">演职员表</a></li>
+      <li><a href="#s7">数据来源</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <div class="sec-head"><span class="num">01</span><h3>评论原文与译文</h3><span class="note">AllMusic · TiVo</span></div>
+    <div class="pair">
+      <div class="block-en" lang="en">
+        <p>On CHASM, Japanese composer Ryuichi Sakamoto blends together his favorite styles of music without limiting himself to one genre. CHASM is a mixture of avant-garde and Western pop and a vehicle for uncompromising electronic experimentation.</p>
+        <p>CHASM opens with "Undercooled," a composition that combines rap with an Asian melody. This piece is followed by "Coro," a track made up of harsh audio static. The title track is composed of electronically altered piano notes, which swell up and down and loop mechanically. This piece has a haunting, almost underwater, feel to it. Towards the end of CHASM, we come across "Song," an abstract work that combines a Spartan electronic backbeat with loud white noise. However, Sakamoto makes a sharp left turn for the album's closer "Seven Samurai - Ending Theme." This piece reflects the composer's Japanese heritage in its extensive use of Asian modalities. But more notably, it embraces tonality and lyricism. Here, Sakamoto replaces clever gadgetry with unerring melodic splendor.</p>
+      </div>
+      <div class="block-zh" lang="zh-CN">
+        <p>在 CHASM 里，日本作曲家坂本龍一把自己喜欢的各种风格搅拌在一起，不肯把自己限定在任何一种类型之内。CHASM 是先锋与西方流行乐的混合物，也是一台<b>不肯妥协的电子实验机器</b>。<span class="inline-note" data-note="1">[注1]</span></p>
+        <p>CHASM 以《Undercooled》开场，这首曲子把<b>说唱</b>和<b>亚洲旋律</b>揉到了一起。接下来是《Coro》，整整一轨都是刺耳的音频静电。标题曲由经过电子处理的钢琴音符构成，它们涨起又落下，机械地循环着，整首带着一种挥之不去的、几乎像在水下的感觉。<span class="inline-note" data-note="2">[注2]</span>快到 CHASM 末尾时，我们遇上《Song》——一件抽象作品，把克制到近乎朴素的电子鼓点和喧响的白噪声并置在一起。然而在压轴的《Seven Samurai - Ending Theme》前，坂本龍一<b>陡然转了个方向</b>。<span class="inline-note" data-note="3">[注3]</span>这首曲子大量使用亚洲调式，映照出作曲者的日本血统；但更值得注意的是，它<b>拥抱了调性与旋律性</b>。在这里，坂本龍一放下了那些聪明的机关，换上了无可挑剔的旋律之美。<span class="inline-note" data-note="4">[注4]</span></p>
+      </div>
+    </div>
+    <p class="byline">© TiVo　—　英文原文照录，未作改动；中文为译者所加，事实性更正见下方译注。所提供的文本中未包含作者署名（对比《Playing the Piano》那篇为 Mark Deming）。</p>
+  </section>
+
+  <section id="s2">
+    <div class="sec-head"><span class="num">02</span><h3>专辑档案</h3></div>
+    <div class="tbl-wrap">
+      <table>
+        <tbody>
+          <tr><td class="num">专辑名</td><td>CHASM（正式写法即全大写 CHASM）</td></tr>
+          <tr><td class="num">艺人</td><td>坂本龍一 / Ryuichi Sakamoto（钢琴、键盘、声音编程）</td></tr>
+          <tr><td class="num">性质</td><td>第 15 张录音室专辑（studio album）；「实验 + 流行」的混合体</td></tr>
+          <tr><td class="num">日本首发</td><td>2004-02-25　Warner Music Japan　CD：WPCL-10072（黑胶：WQJL-10002，180g）</td></tr>
+          <tr><td class="num">美版</td><td>2004–2005　KAB America　KAB 0000-2；iTunes 数字发行日 2005-06-21</td></tr>
+          <tr><td class="num">版权行</td><td>CD 印 ℗ 2004 KAB America Inc.；封套 © 2005 KAB America, Inc.，日本以外由 EMI / Virgin Music 代理</td></tr>
+          <tr><td class="num">录音</td><td>2003 年</td></tr>
+          <tr><td class="num">制作</td><td>坂本龍一、Arto Lindsay</td></tr>
+          <tr><td class="num">流派</td><td>ambient / electronica（维基条目）<br>Discogs 标签：Electronic, Hip Hop, Pop；Minimal, Industrial, Modern Classical, Noise, Ambient, Synth-pop, New Beat</td></tr>
+          <tr><td class="num">曲目 / 时长</td><td>日版 14 首 / 72:14；美版 15 首 / 约 76:41</td></tr>
+          <tr><td class="num">相邻专辑</td><td>前作《Elephantism》(2002)　→　CHASM (2004)　→　《/04》(2004)（维基年表）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s3">
+    <div class="sec-head"><span class="num">03</span><h3>版本对照</h3><span class="note">日版与美版差了两首</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>版本</th><th>发行</th><th>曲目</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>日本首版 CD</td><td>2004-02-25　Warner Music Japan（WPCL-10072）</td><td class="num">14</td><td>原始版本，含「the land song - music for Artigent City (one winter day mix)」</td></tr>
+          <tr><td>日本黑胶</td><td>2004　Warner Music（WQJL-10002，180g）</td><td class="num">10</td><td>单张黑胶版，收录原 14 首中的 10 首</td></tr>
+          <tr><td>美国 CD</td><td>2004／2005　KAB America（KAB 0000-2）</td><td class="num">15</td><td>增补「song」「word」，去掉「the land song」；<b>本篇评论对应的就是这一版</b></td></tr>
+          <tr><td>美国数字版</td><td>2005-06-21　KAB America</td><td class="num">15</td><td>Shazam 等平台以此日期登记该辑曲目</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s4">
+    <div class="sec-head"><span class="num">04</span><h3>曲目索引与出处</h3><span class="note">以美版 15 首为准 · 时长取自 iTunes 元数据</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>#</th><th>曲名</th><th>时长</th><th>出处与备注</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Undercooled</td><td class="dur">4:32</td><td class="src">MC Sniper 说唱；细野晴臣中药鼓、曹学静二胡、Jaques Morelenbaum 大提琴、Keigo Oyamada 与 Luiz Brasil 吉他、Sketch Show 声音编程</td></tr>
+          <tr><td class="num">2</td><td>Coro</td><td class="dur">4:05</td><td class="src">收录于 2004 年动画电影《Appleseed》原声；Ryoji Ikeda 声音处理</td></tr>
+          <tr><td class="num">3</td><td>War &amp; Peace</td><td class="dur">5:32</td><td class="src">Arto Lindsay 与坂本龍一共同作词</td></tr>
+          <tr><td class="num">4</td><td>CHASM</td><td class="dur">3:30</td><td class="src">标题曲；ambient / glitch 式的钢琴处理</td></tr>
+          <tr><td class="num">5</td><td>World Citizen - I Won't Be Disappointed (Looped Piano)</td><td class="dur">6:04</td><td class="src">David Sylvian 演唱；用于电影《Babel》(2006)</td></tr>
+          <tr><td class="num">6</td><td>Only Love Can Conquer Hate</td><td class="dur">9:47</td><td class="src">全辑最长曲；同样用于《Babel》(2006)</td></tr>
+          <tr><td class="num">7</td><td>Ngo / Bitmix</td><td class="dur">5:11</td><td class="src">巴西葡语歌词由 Maúcha Adnet 译配；原版收录于《Undercooled》单曲，被 New Balance 广告采用</td></tr>
+          <tr><td class="num">8</td><td>Break With</td><td class="dur">4:35</td><td class="src">Sketch Show 制作段落</td></tr>
+          <tr><td class="num">9</td><td>+Pantonal</td><td class="dur">3:59</td><td class="src">Marcelo Costa 打击乐</td></tr>
+          <tr><td class="num">10</td><td>20 Msec.</td><td class="dur">5:32</td><td class="src">Keigo Oyamada 参与</td></tr>
+          <tr><td class="num">11</td><td>Laménto</td><td class="dur">3:43</td><td class="src">坂本龍一钢琴与键盘</td></tr>
+          <tr><td class="num">12</td><td>World Citizen (Re-Cycled)</td><td class="dur">4:58</td><td class="src">David Sylvian 演唱；EP 另有独立发行</td></tr>
+          <tr><td class="num">13</td><td>Song</td><td class="dur">4:30</td><td class="src"><b>仅美版有</b>，替代日版的「the land song」</td></tr>
+          <tr><td class="num">14</td><td>Word</td><td class="dur">5:01</td><td class="src"><b>仅美版有</b></td></tr>
+          <tr><td class="num">15</td><td>Seven Samurai - Ending Theme</td><td class="dur">5:41</td><td class="src">出自 2004 年 PS2 游戏《SEVEN SAMURAI 20XX》配乐（坂本龍一创作并演奏）；同曲亦收于《/04》</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s5">
+    <div class="sec-head"><span class="num">05</span><h3>译注与事实核查</h3><span class="note">原文照录，更正集中列于此</span></div>
+    <ol class="notes">
+      <li><b>「a vehicle for uncompromising electronic experimentation」</b> — 译作「一台不肯妥协的电子实验机器」。与维基条目对这张唱片的描述一致：把坂本龍一的钢琴与 ambient、glitch 编程并置；Discogs 的风格标签里正有 Industrial、Noise、Minimal。</li>
+      <li><b>「Undercooled」里的说唱是谁</b> — 是 MC Sniper（韩国说唱歌手）负责 rap／人声，另配细野晴臣的中药鼓、曹学静二胡、Jaques Morelenbaum 大提琴、Keigo Oyamada 与 Luiz Brasil 吉他。原文说的「亚洲旋律」在同代评论里被更具体地描述为「韩式说唱 + 日式旋律」。</li>
+      <li><b>压轴曲《Seven Samurai - Ending Theme》的真正出处</b> — 曲名来自 1983 年黑泽明电影《七武士》，该曲原曲署坂本龍一（PTNA 曲目库标注「原曲：坂本龍一」）；但<b>CHASM 上这一版是 2004 年 PS2 游戏《SEVEN SAMURAI 20XX》的配乐版</b>——VGMdb 记录该游戏的开场与片尾主题均由坂本龍一创作并演奏，编制里还有尺八（藤原道山）、篳篥（Motohashi Aya）、筝（Jan Xiao-Qing）、二胡（Jiang Jian Hua）。同一首曲子也收在同年的《/04》里。</li>
+      <li><b>「reflects the composer's Japanese heritage」与「embraces tonality and lyricism」</b> — 属主观审美判断，事实层面能坐实的是器乐编制确实偏东亚（尺八、篳篥、筝、二胡）且旋律性明显回归，与全辑其余部分的 glitch／工业音色形成反差。</li>
+      <li><b>「Song」只存在于美版</b> — 原文专门提到这首曲，说明<b>这篇乐评评的是美版 15 首版</b>（KAB America，2005）；日本首版 14 首里没有「Song」和「Word」，对应位置是「the land song - music for Artigent City (one winter day mix)」。</li>
+      <li><b>年份</b> — 原文没提年份。CHASM 是坂本龍一第 15 张录音室专辑，2004-02-25 由华纳音乐日本发行，录制于 2003 年，制作人是坂本龍一与 Arto Lindsay；美版由 KAB America 发行，CD 印 ℗ 2004 KAB America Inc.，封套 © 2005 KAB America, Inc.（日本以外由 EMI / Virgin Music 代理）。</li>
+      <li><b>「Coro」的出处</b> — 该曲确被选入 2004 年动画电影《Appleseed》（大友克洋）的原声。</li>
+      <li><b>其他影视／广告用途</b> — 「World Citizen - I Won't Be Disappointed (Looped Piano)」与「Only Love Can Conquer Hate」用于电影《Babel》(2006)；「Ngo」的原版（收录在《Undercooled》单曲中）被 New Balance 广告采用；YMO 旧将细野晴臣与高桥幸宏以 Sketch Show 名义参与多首制作，戴维·席尔维恩在两首「World Citizen」中演唱人声。</li>
+      <li><b>时长口径</b> — 各资料源的曲目时长相差 1–2 秒（如「World Citizen – I Won't Be Disappointed」Discogs 标 6:03、维基标 6:05、iTunes 为 6:04），本页统一采用 iTunes 元数据。</li>
+      <li><b>作者署名</b> — 所提供的文本末尾只有「© TiVo」，未包含评论者姓名，因此本页不标注作者，也不做归属推测。</li>
+      <li><b>核查方法与限制</b> — 曲目、厂牌、编号与版权行经 iTunes Lookup、Wikipedia、VGMdb、PTNA、Shazam 交叉核对；Discogs 与 AllMusic 页面受反爬限制无法直连读取，相关字段改用搜索索引快照核对。</li>
+    </ol>
+  </section>
+
+  <section id="s6">
+    <div class="sec-head"><span class="num">06</span><h3>演职员表</h3><span class="note">据专辑内页与多方资料汇总</span></div>
+    <ul class="bio tl">
+      <li><span class="y">Ryuichi Sakamoto</span><span>钢琴、键盘、声音编程</span></li>
+      <li><span class="y">Sketch Show</span><span>声音编程、循环钢琴 —— 即 YMO 旧将细野晴臣（Haruomi Hosono）与高桥幸宏（Yukihiro Takahashi）</span></li>
+      <li><span class="y">David Sylvian</span><span>人声（「World Citizen」两曲）</span></li>
+      <li><span class="y">MC Sniper</span><span>说唱、人声（「Undercooled」）</span></li>
+      <li><span class="y">Arto Lindsay</span><span>制作人；与坂本龍一同为「War &amp; Peace」作词</span></li>
+      <li><span class="y">Keigo Oyamada</span><span>吉他、循环钢琴</span></li>
+      <li><span class="y">Luiz Brasil</span><span>吉他</span></li>
+      <li><span class="y">Amadeo Pace</span><span>吉他、循环钢琴</span></li>
+      <li><span class="y">Jaques Morelenbaum</span><span>大提琴</span></li>
+      <li><span class="y">Haruomi Hosono</span><span>中药鼓（medicine drum）</span></li>
+      <li><span class="y">Ryoji Ikeda</span><span>声音处理</span></li>
+      <li><span class="y">Marcelo Costa</span><span>打击乐</span></li>
+      <li><span class="y">Cao Xue Jing / Jiang Jian Hua</span><span>二胡</span></li>
+      <li><span class="y">Carlos Núñez</span><span>哨子</span></li>
+      <li><span class="y">Jan Xiao-Qing</span><span>古筝</span></li>
+      <li><span class="y">Aya Motohashi</span><span>篳篥</span></li>
+      <li><span class="y">Dozan Fujiwara</span><span>尺八</span></li>
+      <li><span class="y">Maucha Adnet</span><span>人声；「Ngo」巴西葡语歌词译配</span></li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <div class="sec-head"><span class="num">07</span><h3>数据来源</h3><span class="note">核查日期 2026-12-27</span></div>
+    <ul class="src-list">
+      <li><span class="k">Apple Music / iTunes</span><span>美版 15 首：<a href="https://itunes.apple.com/lookup?id=1488015669&amp;entity=song&amp;limit=40&amp;country=us">Chasm (US, KAB America)</a>；日版 14 首：<a href="https://itunes.apple.com/lookup?id=1224289253&amp;entity=song&amp;limit=40&amp;country=jp">Chasm (JP, Warner Music Japan)</a></span></li>
+      <li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Chasm_(Ryuichi_Sakamoto_album)">Chasm (Ryuichi Sakamoto album)</a>：发行日期、厂牌、曲目表、影视／广告用途、美日版差异</span></li>
+      <li><span class="k">Discogs（检索快照）</span><span><a href="https://www.discogs.com/release/5689448-Ryuichi-Sakamoto-Chasm">Chasm — KAB America (KAB 0000-2)</a>、<a href="https://www.discogs.com/release/1640221-Ryuichi-Sakamoto-Chasm">Chasm — Warner Music 180g LP (WQJL-10002)</a>：曲目、编号、版权行、编制</span></li>
+      <li><span class="k">VGMdb</span><span><a href="https://vgmdb.net/release/14866">SEVEN SAMURAI 20XX (PS2, 2004-01-08)</a>：片尾主题由坂本龍一创作并演奏，尺八／篳篥／筝／二胡编制</span></li>
+      <li><span class="k">PTNA（雅马哈音乐基金会）</span><span><a href="http://enc.piano.or.jp/en/musics/69823">Seven Samurai-ending theme（原曲：坂本龍一）</a></span></li>
+      <li><span class="k">旁证资料</span><span>Shazam / Genius 的曲目登记（美版发行日 2005-06-21）、Musicalphabet 乐评的 Personnel 汇总、DeBaser 乐评（「Undercooled」＝韩式说唱＋日式旋律；「Coro」比肩 Autechre 一派工业电子）</span></li>
+      <li><span class="k">原始乐评</span><span>AllMusic《CHASM》专辑页（所提供文本末尾署 © TiVo，未见作者姓名）</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><a href="index.html">← 返回专辑目录</a> ｜ <a href="beyond-jazz.html">爵士之外</a></p>
+    <p>本页面为个人学习用途的翻译与资料整理：英文原文照录 AllMusic 评论（© TiVo）；中文译文、档案表格与译注为整理者所写，引用第三方资料时已在「数据来源」中标注出处。</p>
+    <p>排版：暗色默认，可切回亮色（主题偏好与站内其他页面共享）；显示模式（双语／仅中文／仅英文）的选择记忆在浏览器本地存储中。</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var KEY_MODE = 'ptp-mode', KEY_THEME = 'mavis-theme';
+  var mode = localStorage.getItem(KEY_MODE) || 'both';
+  var theme = localStorage.getItem(KEY_THEME) || 'dark';
+  function setMode(m){
+    root.setAttribute('data-mode', m);
+    localStorage.setItem(KEY_MODE, m);
+    document.querySelectorAll('.seg button').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.dataset.mode === m));
+    });
+  }
+  function setTheme(t){
+    root.setAttribute('data-theme', t);
+    localStorage.setItem(KEY_THEME, t);
+    document.getElementById('themeBtn').textContent = t === 'dark' ? '☾ 暗色' : '☀ 亮色';
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){
+    b.addEventListener('click', function(){ setMode(b.dataset.mode); });
+  });
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+  document.querySelectorAll('.inline-note').forEach(function(el){
+    el.addEventListener('click', function(){
+      document.getElementById('s5').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  setMode(mode); setTheme(theme);
+})();
+</script>
+</body>
+</html>

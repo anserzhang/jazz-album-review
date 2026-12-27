@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="both" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="坂本龍一《Bricolages》(2006) 的 AllMusic 乐评双语对照：短评原文、专辑档案、版本对照、逐曲 remix 对照、混音师名单与事实核查译注。">
+<title>坂本龍一《Bricolages》(2006) — AllMusic 评论双语对照</title>
+<style>
+:root{
+  --bg:#0d0e11; --bg-soft:#15171c; --bg-card:#191b21; --line:#2a2d36; --line-soft:#22252c;
+  --fg:#e8e6e1; --fg-dim:#a7a49c; --fg-mute:#75726b;
+  --accent:#d8a24a; --accent-soft:#3a2f1a;
+  --en:#9fb6d4; --zh:#e8e6e1;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Songti SC",Georgia,serif;
+}
+html[data-theme="light"]{
+  --bg:#f7f5f1; --bg-soft:#fffdfa; --bg-card:#ffffff; --line:#e0dcd4; --line-soft:#ebe7df;
+  --fg:#22201d; --fg-dim:#5c584f; --fg-mute:#8a857b;
+  --accent:#9a6b12; --accent-soft:#f5e9cf;
+  --en:#3f5d80; --zh:#22201d;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:var(--sans); font-size:16px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px 96px}
+
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.topbar h1{font-size:14px;margin:0;font-weight:600;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar h1 span{color:var(--fg-mute);font-weight:400}
+.tb-title{min-width:0;display:flex;flex-direction:column;gap:5px}
+.tb-links{display:flex;align-items:center;gap:10px;min-width:0}
+.tb-mark{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-mute);text-decoration:none;white-space:nowrap}
+.tb-crumb{font-size:11px;color:var(--fg-dim);text-decoration:none;border-left:1px solid var(--line);padding-left:10px;white-space:nowrap}
+.tb-mark:hover,.tb-crumb:hover{color:var(--accent)}
+.ctrls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--bg-soft)}
+.seg button{
+  appearance:none;border:0;background:transparent;color:var(--fg-dim);
+  font:inherit;font-size:12.5px;padding:5px 13px;cursor:pointer;letter-spacing:.03em;
+}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.seg button:hover{color:var(--fg)}
+.tbtn{
+  appearance:none;border:1px solid var(--line);background:var(--bg-soft);color:var(--fg-dim);
+  border-radius:999px;font:inherit;font-size:12.5px;padding:5px 12px;cursor:pointer
+}
+.tbtn:hover{color:var(--fg);border-color:var(--accent)}
+
+.hero{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:44px 0 34px;align-items:start}
+@media (max-width:720px){.hero{grid-template-columns:1fr}}
+.cover{width:180px;height:180px;border-radius:6px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.45);border:1px solid var(--line)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+h2.title{font-family:var(--serif);font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:0 0 6px;font-weight:600}
+.subtitle{color:var(--fg-dim);font-size:15px;margin:0 0 20px;max-width:62ch}
+.factline{display:flex;flex-wrap:wrap;gap:8px 10px;font-size:12.5px;color:var(--fg-dim)}
+.tag{border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--bg-soft)}
+
+.toc{border:1px solid var(--line);border-radius:10px;background:var(--bg-card);padding:18px 22px 20px;margin-bottom:40px}
+.toc h3{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-mute);font-weight:600}
+.toc ol{margin:0;padding-left:1.3em;columns:2;column-gap:36px}
+@media (max-width:640px){.toc ol{columns:1}}
+.toc a{color:var(--fg-dim);text-decoration:none;border-bottom:1px solid transparent}
+.toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.toc li{margin:3px 0;font-size:14px;break-inside:avoid}
+
+section{margin:0 0 52px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 20px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sec-head .num{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.1em}
+.sec-head h3{margin:0;font-size:17px;font-weight:600;letter-spacing:.01em}
+.sec-head .note{margin-left:auto;font-size:12px;color:var(--fg-mute)}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media (max-width:860px){.pair{grid-template-columns:1fr;gap:16px}}
+.block-en,.block-zh{margin:0}
+.block-en{
+  font-family:var(--serif);font-size:16.5px;line-height:1.85;color:var(--en);
+  border-left:2px solid var(--line);padding-left:16px;
+}
+.block-zh{
+  font-size:16.5px;line-height:1.9;color:var(--zh);
+  border-left:2px solid var(--accent);padding-left:16px;
+}
+.block-zh .inline-note{
+  font-size:12.5px;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);
+  border-radius:4px;padding:0 5px;margin-left:3px;cursor:pointer;vertical-align:1px;
+}
+.byline{margin-top:18px;font-size:13px;color:var(--fg-mute)}
+html[data-mode="zh"] .block-en,html[data-mode="en"] .block-zh{display:none}
+html[data-mode="zh"] .pair,html[data-mode="en"] .pair{grid-template-columns:1fr}
+
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-mute);font-weight:600;border-bottom:1px solid var(--line)}
+tbody tr:hover{background:var(--bg-soft)}
+td.num{font-family:var(--mono);color:var(--fg-mute);white-space:nowrap;width:1%}
+td.dur{font-family:var(--mono);color:var(--fg-dim);white-space:nowrap}
+td.src{color:var(--fg-dim)}
+.tag2{display:inline-block;font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:3px;padding:0 5px;color:var(--fg-dim);margin-right:4px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg-card)}
+
+.notes{list-style:none;margin:0;padding:0;counter-reset:note}
+.notes li{
+  counter-increment:note;position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--line-soft);
+  font-size:14.5px;line-height:1.75;color:var(--fg-dim)
+}
+.notes li:last-child{border-bottom:0}
+.notes li::before{
+  content:counter(note);position:absolute;left:0;top:12px;
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  border:1px solid var(--accent-soft);background:var(--accent-soft);
+  width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center
+}
+.notes b{color:var(--fg);font-weight:600}
+.notes code{font-family:var(--mono);font-size:12.5px;color:var(--accent)}
+
+.bio{font-size:15px;line-height:1.9;color:var(--fg-dim)}
+.bio p{margin:0 0 14px}
+.bio b{color:var(--fg)}
+.bio .tl{list-style:none;margin:0;padding:0}
+.bio .tl li{display:grid;grid-template-columns:210px 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--line-soft);font-size:14px}
+@media (max-width:640px){.bio .tl li{grid-template-columns:1fr;gap:2px}}
+.bio .tl .y{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+.src-list{list-style:none;margin:0;padding:0}
+.src-list li{padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:13px;color:var(--fg-dim);display:flex;gap:12px;flex-wrap:wrap}
+.src-list li .k{font-family:var(--mono);font-size:11px;color:var(--fg-mute);min-width:116px}
+.src-list a{color:var(--en);word-break:break-all}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--fg-mute);line-height:1.9}
+footer p{margin:0 0 6px}
+footer a{color:var(--fg-dim);text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+@media print{
+  html,body{background:#fff;color:#111}
+  .topbar,.toc{display:none}
+  .pair{grid-template-columns:1fr 1fr;gap:20px}
+  .block-en,.block-zh{display:block!important}
+  .block-en{color:#444;border-left:2px solid #ccc}
+  .block-zh{color:#111;border-left:2px solid #000}
+  .cover{box-shadow:none}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="tb-title">
+      <div class="tb-links">
+        <a class="tb-mark" href="index.html">Jazz Album Review</a>
+        <a class="tb-crumb" href="beyond-jazz.html">Beyond Jazz</a>
+      </div>
+      <h1>坂本龍一《Bricolages》 <span>· AllMusic 评论双语对照</span></h1>
+    </div>
+    <div class="ctrls">
+      <div class="seg" role="group" aria-label="显示模式">
+        <button type="button" data-mode="both" aria-pressed="true">双语对照</button>
+        <button type="button" data-mode="zh" aria-pressed="false">仅中文</button>
+        <button type="button" data-mode="en" aria-pressed="false">仅 English</button>
+      </div>
+      <button class="tbtn" id="themeBtn" type="button">☾ 暗色</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="cover">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/ef/fe/80effeb5-c1f9-f21b-05a3-e7d0f4b28472/881036001724_cover.jpg/600x600bb.jpg" alt="Ryuichi Sakamoto — Bricolages 专辑封面">
+    </div>
+    <div>
+      <p class="kicker">Album Review · Bilingual Edition</p>
+      <h2 class="title">《Bricolages》<br>坂本龍一 / Ryuichi Sakamoto</h2>
+      <p class="subtitle">《CHASM》的官方混音辑《Bricolages》(2006) 的 AllMusic 短评双语对照，附专辑档案、日美版本差异、逐曲 remix 对照表、混音师名单与事实核查译注。</p>
+      <div class="factline">
+        <span class="tag">发行：2006-05-24</span>
+        <span class="tag">源专辑：《CHASM》(2004／2005)</span>
+        <span class="tag">14 位混音者</span>
+        <span class="tag">日版 14 首 / 美版 13 首</span>
+        <span class="tag">核查日期：2026-12-27</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <h3>目录 / Contents</h3>
+    <ol>
+      <li><a href="#s1">评论原文与译文</a></li>
+      <li><a href="#s2">专辑档案</a></li>
+      <li><a href="#s3">版本对照</a></li>
+      <li><a href="#s4">曲目与 remix 对照表</a></li>
+      <li><a href="#s5">译注与事实核查</a></li>
+      <li><a href="#s6">混音师名单</a></li>
+      <li><a href="#s7">数据来源</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <div class="sec-head"><span class="num">01</span><h3>评论原文与译文</h3><span class="note">AllMusic · Stewart Mason</span></div>
+    <div class="pair">
+      <div class="block-en" lang="en">
+        <p>"Bricolage," a French word meaning to assemble something from available materials, is such a perfect term for the art of the remix that it's surprising no one has ever used it before. It's less surprising that Ryuichi Sakamoto, whose work has always had a cool Continental flair despite the artist's Japanese roots, would choose such an elegant term for his swish remix collection. Focusing on reworks of material from 2005's back-to-the-roots electro-pop experiment Chasm, Bricolages features a cross-cultural and cross-generational batch of remixers including Cornelius, whose playful sense of pastiche is to current hipster Japanese pop what Sakamoto's Yellow Magic Orchestra was a quarter-century before; his take on the spoken word cut-up "War &amp; Peace" is considerably lighter and groovier than Aoki Takamasa's tense, austere version. Former Japan drummer Steve Jansen, whose collaboration with Sakamoto goes back to the early '80s, contributes the skittering "Break With," bridging the gap between new wave disco and contemporary IDM. However, the most intriguing reworking is Rob Da Bank and Mr. Dan's version of "Word," which transmutes the song into a spookily atmospheric, dubwise dance groove that reveals an entirely new aspect. Remix albums are only as good as their mixers, but Sakamoto has chosen a solid team that makes Bricolages his most successful remix project.</p>
+      </div>
+      <div class="block-zh" lang="zh-CN">
+        <p>「Bricolage」是法语，意思是「用现成的材料拼凑出一样东西」——用来指代 remix 这门手艺，再贴切不过，好到让人惊讶居然从来没人用过。<span class="inline-note" data-note="3">[注3]</span>那么，一个虽以日本为根、作品中却始终带着酷酷欧洲气质的坂本龍一，会为自己这张时髦的混音辑挑上这么一个优雅的词，也就没那么令人意外了。这张《Bricolages》聚焦于 2005 年那张「回归根基」的电子流行实验之作《Chasm》的重制作品；<span class="inline-note" data-note="2">[注2]</span>参与改写的 remixer 名单<b>跨文化、跨世代</b>，其中包括 Cornelius——他那套玩味的拼贴趣味之于当下时髦的日本流行乐，正如四分之一个世纪前坂本龍一的黄色魔术乐团之于当年。<span class="inline-note" data-note="5">[注5]</span>他对那首说话词切碎处理的《War &amp; Peace》的改写，明显比青木拓那版紧绷、克制的处理要更轻盈、更 groovy。<span class="inline-note" data-note="6">[注6]</span>前 Japan 乐队鼓手 Steve Jansen 与坂本龍一的合作可以追溯到 80 年代初，他贡献的《Break With》颗粒感十足，<b>在新潮迪斯科与当代 IDM 之间搭起了一座桥</b>。<span class="inline-note" data-note="7">[注7]</span>不过最耐人寻味的改写，还是 Rob Da Bank 与 Mr. Dan 版的《Word》——它把原作化成一种阴森森的氛围式 dub 律动舞曲，<b>露出了这首歌全然不同的一面</b>。混音辑的好坏，全看混音师是谁；而坂本龍一这次挑了一支够硬的队伍，让《Bricolages》成为他最成功的一张混音作品。</p>
+      </div>
+    </div>
+    <p class="byline">© Stewart Mason / TiVo　—　英文原文照录，未作改动；中文为译者所加，事实性更正见下方译注。</p>
+  </section>
+
+  <section id="s2">
+    <div class="sec-head"><span class="num">02</span><h3>专辑档案</h3></div>
+    <div class="tbl-wrap">
+      <table>
+        <tbody>
+          <tr><td class="num">专辑名</td><td>Bricolages（《CHASM》的官方混音辑）</td></tr>
+          <tr><td class="num">性质</td><td>混音专辑（remix album）；一张碟把同一批母带交给 14 位不同背景的 remixer</td></tr>
+          <tr><td class="num">发行</td><td>2006-05-24　Warner Music Japan（日版 WPCL-10315）／ KAB America（美版 KAB-0017）</td></tr>
+          <tr><td class="num">源专辑</td><td>《CHASM》——日本首发 2004-02-25（华纳音乐日本），美版 KAB America 2005（数字发行 2005-06-21）</td></tr>
+          <tr><td class="num">曲目</td><td>日版 14 首（digipak 装帧）／美版 13 首</td></tr>
+          <tr><td class="num">总时长</td><td>AllMusic 登记 1:13:44</td></tr>
+          <tr><td class="num">流派</td><td>Electronic, International（AllMusic）<br>风格标签：Electronica, House, Left-Field House, Microhouse, Japanese Traditions（AllMusic）</td></tr>
+          <tr><td class="num">remix 名单</td><td>Aoki Takamasa、Skuli Sverrisson、Cornelius、Fennesz、Alva Noto、Taylor Deupree、Snd.、Richard Devine、Rob Da Bank &amp; Mr. Dan、Craig Armstrong、Slicker、Steve Jansen、Thomas Knak、Haruomi Hosono（仅日版 bonus）</td></tr>
+          <tr><td class="num">版权行</td><td>℗ 2006 Warner Music Japan Inc.／ ℗ 2006 KAB America, Inc.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s3">
+    <div class="sec-head"><span class="num">03</span><h3>版本对照</h3><span class="note">日版多一首 bonus</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>版本</th><th>发行</th><th>曲目</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>日本 digipak CD</td><td>2006-05-24　Warner Music Japan（WPCL-10315）</td><td class="num">14</td><td>多一首<b>细野晴臣 remix 的《lamento》</b>（bonus remix，2:57）；随附日版 digipak 的图片</td></tr>
+          <tr><td>美国 CD</td><td>2006　KAB America（KAB-0017）</td><td class="num">13</td><td>去掉日版 bonus，其余曲目与顺序一致</td></tr>
+          <tr><td>数字版</td><td>2006-05-24（美区上架）</td><td class="num">13</td><td>℗ 2006 KAB America, Inc.</td></tr>
+          <tr><td>日版单曲先行</td><td>2004 起陆续</td><td class="num">—</td><td>《CHASM》发行期已有 remix 单曲先行，Apple Music 上《Motopiate (Thomas Knak Remix)》的条目日期仍标 2004-02-25</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s4">
+    <div class="sec-head"><span class="num">04</span><h3>曲目与 remix 对照表</h3><span class="note">时长按实体唱片内页标注</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>#</th><th>曲目（remix）</th><th>remix 师</th><th>时长</th><th>原曲出处</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>War &amp; Peace</td><td>Aoki Takamasa</td><td class="dur">5:30</td><td class="src">《CHASM》#3（说话词，作词 Arto Lindsay）</td></tr>
+          <tr><td class="num">2</td><td>Undercooled</td><td>Skuli Sverrisson</td><td class="dur">5:34</td><td class="src">《CHASM》#1（MC Sniper 说唱）</td></tr>
+          <tr><td class="num">3</td><td>War &amp; Peace</td><td>Cornelius</td><td class="dur">5:20</td><td class="src">《CHASM》#3</td></tr>
+          <tr><td class="num">4</td><td>20 mSec.</td><td>Fennesz</td><td class="dur">5:18</td><td class="src">《CHASM》#10</td></tr>
+          <tr><td class="num">5</td><td>Undercooled</td><td>Alva Noto（remodel）</td><td class="dur">4:44</td><td class="src">《CHASM》#1</td></tr>
+          <tr><td class="num">6</td><td>World Citizen</td><td>Taylor Deupree</td><td class="dur">5:55</td><td class="src">《CHASM》#5《World Citizen – I Won't Be Disappointed (Looped Piano)》</td></tr>
+          <tr><td class="num">7</td><td>Only Love Can Conquer Hate</td><td>Snd.</td><td class="dur">7:02</td><td class="src">《CHASM》#6</td></tr>
+          <tr><td class="num">8</td><td>Seven Samurai</td><td>Richard Devine</td><td class="dur">8:17</td><td class="src">《CHASM》#15《Seven Samurai – Ending Theme》（PS2 游戏配乐版）</td></tr>
+          <tr><td class="num">9</td><td>Word</td><td>Rob Da Bank &amp; Mr. Dan</td><td class="dur">4:22</td><td class="src">《CHASM》#14（<b>仅美版</b>收录的原曲）</td></tr>
+          <tr><td class="num">10</td><td>20 mSec.</td><td>Craig Armstrong</td><td class="dur">5:36</td><td class="src">《CHASM》#10</td></tr>
+          <tr><td class="num">11</td><td>NGO/Bitmix</td><td>Slicker</td><td class="dur">4:46</td><td class="src">《CHASM》#7</td></tr>
+          <tr><td class="num">12</td><td>Break With</td><td>Steve Jansen</td><td class="dur">7:11</td><td class="src">《CHASM》#8</td></tr>
+          <tr><td class="num">13</td><td>Motopiate</td><td>Thomas Knak</td><td class="dur">4:08</td><td class="src"><b>来源存疑</b>：《CHASM》曲目表里没有这首</td></tr>
+          <tr><td class="num">14</td><td>lamento</td><td>Haruomi Hosono</td><td class="dur">2:57</td><td class="src">《CHASM》#11《Laménto》（<b>仅日版 bonus</b>）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s5">
+    <div class="sec-head"><span class="num">05</span><h3>译注与事实核查</h3><span class="note">原文照录，更正集中列于此</span></div>
+    <ol class="notes">
+      <li><b>作者署名</b> — 所提供文本末尾署「© Stewart Mason / TiVo」，AllMusic 该专辑页的评论者也正是 Stewart Mason。</li>
+      <li><b>「2005's ... Chasm」与年份</b> — 源专辑《CHASM》<b>日本首发是 2004-02-25</b>（华纳音乐日本），美版由 KAB America 在 2005 年发行（数字版 2005-06-21）；而这张混音辑《Bricolages》本身是 <b>2006-05-24</b> 的作品。所以原文说的「2005 年的 Chasm」对应的是美版年份，与混音辑的实际发行年差了整整一年——别被绕进去。AllMusic 页面登记的 Bricolages 发行日同样是 2006-05-24。</li>
+      <li><b>「Bricolage」这个词</b> — 法语 <i>bricolage</i> 本义是「自己动手、用现成材料凑合着做」，与英文 <i>bricolage</i>（权宜之计）同源；放在 remix 这件事上确实是精准的比喻。</li>
+      <li><b>日美版差一首</b> — 日版 digipak 为 14 首，多出细野晴臣 remix 的《lamento》（bonus remix）；美版 13 首。原文没提这一版差，但《Word》能出现在这张碟上，本身就说明它依托的是《CHASM》的美版曲目表。</li>
+      <li><b>Cornelius 就是小山田圭吾</b> — 他既 remix 了《War &amp; Peace》，也是《CHASM》原曲里的吉他手之一（Keigo Oyamada）；同时他还是 YMO 巡演时期的键盘手。原文说他之于「当下的时髦日本流行乐」，如同 YMO 之于当年，放在这条脉络里就说得通了。</li>
+      <li><b>《War &amp; Peace》的说话词</b> — 这首的作词人是 Arto Lindsay，专辑里青木拓版（第 1 轨）与 Cornelius 版（第 3 轨）并列可比，原文「更轻盈、更 groovy」的对照判断有实物依据。</li>
+      <li><b>Steve Jansen 的「80 年代初」合作</b> — 属实：1980 年 Japan 乐队专辑《Gentlemen Take Polaroids》中的「Taking Islands in Africa」由坂本龍一担任键盘；1982 年坂本龍一与 David Sylvian 合作的双 A 面单曲「Bamboo Houses」/「Bamboo Music」（Virgin VS 510）由 Jansen 打鼓。</li>
+      <li><b>《Seven Samurai》的版本</b> — 被改写的原曲是《CHASM》第 15 轨《Seven Samurai – Ending Theme》，即 2004 年 PS2 游戏《SEVEN SAMURAI 20XX》配乐版（开场／片尾主题均由坂本龍一创作并演奏），与 1983 年黑泽明电影同名的片尾主题同源而不同版。</li>
+      <li><b>《Motopiate》来路不明</b> — 碟上其余 12 轨都能一一对应《CHASM》的具体曲名，只有这首对应不上；Apple Music 把它作为独立曲目挂在《Bricolages》名下，原始出处未能在可直连的资料源中确证。</li>
+      <li><b>时长口径</b> — 本页时长按实体唱片内页标注；MusicBrainz 与 iTunes 元数据在《Undercooled (Skuli)》《Break With (Steve Jansen)》等处有 1–2 秒出入。</li>
+      <li><b>核查方法与限制</b> — 曲目、remix 归属、厂牌与编号经 iTunes Lookup、MusicBrainz、David Sylvian 官网发行页与 Discogs（检索快照）交叉核对；Discogs 与 AllMusic 页面受反爬限制无法直连读取。</li>
+    </ol>
+  </section>
+
+  <section id="s6">
+    <div class="sec-head"><span class="num">06</span><h3>混音师名单</h3><span class="note">14 人，横跨日本、欧洲、冰岛、英美</span></div>
+    <ul class="bio tl">
+      <li><span class="y">Aoki Takamasa（青木拓）</span><span>日本电子音乐人</span></li>
+      <li><span class="y">Skuli Sverrisson</span><span>冰岛制作人</span></li>
+      <li><span class="y">Cornelius（小山田圭吾）</span><span>日本音乐人／制作人，YMO 巡演键盘手；同时是《CHASM》原曲的吉他手</span></li>
+      <li><span class="y">Fennesz</span><span>奥地利电子音乐人</span></li>
+      <li><span class="y">Alva Noto</span><span>德国电子音乐人，与坂本龍一长期合作（后共同完成《async》）</span></li>
+      <li><span class="y">Taylor Deupree</span><span>美国实验音乐人</span></li>
+      <li><span class="y">Snd.</span><span>glitch 二人组</span></li>
+      <li><span class="y">Richard Devine</span><span>美国 IDM／实验电子音乐人</span></li>
+      <li><span class="y">Rob Da Bank &amp; Mr. Dan</span><span>英国电台 DJ／策划人与混音师</span></li>
+      <li><span class="y">Craig Armstrong</span><span>苏格兰电影配乐作曲家（《Ray》《The Bone Collector》）</span></li>
+      <li><span class="y">Slicker</span><span>英国制作人</span></li>
+      <li><span class="y">Steve Jansen</span><span>Japan 乐队鼓手，坂本龍一 80 年代初的合作伙伴</span></li>
+      <li><span class="y">Thomas Knak</span><span>丹麦音乐人／制作人</span></li>
+      <li><span class="y">Haruomi Hosono（细野晴臣）</span><span>YMO 成员，日版 bonus remix 的作者</span></li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <div class="sec-head"><span class="num">07</span><h3>数据来源</h3><span class="note">核查日期 2026-12-27</span></div>
+    <ul class="src-list">
+      <li><span class="k">David Sylvian 官网</span><span><a href="https://www.davidsylvian.net/releases/commissions/ryuichi-sakamoto-bricolages/">Ryuichi Sakamoto – Bricolages 发行页</a>：发行日、编号（WPCL-10315／KAB-0017）、完整曲目与时长、日版 bonus 说明</span></li>
+      <li><span class="k">MusicBrainz</span><span><a href="https://musicbrainz.org/release/e1a54270-0eca-4905-9288-1d482a199639">Bricolages release</a>：逐轨 remixer 与「remix of」原曲关系、时长</span></li>
+      <li><span class="k">Apple Music / iTunes</span><span><a href="https://itunes.apple.com/lookup?id=1488010261&amp;entity=song&amp;limit=40&amp;country=us">美版 13 轨</a>、<a href="https://itunes.apple.com/lookup?id=1226035639&amp;entity=song&amp;limit=40&amp;country=jp">日版 14 轨</a>：曲目顺序、时长、版权行</span></li>
+      <li><span class="k">AllMusic（检索快照）</span><span><a href="https://www.allmusic.com/album/bricolages-mw0000773873">Bricolages 专辑页</a>：发行日 2006-05-24、时长 1:13:44、流派与风格标签；本页所引评论即出自此页，作者 Stewart Mason</span></li>
+      <li><span class="k">Discogs（检索快照）</span><span><a href="https://www.discogs.com/release/9361391-Ryuichi-Sakamoto-Bricolages">Bricolages — Warner Music Japan (WPCL-10315)</a>：日版 digipak 发行信息</span></li>
+      <li><span class="k">旁证资料</span><span>《Bamboo Houses》单曲条目（1982，Virgin VS 510，Sakamoto / Sylvian / Steve Jansen 编制）、Japan 乐队条目（成员与 1980 年《Gentlemen Take Polaroids》）</span></li>
+      <li><span class="k">源专辑《CHASM》</span><span>见前一篇《CHASM》专辑页档案：日版 2004-02-25（14 轨）／美版 2005（15 轨）</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><a href="index.html">← 返回专辑目录</a> ｜ <a href="beyond-jazz.html">爵士之外</a></p>
+    <p>本页面为个人学习用途的翻译与资料整理：英文原文照录 AllMusic 评论（© Stewart Mason / TiVo）；中文译文、档案表格与译注为整理者所写，引用第三方资料时已在「数据来源」中标注出处。</p>
+    <p>排版：暗色默认，可切回亮色（主题偏好与站内其他页面共享）；显示模式（双语／仅中文／仅英文）的选择记忆在浏览器本地存储中。</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var KEY_MODE = 'ptp-mode', KEY_THEME = 'mavis-theme';
+  var mode = localStorage.getItem(KEY_MODE) || 'both';
+  var theme = localStorage.getItem(KEY_THEME) || 'dark';
+  function setMode(m){
+    root.setAttribute('data-mode', m);
+    localStorage.setItem(KEY_MODE, m);
+    document.querySelectorAll('.seg button').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.dataset.mode === m));
+    });
+  }
+  function setTheme(t){
+    root.setAttribute('data-theme', t);
+    localStorage.setItem(KEY_THEME, t);
+    document.getElementById('themeBtn').textContent = t === 'dark' ? '☾ 暗色' : '☀ 亮色';
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){
+    b.addEventListener('click', function(){ setMode(b.dataset.mode); });
+  });
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+  document.querySelectorAll('.inline-note').forEach(function(el){
+    el.addEventListener('click', function(){
+      document.getElementById('s5').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  setMode(mode); setTheme(theme);
+})();
+</script>
+</body>
+</html>
