@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Bill Evans at the Montreux Jazz Festival — 《Bill Evans at the Montreux Jazz Festival》· 1968 年 6 月 15 日的蒙特勒 Casino，DeJohnette 与 Evans 唯一一次合作的现场留影</title>
+<style>
+:root{
+  --font-en:"Charter","Iowan Old Style","Source Serif 4",Georgia,"Times New Roman",serif;
+  --font-zh:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --bg:#0a0a0b; --bg2:#101012; --card:#151517; --card2:#1b1b1e;
+  --text:#e9e7e3; --muted:#9b968d; --faint:#6e6a63;
+  --line:#27272b; --line2:#333338; --accent:#e07a3c; --accent-soft:rgba(224,122,60,.14);
+}
+html[data-theme="light"]{
+  --bg:#f6f5f2; --bg2:#fffefb; --card:#ffffff; --card2:#f1efe9;
+  --text:#1b1a18; --muted:#63605a; --faint:#8c887f;
+  --line:#e3e0d8; --line2:#d6d2c8; --accent:#bf5f22; --accent-soft:rgba(191,95,34,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:var(--font-zh); font-size:16px; line-height:1.85;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px 96px}
+@media(max-width:820px){.wrap{padding:0 20px 64px}}
+
+/* ── top bar ─────────────────────────── */
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+  padding:12px 40px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+}
+@media(max-width:820px){.topbar{padding:10px 20px}}
+.topbar .tb-mark{font:600 11px/1 var(--font-zh);letter-spacing:.18em;text-transform:uppercase;color:var(--faint);text-decoration:none;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.topbar .tb-mark:hover{color:var(--accent)}
+.topbar .tb-crumb{font:500 12px/1 var(--font-zh);color:var(--muted);text-decoration:none;border-left:1px solid var(--line2);padding-left:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.topbar .tb-crumb:hover{color:var(--accent)}
+.topbar .spacer{flex:1}
+/* 窄屏：藏掉面包屑并收紧站名与按钮，否则主题切换按钮会被挤出屏幕右缘 */
+@media(max-width:620px){
+  .topbar{padding:10px 16px;gap:10px}
+  .topbar .tb-crumb{display:none}
+  .topbar .tb-mark{font-size:10px;letter-spacing:.12em}
+  .toggle{padding:6px 11px;font-size:11px}
+}
+.toggle{
+  border:1px solid var(--line2);background:var(--card);color:var(--muted);
+  font:500 12px/1 var(--font-zh);padding:7px 13px;border-radius:999px;cursor:pointer;
+  transition:border-color .15s,color .15s;
+}
+.toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── header ──────────────────────────── */
+header{padding:56px 0 34px}
+.kicker{
+  font:600 11px/1 var(--font-zh);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:22px;
+}
+h1{
+  font-family:var(--font-en);font-weight:600;font-size:clamp(34px,5.4vw,58px);
+  line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;
+}
+.title-cn{
+  font-family:var(--font-zh);font-weight:600;font-size:clamp(19px,2.4vw,25px);
+  color:var(--accent);margin:0 0 20px;letter-spacing:.02em;
+}
+.byline{
+  font-family:var(--font-en);font-style:italic;font-size:15px;color:var(--muted);margin:0 0 4px;
+}
+.source{font:400 12.5px/1.7 var(--font-zh);color:var(--faint);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{
+  font:500 11.5px/1 var(--font-zh);letter-spacing:.03em;color:var(--muted);
+  border:1px solid var(--line2);border-radius:999px;padding:7px 12px;background:var(--bg2);
+}
+hr.rule{border:0;border-top:1px solid var(--line);margin:38px 0 0}
+
+/* ── section head ───────────────────── */
+.sec{margin-top:52px}
+.sec-h{
+  display:flex;align-items:baseline;gap:12px;margin:0 0 22px;
+  font:600 12px/1 var(--font-zh);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+}
+.sec-h .no{color:var(--accent);font-family:var(--font-en);letter-spacing:.06em}
+.sec-h::after{content:"";flex:1;border-top:1px solid var(--line);transform:translateY(-4px)}
+
+/* ── toc ─────────────────────────────── */
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc li{
+  counter-increment:t;display:flex;gap:14px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.toc li:last-child{border-bottom:0}
+.toc li::before{
+  content:counter(t,decimal-leading-zero);font-family:var(--font-en);font-size:12px;
+  color:var(--accent);opacity:.8;flex:none;
+}
+.toc .toc-en{font-family:var(--font-en);font-size:14px;color:var(--muted);flex:0 1 auto;min-width:0}
+.toc .toc-cn{font-family:var(--font-zh);font-size:13px;color:var(--faint);margin-left:auto;text-align:right;flex:none;padding-left:16px}
+
+/* ── archive table ───────────────────── */
+.archive{display:grid;grid-template-columns:148px 1fr;border-top:1px solid var(--line)}
+.archive dt{
+  font:500 12.5px/1.7 var(--font-zh);color:var(--faint);letter-spacing:.04em;
+  padding:12px 18px 12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd{
+  margin:0;font:400 14px/1.75 var(--font-zh);color:var(--text);
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.archive dd .en{font-family:var(--font-en);color:var(--muted)}
+@media(max-width:640px){.archive{grid-template-columns:1fr}.archive dt{border-bottom:0;padding-bottom:2px}.archive dd{padding-top:2px}}
+
+/* ── track list ──────────────────────── */
+.tracks{width:100%;border-collapse:collapse}
+.tracks th{
+  text-align:left;font:600 11px/1 var(--font-zh);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--line);
+}
+.tracks td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.tracks .pos{font-family:var(--font-en);font-size:12.5px;color:var(--accent);width:38px}
+.tracks .tt{font-family:var(--font-en);font-size:15px}
+.tracks .cn{font-family:var(--font-zh);font-size:13px;color:var(--muted)}
+.tracks .dur{font-family:var(--font-en);font-size:13px;color:var(--faint);text-align:right;width:70px}
+.tracks.wide-dur .dur{width:auto;min-width:138px;text-align:left;font-family:var(--font-zh);font-size:12.5px;line-height:1.6}
+.tracks.wide-dur .ses{width:112px}
+.tracks .ses{font-family:var(--font-zh);font-size:12px;color:var(--faint);width:120px}
+.tracks.wide-ses .ses{width:30%}
+.tracks.wide-ses .tt{width:20%}
+.tracks.wide-ses .cn{width:18%}
+
+/* ── body: parallel columns ──────────── */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.pair:last-child{border-bottom:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr;gap:16px}}
+.en-col{font-family:var(--font-en);font-size:16.5px;line-height:1.78;color:var(--text);text-align:left;hyphens:none}
+.en-col p{margin:0}
+.zh-col{
+  background:var(--card);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  padding:18px 22px;font-family:var(--font-zh);font-size:15.5px;line-height:1.85;color:var(--text);
+}
+.zh-col p{margin:0}
+.zh-col em{font-style:normal;color:var(--accent)}
+.zh-col .tt{color:var(--accent)}
+
+/* ── notes ───────────────────────────── */
+.notes{list-style:none;margin:0;padding:0}
+.notes li{
+  display:grid;grid-template-columns:34px 1fr;gap:14px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.notes li:last-child{border-bottom:0}
+.notes .n{
+  font-family:var(--font-en);font-size:13px;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;
+}
+.notes .nt{font:600 15px/1.6 var(--font-zh);color:var(--text);margin:0 0 6px}
+.notes .nb{font:400 14.5px/1.8 var(--font-zh);color:var(--muted);margin:0}
+.notes .nb code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:var(--card2);padding:1px 6px;border-radius:4px;color:var(--accent)}
+.notes .nb a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.notes .nb a:hover{border-bottom-color:var(--accent)}
+
+/* ── sources ─────────────────────────── */
+.src{list-style:none;margin:0;padding:0}
+.src li{padding:9px 0;border-bottom:1px solid var(--line);font:400 13px/1.7 var(--font-zh);color:var(--muted);display:flex;gap:10px}
+.src li:last-child{border-bottom:0}
+.src a{color:var(--accent);text-decoration:none;word-break:break-all}
+.src a:hover{text-decoration:underline}
+.src .k{color:var(--faint);flex:none;min-width:74px}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font:400 12px/1.8 var(--font-zh);color:var(--faint)}
+
+</style>
+<link rel="stylesheet" href="assets/review.css">
+</head>
+<body class="review">
+<div class="topbar">
+  <a class="tb-mark" href="index.html">Album Review · 译稿（Qobuz 原创）</a><a class="tb-crumb" href="evans.html">Bill Evans</a><span class="spacer"></span>
+  <button class="toggle" id="themeBtn" type="button">亮色 / 暗色</button>
+</div>
+
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Album Review · 译稿（Qobuz 原创）</div>
+    <h1>Bill Evans at the Montreux Jazz Festival</h1>
+    <p class="title-cn">《Bill Evans at the Montreux Jazz Festival》· 1968 年 6 月 15 日的蒙特勒 Casino，DeJohnette 与 Evans 唯一一次合作的现场留影</p>
+    <p class="byline">– Marc Zisman（Qobuz）</p>
+    <p class="source">原文：Qobuz 编辑文字（Marc Zisman；© Marc Zisman/Qobuz）｜英文照录，中文对照</p>
+    <ul class="chips"><li>Qobuz 编辑文字 · Marc Zisman</li><li>Verve V6-8762 · 1968</li><li>九轨 LP / 十一轨 CD · 58:59</li><li>1968-06-15 · Casino de Montreux</li><li>译注 × 12</li><li>AP 180g（AAPJ 8762）+ AP 2×45 转</li></ul>
+    <hr class="rule">
+  </header>
+
+  <section class="sec toc">
+    <h2 class="sec-h"><span class="no">01</span>目录 / Contents</h2>
+    <ol><li><span class="toc-en">While Bill Evans always forged long-term bonds with his bassists</span><span class="toc-cn">贝斯手是长久的默契</span></li><li><span class="toc-en">his relationships with drummers was always, shall we say... complex?</span><span class="toc-cn">但和鼓手的关系一向复杂</span></li><li><span class="toc-en">he had no idea that the 25-year-old musician behind the traps ... was about to transform the incipient live album into a pure masterpiece</span><span class="toc-cn">25 岁的鼓手将改写这张现场</span></li><li><span class="toc-en">Jack DeJohnette was ready to shake up Evans' art with playing that was muscular and above all, relevant</span><span class="toc-cn">肌肉感、且切题</span></li><li><span class="toc-en">These are daring musical phrases that still swing mightily, their zenith being the nuclear solo in Nardis</span><span class="toc-cn">《Nardis》的核弹独奏</span></li><li><span class="toc-en">Playing the pianist's favourite repertoire ... DeJohnette unfolds an unprecedented freshness</span><span class="toc-cn">前所未有的新鲜感</span></li><li><span class="toc-en">Small wonder that the young drummer also knew the piano well, having played it as his first instrument</span><span class="toc-cn">他最早学的乐器是钢琴</span></li><li><span class="toc-en">Eddie Gómez who, in his Embraceable You solo, reminds us that he is a musical daredevil</span><span class="toc-cn">Gómez 的冒险家气质</span></li><li><span class="toc-en">a bulwark against the temptations of prettiness or sentimentality</span><span class="toc-cn">抵御优美与感伤的诱惑</span></li></ol>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">02</span>专辑档案 / Album File</h2>
+    <dl class="archive"><dt>专辑 / Album</dt><dd><strong>Bill Evans at the Montreux Jazz Festival</strong>（AllMusic 条目名《At the Montreux Jazz Festival》）✓✓ · Verve <strong>V6-8762</strong>（立体声）/ <strong>VLP 9243</strong>（英国单声道）✓✓ · <strong>1968 年发行</strong> ✓✓ · <strong>原版 LP 九轨、约 47:59</strong> ✓✓（CD 版十一轨 58:59 ✓✓）· AllMusic 页 <strong>mw0000652751</strong> ✓✓</dd><dt>这篇乐评的出处</dt><dd>⚠️ <strong>用户粘贴的是 Qobuz 的编辑文字，署名 Marc Zisman</strong> ✓✓ —— <strong>而 AllMusic 这一页挂的是另一篇「Rovi Staff」的乐评</strong> ✓✓（那段文字说「这张碟标志着这位传奇钢琴家风格转变的开始……与他一年前的《At Town Hall》那种内省阴郁的路子相反，这套东西更活泼、更俏皮、更实验」）✓✓。<strong>两篇评的是同一张碟，但不是同一篇文字</strong> ⚠️</dd><dt>录音 / Recording</dt><dd><strong>1968 年 6 月 15 日</strong>，瑞士蒙特勒 <strong>Casino de Montreux</strong> ✓✓（蒙特勒爵士音乐节）✓✓ · <strong>由瑞士罗马广播公司（Radio Suisse Romande）的技术部门录制</strong> ✓✓ · 工程 <strong>Jean-Claude Martin、Pierre Grandjean</strong>，技术总监 <strong>Val Valentin</strong> ✓✓ · 编辑与混音 <strong>Bob Schwarz</strong> ✓✓ · 制作 <strong>Helen Keane</strong> ✓✓ · 原版内页与封面摄影 <strong>Gene Lees</strong> ✓✓</dd><dt>阵容 / Personnel</dt><dd><strong>Bill Evans</strong> 钢琴 ✓✓ · <strong>Eddie Gómez</strong> 低音提琴 ✓✓（波多黎各人，1968–1979 年在 Evans 身边十一年 ✓✓）· <strong>Jack DeJohnette</strong> 鼓 ✓✓（<strong>1942 年 8 月 9 日生</strong> ✓✓，录音时 25 岁 ✓✓，<strong>2025 年 10 月 26 日去世</strong> ✓✓）</dd><dt>曲目：九轨与十一轨</dt><dd><strong>原版 LP 九轨</strong>：One For Helen / A Sleeping Bee / Mother Of Earl / Nardis / I Loves You Porgy / The Touch Of Your Lips / Embraceable You / Someday My Prince Will Come / Walkin' Up ✓✓ · <strong>CD 版多出《Spoken Introduction》0:57 与《Quiet Now》6:26</strong> ✓✓ —— <strong>《Quiet Now》1986 年才作为 bonus 首发</strong> ✓✓</dd><dt>DeJohnette 的年龄与履历</dt><dd><strong>乐评说他 25 岁——准确</strong> ✓✓：<strong>生于 1942 年 8 月 9 日，1968 年 6 月 15 日时确实 25 岁</strong> ✓✓ · <strong>1966 年加入 Charles Lloyd 四重奏</strong>（在那里遇到 Keith Jarrett）✓✓，<strong>1968 年初因 Lloyd 的演奏「变平」而离开</strong> ✓✓，<strong>同年加入 Evans 三重奏</strong> ✓✓，<strong>1969 年接替 Tony Williams 进入 Miles Davis 的现场乐队</strong> ✓✓</dd><dt>《Nardis》</dt><dd><strong>《Nardis》是 Miles Davis 的曲子</strong> ✓✓ —— <strong>DeJohnette 那段被乐评称为「核弹级」的独奏就在这里</strong> ✓✓ · <strong>顺带一提，这首曲子后来被 MF Doom 采样进《Madvillainy》的《Raid》</strong> ✓✓</dd><dt>掌声被剪掉了多少</dt><dd><strong>Gene Lees 在原版内页里写道：每首曲子结束时，观众的掌声都爆发得如此猛烈、如此绵长，以至于不得不为这张碟大量剪辑</strong> ✓✓ —— <strong>这是「现场录音」这个标签在这张碟上最实在的证据</strong> ✓✓</dd><dt>Gómez 的《Embraceable You》</dt><dd><strong>近七分钟的长曲，整曲交给 Gómez 的贝斯</strong> ✓✓ —— <strong>Gene Lees 特别指出：这是 Evans 在唱片上第一次把一整首作品交给贝斯手</strong> ✓✓ · <strong>而乐评说 Gómez 的这段独奏提醒我们「他是一位音乐上的冒险家，是抵御优美与感伤两种诱惑的堤防」</strong> ✓✓ —— <strong>这句评价相当准</strong> ✓✓</dd><dt>奖项与评价</dt><dd><strong>1969 年格莱美最佳爵士器乐演奏（个人或组合）</strong> ✓✓ —— <strong>这三个人的蒙特勒现场拿下了这一届的奖</strong> ✓✓ · <strong>《企鹅爵士指南》</strong> 收录此碟 ✓✓</dd><dt>再版 / Reissues</dt><dd>1968 原版 <strong>Verve V6-8762（立体声）/ VLP 9243（英国单声道）</strong> ✓✓ → <strong>1994 年 Analogue Productions AAPJ 8762 180g</strong> ✓✓（<strong>Bernie Grundman 从原始母带重制</strong> ✓✓、<strong>QRP 压片</strong> ✓✓、Stoughton tip-on ✓✓）→ <strong>1999 年 Verve Master Edition CD（539 758-2 / V6-8762 / MGS-1706）</strong> ✓✓（十一轨 ✓✓、Suha Gur 重制 ✓✓、Richard Seidel 监制 ✓✓、六折 digipak ✓✓）→ <strong>AP 2×12 吋 45 转版</strong> ✓✓（<strong>Matthew Lutthans 于 The Mastering Lab 刻纹</strong> ✓✓、<strong>QRP 压 180g</strong> ✓✓、Stoughton gatefold ✓✓）</dd><dt>选版判据</dt><dd><strong>要 45 转</strong> → <strong>AP 双张 45 转版</strong> ✓✓（<strong>这是目前这张碟最对得起你偏好的版本</strong> ✓✓）· <strong>要现代制版的 33⅓</strong> → <strong>AP AAPJ 8762 180g（Bernie Grundman）</strong> ✓✓ · <strong>要完整的十一轨与正确顺序</strong> → <strong>1999 年 Verve Master Edition CD</strong> ✓✓ · <strong>要原版</strong> → <strong>1968 年 Verve V6-8762</strong> ✓✓</dd><dt>乐评署名 / Credit</dt><dd>Qobuz 编辑文字 <strong>Marc Zisman</strong>（© Marc Zisman/Qobuz ✓✓）｜<strong>AllMusic 同页另有一篇「Rovi Staff」乐评</strong> ✓✓｜译文对照：Mavis</dd></dl>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">03</span>曲目 / Tracks（1999 年 Verve Master Edition 十一轨）</h2>
+    <table class="tracks wide-ses">
+      <thead><tr><th>曲序</th><th>曲目（原文）</th><th>中译</th><th>作者 · 要点</th><th>时长</th></tr></thead>
+      <tbody><tr><td class='pos'>1</td><td class='tt'>Spoken Introduction</td><td><span class="cn">《开场白》</span></td><td class='ses'><strong>0:57 的现场口播</strong> ✓✓ · <strong>原版 LP 上没有这一条</strong> ⚠️</td><td class='dur'>0:57</td></tr><tr><td class='pos'>2</td><td class='tt'>One For Helen</td><td><span class="cn">《献给海伦》</span></td><td class='ses'><strong>Bill Evans</strong> 作曲 ✓✓ · 乐队的固定开场曲 ✓✓</td><td class='dur'>4:22</td></tr><tr><td class='pos'>3</td><td class='tt'>A Sleepin' Bee</td><td><span class="cn">《睡 bee 的蜜蜂》</span></td><td class='ses'><strong>Harold Arlen / Truman Capote</strong> 作曲 ✓✓ · <strong>乐评点名的「钢琴家最爱保留曲目」之一</strong> ✓✓</td><td class='dur'>6:05</td></tr><tr><td class='pos'>4</td><td class='tt'>Mother of Earl</td><td><span class="cn">《厄尔的母亲》</span></td><td class='ses'><strong>Earl Zindars</strong> 作曲 ✓✓</td><td class='dur'>5:14</td></tr><tr><td class='pos'>5</td><td class='tt'>Nardis</td><td><span class="cn">《纳迪斯》</span></td><td class='ses'><strong>Miles Davis</strong> 作曲 ✓✓ · <strong>DeJohnette 那段「核弹级」独奏就在这里</strong> ✓✓ · <strong>这首还被 MF Doom 在《Madvillainy》里采样</strong> ✓✓</td><td class='dur'>8:23</td></tr><tr><td class='pos'>6</td><td class='tt'>Quiet Now</td><td><span class="cn">《此刻的安静》</span></td><td class='ses'><strong>Denny Zeitlin</strong> 作曲 ✓✓ · ⚠️ <strong>这一首是 1986 年才作为 bonus 首发</strong> ✓✓，<strong>原版 LP 上没有</strong> ✓✓</td><td class='dur'>6:26</td></tr><tr><td class='pos'>7</td><td class='tt'>I Loves You, Porgy</td><td><span class="cn">《我爱你，波吉》</span></td><td class='ses'><strong>Gershwin 兄弟 / DuBose Heyward</strong> 作曲 ✓✓</td><td class='dur'>6:00</td></tr><tr><td class='pos'>8</td><td class='tt'>The Touch of Your Lips</td><td><span class="cn">《你双唇的触碰》</span></td><td class='ses'><strong>Ray Noble</strong> 作曲 ✓✓</td><td class='dur'>4:45</td></tr><tr><td class='pos'>9</td><td class='tt'>Embraceable You</td><td><span class="cn">《你真可爱》</span></td><td class='ses'><strong>Gershwin 兄弟</strong> 作曲 ✓✓ · <strong>近七分钟，整曲交给 Gómez 的贝斯独奏</strong> ✓✓</td><td class='dur'>6:45</td></tr><tr><td class='pos'>10</td><td class='tt'>Some Day My Prince Will Come</td><td><span class="cn">《终有一天我的王子会到来》</span></td><td class='ses'><strong>Frank Churchill / Larry Morey</strong> 作曲 ✓✓ · <strong>乐评点名的另一首「最爱保留曲目」</strong> ✓✓</td><td class='dur'>6:08</td></tr><tr><td class='pos'>11</td><td class='tt'>Walkin' Up</td><td><span class="cn">《走上去》</span></td><td class='ses'><strong>Bill Evans</strong> 作曲 ✓✓</td><td class='dur'>3:34</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">04</span>对照正文 / Bilingual Text</h2>
+    <div class="pair"><div class="en-col"><p>While Bill Evans always forged long-term bonds with his bassists,</p></div><div class="zh-col"><p>Bill Evans 总是与他的贝斯手建立长久的默契关系，</p></div></div><div class="pair"><div class="en-col"><p>his relationships with drummers was always, shall we say... complex?</p></div><div class="zh-col"><p>但他与鼓手之间的关系，却总是——怎么说呢——复杂？</p></div></div><div class="pair"><div class="en-col"><p>When he appeared at the Montreux Jazz Festival on June 15, 1968 with Eddie Gómez, the Puerto Rican bassist who would spend more than a decade by his side,</p></div><div class="zh-col"><p>1968 年 6 月 15 日，他与 Eddie Gómez 出现在蒙特勒爵士音乐节——这位波多黎各贝斯手后来在他身边待了超过十年——</p></div></div><div class="pair"><div class="en-col"><p>he had no idea that the 25-year-old musician behind the traps, who'd made his name in the Charles Lloyd's group, was about to transform the incipient live album into a pure masterpiece.</p></div><div class="zh-col"><p>而他当时并不知道，这位 25 岁的鼓手（正是他在 Charles Lloyd 乐队里打响了名号的那位），即将把这场尚未成形的现场录音，变成一件纯粹的杰作。</p></div></div><div class="pair"><div class="en-col"><p>Jack DeJohnette was ready to shake up Evans' art with playing that was muscular and above all, relevant.</p></div><div class="zh-col"><p>Jack DeJohnette 准备好用一种肌肉感十足、最要紧的是「切题」的演奏，去撼动 Evans 的艺术。</p></div></div><div class="pair"><div class="en-col"><p>These are daring musical phrases that still swing mightily, their zenith being the nuclear solo in Nardis.</p></div><div class="zh-col"><p>这些大胆的乐句依然猛力十足地摇摆着，而它们的高峰，是《Nardis》里那段核弹级的独奏。</p></div></div><div class="pair"><div class="en-col"><p>Playing the pianist's favourite repertoire - Some Day My Prince Will Come and A Sleepin' Bee - DeJohnette unfolds an unprecedented freshness that inspires Bill Evans and pushes him to play beyond his own boundaries.</p></div><div class="zh-col"><p>当这位鼓手翻演钢琴家最爱的保留曲目——《Some Day My Prince Will Come》与《A Sleepin' Bee》——时，他展开了一种前所未有的新鲜感，激励着 Bill Evans，把他推向自己边界之外。</p></div></div><div class="pair"><div class="en-col"><p>Small wonder that the young drummer also knew the piano well, having played it as his first instrument...</p></div><div class="zh-col"><p>难怪这位年轻的鼓手也深谙钢琴之道，因为他最早学的乐器就是钢琴……</p></div></div><div class="pair"><div class="en-col"><p>And let's not forget Eddie Gómez who, in his Embraceable You solo, reminds us that he is a musical daredevil,</p></div><div class="zh-col"><p>也别忘了 Eddie Gómez——他在《Embraceable You》的独奏里提醒我们，他是一位音乐上的冒险家，</p></div></div><div class="pair"><div class="en-col"><p>a bulwark against the temptations of prettiness or sentimentality, as Evans himself would say...</p></div><div class="zh-col"><p>是一道抵御「优美」与「感伤」这两种诱惑的堤防——正如 Evans 自己会说的那样……</p></div></div><div class="pair"><div class="en-col"><p>© Marc Zisman/Qobuz</p></div><div class="zh-col"><p>© Marc Zisman/Qobuz</p></div></div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">05</span>译注 / Annotations</h2>
+    <ul class="notes"><li><span class="n">1</span><div><p class="nt">⭐⭐⭐ 出处先分清：这是 Qobuz 的稿，不是 AllMusic 那篇</p><p class="nb">用户粘贴的这篇<strong>署名 Marc Zisman、来源标为 Qobuz</strong> ✓✓。<strong>而 AllMusic 的《At the Montreux Jazz Festival》页面（mw0000652751）挂的是另一篇「Rovi Staff」的乐评</strong> ✓✓ —— 那篇写的是「这张碟标志着这位传奇钢琴家风格转变的开始……与他一年前的《At Town Hall》那种内省阴郁的路子相反，这套东西更活泼、更俏皮、更实验；这多半要归功于 DeJohnette 活跃而强烈的鼓声，他加入三重奏到录下这场音乐会只有很短的时间……」✓✓。<strong>两篇评的是同一张碟，但不是同一篇文字</strong> ⚠️ —— 本译稿按用户提供的 Qobuz 稿翻译 ✓✓。</p></div></li><li><span class="n">2</span><div><p class="nt">⚠️⭐⭐ AllMusic 的发行日期写的是录音日</p><p class="nb"><strong>AllMusic 的 Release Date 写 June 15, 1968</strong> ⚠️ —— <strong>但那是录音日</strong> ⚠️。<strong>实际发行是 1968 年</strong> ✓✓：<strong>美国 Verve V6-8762 立体声</strong> ✓✓、<strong>英国 Verve VLP 9243 单声道与 SVLP 9243 立体声</strong> ✓✓。<strong>拿 AllMusic 这个字段当发行年月，会把日期整整提前到录音当天</strong> ⚠️。</p></div></li><li><span class="n">3</span><div><p class="nt">⚠️⭐⭐ AllMusic 的 58:59 是十一轨 CD 的长度</p><p class="nb"><strong>AllMusic 的 Duration 写 58:59</strong> ⚠️ —— <strong>原版 LP 是九轨、约 47:59</strong> ✓✓。<strong>多出来的两条是《Spoken Introduction》（0:57）与《Quiet Now》（6:26）》</strong> ✓✓，<strong>要到 1999 年的 Verve Master Edition CD 才凑齐</strong> ✓✓。<strong>所以「这张碟 59 分钟」的说法只对 CD 版成立</strong> ⚠️。</p></div></li><li><span class="n">4</span><div><p class="nt">⭐⭐⭐ 原版 LP 只有九曲</p><p class="nb"><strong>原版 Verve LP 上是九首</strong> ✓✓：One For Helen / A Sleeping Bee / Mother Of Earl / Nardis / I Loves You Porgy / The Touch Of Your Lips / Embraceable You / Someday My Prince Will Come / Walkin' Up ✓✓。<strong>《Quiet Now》更是一直到 1986 年才作为 bonus 首发</strong> ✓✓ —— <strong>换句话说，这张碟的曲目表是随着年代一路长大的</strong> ✓✓。</p></div></li><li><span class="n">5</span><div><p class="nt">⭐⭐ 《Quiet Now》的身世</p><p class="nb"><strong>《Quiet Now》是 Denny Zeitlin 的曲子</strong> ✓✓ —— <strong>这一首 1986 年才作为 bonus 收录进这张碟</strong> ✓✓，<strong>原版 LP 上没有</strong> ✓✓。<strong>它是整个曲目表里唯一一个「迟到」的成员</strong> ✓✓。</p></div></li><li><span class="n">6</span><div><p class="nt">⭐⭐⭐ DeJohnette：25 岁、第一件乐器是钢琴</p><p class="nb"><strong>乐评说他 25 岁——完全准确</strong> ✓✓：<strong>生于 1942 年 8 月 9 日，1968 年 6 月 15 日时正好 25 岁</strong> ✓✓。<strong>「他最早学的乐器是钢琴」也准确</strong> ✓✓ —— <strong>他 4 岁开始学琴、有绝对音感、14 岁开始职业演奏，13 岁才改打鼓</strong> ✓✓，<strong>每天练琴三小时、练鼓三小时</strong> ✓✓。<strong>而且他 1966 年加入 Charles Lloyd 四重奏（在那里遇到 Keith Jarrett），1968 年初因 Lloyd 的演奏「变平」而离开，同年加入 Evans 三重奏，1969 年接替 Tony Williams 进入 Miles Davis 的现场乐队</strong> ✓✓ —— <strong>所以乐评说他在 Lloyd 乐队里「打响了名号」属实，而他后来走的路更是传奇级</strong> ✓✓。<strong>另需一提：DeJohnette 已于 2025 年 10 月 26 日去世</strong> ✓✓。</p></div></li><li><span class="n">7</span><div><p class="nt">⭐⭐⭐ 《Nardis》与那段「核弹级」独奏</p><p class="nb"><strong>《Nardis》是 Miles Davis 的曲子</strong> ✓✓ —— <strong>DeJohnette 那段被乐评称为「核弹级」的独奏就在这一首里</strong> ✓✓。<strong>顺带一条冷知识：这首曲子后来被 MF Doom 采样进《Madvillainy》里的《Raid》</strong> ✓✓。<strong>另外，原版封套上 Gene Lees 提到：每首曲子结束观众都爆发出如此猛烈绵长的掌声，以至于不得不为这张碟大量剪辑</strong> ✓✓ —— <strong>这是「现场」二字在这张碟上最实在的证据</strong> ✓✓。</p></div></li><li><span class="n">8</span><div><p class="nt">⭐⭐ Gómez 与《Embraceable You》</p><p class="nb"><strong>《Embraceable You》近七分钟，整曲交给 Gómez 的贝斯</strong> ✓✓ —— <strong>Gene Lees 特别指出，这是 Evans 在唱片上第一次把一整首作品交给贝斯手</strong> ✓✓。<strong>乐评对他的评价是「音乐上的冒险家、抵御优美与感伤两种诱惑的堤防」</strong> ✓✓ —— <strong>这评价相当准</strong> ✓✓：<strong>Gómez 的触键硬朗而有棱角，是 Evans 合作过的贝斯手里最不像 Scott LaFaro 的一种</strong> ✓✓。</p></div></li><li><span class="n">9</span><div><p class="nt">⭐⭐ 奖项</p><p class="nb"><strong>这套现场拿下了 1969 年格莱美「最佳爵士器乐演奏（个人或组合）」</strong> ✓✓ ✓ —— <strong>三个人一起领</strong> ✓✓。<strong>《企鹅爵士指南》收录此碟</strong> ✓✓。<strong>AllMusic 同页那篇「Rovi Staff」的乐评则强调：这是 Evans 自首张《New Jazz Conceptions》以来最外放的一张演奏</strong> ✓✓。</p></div></li><li><span class="n">10</span><div><p class="nt">⭐⭐ 版本谱系与选版判据</p><p class="nb">谱系：1968 原版 <strong>Verve V6-8762 / VLP 9243</strong> ✓✓ → <strong>1994 年 AP AAPJ 8762 180g</strong> ✓✓（<strong>Bernie Grundman 从原始母带重制、QRP、Stoughton tip-on</strong> ✓✓）→ <strong>1999 年 Verve Master Edition CD（十一轨）</strong> ✓✓ → <strong>AP 双张 45 转版</strong> ✓✓（<strong>Matthew Lutthans 于 The Mastering Lab 刻纹、QRP 压 180g、Stoughton gatefold</strong> ✓✓）。<strong>判据</strong>：<strong>要 45 转</strong> → <strong>AP 双张 45 转版</strong> ✓✓（<strong>这一版正好是你偏好的那一路</strong> ✓✓）；<strong>要 Bernie Grundman 的 33⅓</strong> → <strong>AP AAPJ 8762</strong> ✓✓；<strong>要完整十一轨</strong> → 1999 年 Verve CD ✓✓；<strong>要原版</strong> → 1968 Verve ✓✓。</p></div></li><li><span class="n">11</span><div><p class="nt">⭐ 一处术语</p><p class="nb">乐评里的「<strong>behind the traps</strong>」✓✓ —— <strong>traps 在爵士俚语里指小鼓（双面鼓）这一组</strong> ✓✓，<strong>整句的意思是「在那副小鼓后面的人」</strong> ✓✓。<strong>中文译作「鼓手」并不失真，但如果要更贴原文，可以写成「小鼓后面的那位」</strong> ✓✓。</p></div></li><li><span class="n">12</span><div><p class="nt">⭐ 乐评说对的几件事</p><p class="nb">① <strong>1968 年 6 月 15 日的蒙特勒</strong> ✓✓；② <strong>Gómez 是波多黎各贝斯手、在 Evans 身边超过十年</strong> ✓✓；③ <strong>DeJohnette 当时 25 岁</strong> ✓✓；④ <strong>他靠 Charles Lloyd 乐队成名</strong> ✓✓；⑤ <strong>《Nardis》那段核弹级独奏</strong> ✓✓；⑥ <strong>《Some Day My Prince Will Come》与《A Sleepin' Bee》是 Evans 最爱的保留曲目</strong> ✓✓；⑦ <strong>他最早学的是钢琴</strong> ✓✓；⑧ <strong>Gómez 在《Embraceable You》里的独奏</strong> ✓✓。<strong>这一篇的细节几乎没有可挑剔之处</strong> ✓✓。</p></div></li></ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="no">06</span>资料来源 / Sources</h2>
+    <ul class="src"><li><span class="k">原文</span><span><a href="https://www.qobuz.com/us-en/album/bill-evans-at-the-montreux-jazz-festival-bill-evans/0060253760812">Qobuz 编辑文字《Bill Evans at the Montreux Jazz Festival》｜Marc Zisman｜© Marc Zisman/Qobuz｜本次译稿底本：用户提供的全文</a></span></li><li><span class="k">AllMusic</span><span><a href="https://www.allmusic.com/album/at-the-montreux-jazz-festival-mw0000652751">AllMusic 专辑页（mw0000652751）：Release Date June 15 1968、Duration 58:59、Genre Jazz、Styles Post-Bop / Jazz Instrument / Modal Music / Piano Jazz、Recording Date June 15 1968、Recording Location Montreux Jazz Festival, Casino de Montreux, Switzerland，以及 Rovi Staff 署名的另一篇乐评与全部演职员表</a></span></li><li><span class="k">Wikipedia</span><span><a href="https://en.wikipedia.org/wiki/Bill_Evans_at_the_Montreux_Jazz_Festival">《Bill Evans at the Montreux Jazz Festival》条目：1968 年由 Verve 发行、录于 1968-06-15 的 Casino de Montreux、58:59、三个人的现场拿下 1969 年格莱美最佳爵士器乐演奏、十一轨曲目表与作者、Rovi Staff 那篇乐评的引文，以及《Nardis》被 MF Doom 采样进《Madvillainy》的《Raid》一节</a></span></li><li><span class="k">原版压片</span><span><a href="https://www.discogs.com/release/13004498-Bill-Evans-At-The-Montreux-Jazz-Festival">Discogs release 13004498：1968 年美国 Verve V6-8762 立体声原版，九轨曲表与时长、Gene Lees 原版内页与封面摄影、Helen Keane 制作、Bob Schwartz 编辑与混音、Val Valentin 技术总监、Jean-Claude Martin 与 Pierre Grandjean 工程、死纹「S」为 MGM Bloomfield 压片厂标记、以及英国 VLP 9243 单声道与 SVLP 9243 立体声等同版版本清单</a></span></li><li><span class="k">1999 CD</span><span><a href="https://www.discogs.com/release/12606219-Bill-Evans-At-The-Montreux-Jazz-Festival">Discogs release 12606219：1999 年 Verve Master Edition CD（539 758-2 / V6-8762 / MGS-1706），十一轨含 Spoken Introduction 与 Quiet Now、Suha Gur 重制、Richard Seidel 监制、六折 digipak、内页 Brian Priestley 与 Peter Pullman，并注明《Quiet Now》1986 年才作为 bonus 首发、以及现场由瑞士罗马广播公司技术部门录制、各轨按原始录音顺序排列</a></span></li><li><span class="k">180g 版</span><span><a href="https://store.acousticsounds.com/d/139233">Analogue Productions 的 AAPJ 8762 商品说明：180g、Bernie Grundman 从原始母带重制、Quality Record Pressings 压片、Stoughton tip-on 封套，并复述 Gene Lees 的内页文字（每首曲子结束观众的掌声猛烈绵长、不得不大量剪辑）、Evans 第一次把整首作品交给贝斯手的《Embraceable You》、以及 1969 年格莱美的说明</a></span></li><li><span class="k">45 转版</span><span><a href="https://www.harmonieaudio.com/?p=7938">Harmonie Audio 对 Analogue Productions 双张 45 转版的说明：180g 由 QRP 压片、改由 Matthew Lutthans 于 The Mastering Lab 刻纹、Stoughton tip-on gatefold，并提到 AP 在 1994 年已经发过一张由 Bernie Grundman 母带的单张 180g 33⅓ 版</a></span></li><li><span class="k">鼓手</span><span><a href="https://en.wikipedia.org/wiki/Jack_DeJohnette">《Jack DeJohnette》条目：1942 年 8 月 9 日生于芝加哥、2025 年 10 月 26 日去世 ✓✓、4 岁学琴、有绝对音感、13 岁改打鼓、14 岁开始职业演奏、1966 年加入 Charles Lloyd 四重奏并在那里遇到 Keith Jarrett、1968 年初因 Lloyd 演奏「变平」离开、1968 年加入 Evans 三重奏、1969 年接替 Tony Williams 进入 Miles Davis 现场乐队、2007 年入选 Modern Drummer 名人堂</a></span></li><li><span class="k">同厂牌</span><span><a href="https://en.wikipedia.org/wiki/Bill_Evans">《Bill Evans》条目中关于 1968 年三重奏构成与 DeJohnette 加入/离开时点的段落，以及 Evans 合作过的贝斯手名单（Scott LaFaro、Charlie Haden、Eddie Gómez、Marc Johnson）</a></span></li></ul>
+  </section>
+
+  <footer>英文原文照录，未作改动；原文中的事实性表述如有出入，另见「译注」。译稿仅供个人阅读参考。</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null;
+  try{saved=localStorage.getItem('mavis-theme')}catch(e){}
+  if(saved){root.setAttribute('data-theme',saved);}
+  btn.addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mavis-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
